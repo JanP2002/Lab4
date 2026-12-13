@@ -1,0 +1,280 @@
+{
+ "key": "house_of_cards",
+ "model": "boolq",
+ "gold": true,
+ "question": "is house of cards based on the british series",
+ "passage": "House of Cards was ranked 84th in the British Film Institute list of the 100 Greatest British Television Programmes in 2000. In 2013, the serial and the Dobbs novel were the basis for a US adaptation set in Washington, D.C., commissioned and released by Netflix.",
+ "noise": [
+  "house of cards"
+ ],
+ "tokens": [
+  "is",
+  "house",
+  "of",
+  "cards",
+  "based",
+  "on",
+  "the",
+  "b",
+  "rit",
+  "ish",
+  "series",
+  "House",
+  "of",
+  "Cards",
+  "was",
+  "ranked",
+  "84",
+  "th",
+  "in",
+  "the",
+  "British",
+  "Film",
+  "Institute",
+  "list",
+  "of",
+  "the",
+  "100",
+  "Greatest",
+  "British",
+  "Television",
+  "Program",
+  "mes",
+  "in",
+  "2000",
+  ".",
+  "In",
+  "2013",
+  ",",
+  "the",
+  "serial",
+  "and",
+  "the",
+  "Dob",
+  "bs",
+  "novel",
+  "were",
+  "the",
+  "basis",
+  "for",
+  "a",
+  "US",
+  "adaptation",
+  "set",
+  "in",
+  "Washington",
+  ",",
+  "D",
+  ".",
+  "C",
+  ".,",
+  "commissioned",
+  "and",
+  "released",
+  "by",
+  "Netflix",
+  "."
+ ],
+ "noised": [
+  1,
+  2,
+  3,
+  11,
+  12,
+  13
+ ],
+ "rows": [
+  {
+   "positions": [
+    0
+   ],
+   "role": "reszta pytania",
+   "label": "0 is"
+  },
+  {
+   "positions": [
+    1
+   ],
+   "role": "podmiot w pytaniu: wcześniejsze",
+   "label": "1 house*"
+  },
+  {
+   "positions": [
+    2
+   ],
+   "role": "podmiot w pytaniu: wcześniejsze",
+   "label": "2 of*"
+  },
+  {
+   "positions": [
+    3
+   ],
+   "role": "podmiot w pytaniu: ostatni token",
+   "label": "3 cards*"
+  },
+  {
+   "positions": [
+    4
+   ],
+   "role": "reszta pytania",
+   "label": "4 based"
+  },
+  {
+   "positions": [
+    5
+   ],
+   "role": "reszta pytania",
+   "label": "5 on"
+  },
+  {
+   "positions": [
+    6
+   ],
+   "role": "reszta pytania",
+   "label": "6 the"
+  },
+  {
+   "positions": [
+    7
+   ],
+   "role": "reszta pytania",
+   "label": "7 b"
+  },
+  {
+   "positions": [
+    8
+   ],
+   "role": "reszta pytania",
+   "label": "8 rit"
+  },
+  {
+   "positions": [
+    9
+   ],
+   "role": "reszta pytania",
+   "label": "9 ish"
+  },
+  {
+   "positions": [
+    10
+   ],
+   "role": "reszta pytania",
+   "label": "10 series"
+  },
+  {
+   "positions": [
+    11
+   ],
+   "role": "podmiot w pasażu",
+   "label": "11 House*"
+  },
+  {
+   "positions": [
+    12
+   ],
+   "role": "podmiot w pasażu",
+   "label": "12 of*"
+  },
+  {
+   "positions": [
+    13
+   ],
+   "role": "podmiot w pasażu",
+   "label": "13 Cards*"
+  },
+  {
+   "positions": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[14–24] pasaż"
+  },
+  {
+   "positions": [
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[25–35] pasaż"
+  },
+  {
+   "positions": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[36–46] pasaż"
+  },
+  {
+   "positions": [
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[47–57] pasaż"
+  },
+  {
+   "positions": [
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[58–64] pasaż"
+  },
+  {
+   "positions": [
+    65
+   ],
+   "role": "ostatni token",
+   "label": "65 ."
+  }
+ ],
+ "probs": {
+  "p_no_clean": 0.036832548677921295,
+  "p_yes_clean": 0.9631674885749817,
+  "p_no_corr": 0.7397037744522095,
+  "p_yes_corr": 0.2602963149547577
+ }
+}

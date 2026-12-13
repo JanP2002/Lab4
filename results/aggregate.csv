@@ -1,0 +1,865 @@
+stream,role,layer,effect,n_examples
+attention_output,dalsze tokeny,0,-0.005383866482021357,4
+attention_output,dalsze tokeny,1,-0.004870781736738573,4
+attention_output,dalsze tokeny,2,-0.00473741665193577,4
+attention_output,dalsze tokeny,3,-0.0036823219362694766,4
+attention_output,dalsze tokeny,4,-0.00317986544579803,4
+attention_output,dalsze tokeny,5,-0.0024711551432040416,4
+attention_output,dalsze tokeny,6,-0.001959346752676461,4
+attention_output,dalsze tokeny,7,-0.0012403326812955354,4
+attention_output,dalsze tokeny,8,0.0033707915075919005,4
+attention_output,dalsze tokeny,9,0.00488717008081505,4
+attention_output,dalsze tokeny,10,0.003158846987925824,4
+attention_output,dalsze tokeny,11,0.004569397422078138,4
+attention_output,dalsze tokeny,12,0.005682788902859003,4
+attention_output,dalsze tokeny,13,0.010635689314079414,4
+attention_output,dalsze tokeny,14,0.01119435307914914,4
+attention_output,dalsze tokeny,15,0.013361459307799476,4
+attention_output,dalsze tokeny,16,0.015583452933339743,4
+attention_output,dalsze tokeny,17,0.01658746000025721,4
+attention_output,dalsze tokeny,18,0.01670758413701466,4
+attention_output,dalsze tokeny,19,0.016701293236994624,4
+attention_output,dalsze tokeny,20,0.018450762181276073,4
+attention_output,dalsze tokeny,21,0.017468723383202198,4
+attention_output,dalsze tokeny,22,0.0171989804872048,4
+attention_output,dalsze tokeny,23,0.015058933416247056,4
+attention_output,dalsze tokeny,24,0.01367238054594734,4
+attention_output,dalsze tokeny,25,0.01312341420074029,4
+attention_output,dalsze tokeny,26,0.012712889202897489,4
+attention_output,dalsze tokeny,27,0.011009639409489066,4
+attention_output,dalsze tokeny,28,0.01114298925942696,4
+attention_output,dalsze tokeny,29,0.010094458090705558,4
+attention_output,dalsze tokeny,30,0.00818427010726412,4
+attention_output,dalsze tokeny,31,0.006891339721175612,4
+attention_output,dalsze tokeny,32,0.006188548751344431,4
+attention_output,dalsze tokeny,33,0.004790834313941764,4
+attention_output,dalsze tokeny,34,0.004682056792744825,4
+attention_output,dalsze tokeny,35,0.003743769009844227,4
+attention_output,dalsze tokeny,36,0.002565112760860898,4
+attention_output,dalsze tokeny,37,0.0025372998073516185,4
+attention_output,dalsze tokeny,38,0.0014518517661900657,4
+attention_output,dalsze tokeny,39,0.0013141420857810243,4
+attention_output,dalsze tokeny,40,0.0012518405664161717,4
+attention_output,dalsze tokeny,41,0.0010779471736887534,4
+attention_output,dalsze tokeny,42,0.0009287656968224715,4
+attention_output,dalsze tokeny,43,0.0007933319367373953,4
+attention_output,dalsze tokeny,44,0.0007864873028096372,4
+attention_output,dalsze tokeny,45,0.000470762470763608,4
+attention_output,dalsze tokeny,46,0.0002513819431679647,4
+attention_output,dalsze tokeny,47,0.00019963551130869486,4
+attention_output,ostatni token podmiotu,0,0.11561668477163904,5
+attention_output,ostatni token podmiotu,1,0.1173855139083756,5
+attention_output,ostatni token podmiotu,2,0.11440434101313575,5
+attention_output,ostatni token podmiotu,3,0.023790405068831,5
+attention_output,ostatni token podmiotu,4,0.01706424842091917,5
+attention_output,ostatni token podmiotu,5,0.00523087140960109,5
+attention_output,ostatni token podmiotu,6,-0.047682362648279616,5
+attention_output,ostatni token podmiotu,7,-0.11342400491463604,5
+attention_output,ostatni token podmiotu,8,-0.10378571404451635,5
+attention_output,ostatni token podmiotu,9,-0.07146283834654707,5
+attention_output,ostatni token podmiotu,10,-0.053612909513227766,5
+attention_output,ostatni token podmiotu,11,-0.052456699741104805,5
+attention_output,ostatni token podmiotu,12,-0.04106747804020811,5
+attention_output,ostatni token podmiotu,13,0.019510241741824908,5
+attention_output,ostatni token podmiotu,14,0.02537018213037458,5
+attention_output,ostatni token podmiotu,15,0.020930703554521174,5
+attention_output,ostatni token podmiotu,16,0.03167099072449965,5
+attention_output,ostatni token podmiotu,17,0.04786181997997095,5
+attention_output,ostatni token podmiotu,18,0.04739930701367251,5
+attention_output,ostatni token podmiotu,19,0.03824239296876839,5
+attention_output,ostatni token podmiotu,20,0.04552075893382128,5
+attention_output,ostatni token podmiotu,21,0.04437479171173882,5
+attention_output,ostatni token podmiotu,22,0.02387757604930753,5
+attention_output,ostatni token podmiotu,23,0.023256136334658638,5
+attention_output,ostatni token podmiotu,24,0.03305815479729179,5
+attention_output,ostatni token podmiotu,25,0.04383788011616367,5
+attention_output,ostatni token podmiotu,26,0.05260401776877692,5
+attention_output,ostatni token podmiotu,27,0.04968323102879584,5
+attention_output,ostatni token podmiotu,28,0.05120823075007751,5
+attention_output,ostatni token podmiotu,29,0.049806593192438686,5
+attention_output,ostatni token podmiotu,30,0.038570677927539446,5
+attention_output,ostatni token podmiotu,31,0.03494709264366565,5
+attention_output,ostatni token podmiotu,32,0.037902132181335105,5
+attention_output,ostatni token podmiotu,33,0.03347910722532286,5
+attention_output,ostatni token podmiotu,34,0.030957544960550264,5
+attention_output,ostatni token podmiotu,35,0.022040124942789764,5
+attention_output,ostatni token podmiotu,36,0.01309372111412856,5
+attention_output,ostatni token podmiotu,37,0.012515862457213128,5
+attention_output,ostatni token podmiotu,38,0.009937228224809313,5
+attention_output,ostatni token podmiotu,39,0.005659909778585997,5
+attention_output,ostatni token podmiotu,40,0.004906837715210543,5
+attention_output,ostatni token podmiotu,41,0.0050499203702434785,5
+attention_output,ostatni token podmiotu,42,0.00023426398701857572,5
+attention_output,ostatni token podmiotu,43,0.00021040671978089976,5
+attention_output,ostatni token podmiotu,44,0.0001073168239267154,5
+attention_output,ostatni token podmiotu,45,-0.00010235727078191509,5
+attention_output,ostatni token podmiotu,46,-0.00022157262012386237,5
+attention_output,ostatni token podmiotu,47,-0.00023782938916610242,5
+attention_output,ostatni token zdania,0,0.003264268233993834,5
+attention_output,ostatni token zdania,1,0.005562616840158005,5
+attention_output,ostatni token zdania,2,0.00594973160333718,5
+attention_output,ostatni token zdania,3,0.00813730371260119,5
+attention_output,ostatni token zdania,4,0.008735826450855202,5
+attention_output,ostatni token zdania,5,0.007864994815344296,5
+attention_output,ostatni token zdania,6,0.008131726983380811,5
+attention_output,ostatni token zdania,7,0.007643707211321236,5
+attention_output,ostatni token zdania,8,0.0065460127083613985,5
+attention_output,ostatni token zdania,9,0.0070471813177725605,5
+attention_output,ostatni token zdania,10,0.009894752991847524,5
+attention_output,ostatni token zdania,11,0.011521846423185073,5
+attention_output,ostatni token zdania,12,0.019717011977058392,5
+attention_output,ostatni token zdania,13,0.030399480344287005,5
+attention_output,ostatni token zdania,14,0.04108996233870512,5
+attention_output,ostatni token zdania,15,0.05220623651774683,5
+attention_output,ostatni token zdania,16,0.05783178037255869,5
+attention_output,ostatni token zdania,17,0.07939899703218681,5
+attention_output,ostatni token zdania,18,0.09547285270353219,5
+attention_output,ostatni token zdania,19,0.10965351353653226,5
+attention_output,ostatni token zdania,20,0.15882562731431304,5
+attention_output,ostatni token zdania,21,0.16792619201336872,5
+attention_output,ostatni token zdania,22,0.19472478577256133,5
+attention_output,ostatni token zdania,23,0.251907547106342,5
+attention_output,ostatni token zdania,24,0.24941437624403143,5
+attention_output,ostatni token zdania,25,0.34472137921052914,5
+attention_output,ostatni token zdania,26,0.41713795606273807,5
+attention_output,ostatni token zdania,27,0.43090055766639956,5
+attention_output,ostatni token zdania,28,0.48585125185678557,5
+attention_output,ostatni token zdania,29,0.49207652945837577,5
+attention_output,ostatni token zdania,30,0.4627790761482822,5
+attention_output,ostatni token zdania,31,0.47994169502070233,5
+attention_output,ostatni token zdania,32,0.46344928362718935,5
+attention_output,ostatni token zdania,33,0.371412559996703,5
+attention_output,ostatni token zdania,34,0.334888305779218,5
+attention_output,ostatni token zdania,35,0.24648028240117242,5
+attention_output,ostatni token zdania,36,0.19658321375472276,5
+attention_output,ostatni token zdania,37,0.133683118980975,5
+attention_output,ostatni token zdania,38,0.09454406228626003,5
+attention_output,ostatni token zdania,39,0.0683419805607697,5
+attention_output,ostatni token zdania,40,0.052859305488715105,5
+attention_output,ostatni token zdania,41,0.05391356492175099,5
+attention_output,ostatni token zdania,42,0.0314791311156813,5
+attention_output,ostatni token zdania,43,0.01537031039721733,5
+attention_output,ostatni token zdania,44,0.017420041629379275,5
+attention_output,ostatni token zdania,45,0.0043466745269698445,5
+attention_output,ostatni token zdania,46,-0.0025967913779263844,5
+attention_output,ostatni token zdania,47,-0.0019332906237439274,5
+attention_output,pierwszy po podmiocie,0,0.001188305043143195,4
+attention_output,pierwszy po podmiocie,1,0.0017962801325427772,4
+attention_output,pierwszy po podmiocie,2,0.001589107177978027,4
+attention_output,pierwszy po podmiocie,3,0.0024989126725920535,4
+attention_output,pierwszy po podmiocie,4,0.002930809055621579,4
+attention_output,pierwszy po podmiocie,5,0.0034837018867081536,4
+attention_output,pierwszy po podmiocie,6,0.0016497735250597101,4
+attention_output,pierwszy po podmiocie,7,0.0013253405333306144,4
+attention_output,pierwszy po podmiocie,8,0.0028483776195650607,4
+attention_output,pierwszy po podmiocie,9,0.0024174692229010715,4
+attention_output,pierwszy po podmiocie,10,0.006897225714723263,4
+attention_output,pierwszy po podmiocie,11,0.013537526587881925,4
+attention_output,pierwszy po podmiocie,12,0.017918483899112204,4
+attention_output,pierwszy po podmiocie,13,0.01786608563347409,4
+attention_output,pierwszy po podmiocie,14,0.018181269754323708,4
+attention_output,pierwszy po podmiocie,15,0.01623251141157602,4
+attention_output,pierwszy po podmiocie,16,0.01794494651709976,4
+attention_output,pierwszy po podmiocie,17,0.021202887810164404,4
+attention_output,pierwszy po podmiocie,18,0.020473690699033893,4
+attention_output,pierwszy po podmiocie,19,0.02083853822968238,4
+attention_output,pierwszy po podmiocie,20,0.01747502811744305,4
+attention_output,pierwszy po podmiocie,21,0.013998883265557122,4
+attention_output,pierwszy po podmiocie,22,0.00900869688286166,4
+attention_output,pierwszy po podmiocie,23,0.004340051122139843,4
+attention_output,pierwszy po podmiocie,24,0.003207728355185186,4
+attention_output,pierwszy po podmiocie,25,0.006469560454762234,4
+attention_output,pierwszy po podmiocie,26,0.005805130678975656,4
+attention_output,pierwszy po podmiocie,27,0.0049371283255045546,4
+attention_output,pierwszy po podmiocie,28,0.004338428318541109,4
+attention_output,pierwszy po podmiocie,29,0.0034809934263117003,4
+attention_output,pierwszy po podmiocie,30,0.0028013212192496352,4
+attention_output,pierwszy po podmiocie,31,0.0020745098544694266,4
+attention_output,pierwszy po podmiocie,32,0.0019141582271471201,4
+attention_output,pierwszy po podmiocie,33,0.0016187634725335818,4
+attention_output,pierwszy po podmiocie,34,0.001264694875238748,4
+attention_output,pierwszy po podmiocie,35,0.0007418622609445256,4
+attention_output,pierwszy po podmiocie,36,0.0008162579956304519,4
+attention_output,pierwszy po podmiocie,37,0.0008457192597900715,4
+attention_output,pierwszy po podmiocie,38,0.0007471980221871238,4
+attention_output,pierwszy po podmiocie,39,0.0008126798267089614,4
+attention_output,pierwszy po podmiocie,40,0.0008162192570496448,4
+attention_output,pierwszy po podmiocie,41,0.0007730206232138026,4
+attention_output,pierwszy po podmiocie,42,0.0006174988237291454,4
+attention_output,pierwszy po podmiocie,43,0.0006080769257781349,4
+attention_output,pierwszy po podmiocie,44,0.0005484624154554072,4
+attention_output,pierwszy po podmiocie,45,0.0001969077278618111,4
+attention_output,pierwszy po podmiocie,46,3.009497360227843e-05,4
+attention_output,pierwszy po podmiocie,47,1.64439512277395e-05,4
+attention_output,pierwszy token podmiotu,0,-0.008187404876546676,4
+attention_output,pierwszy token podmiotu,1,-0.005803172050685321,4
+attention_output,pierwszy token podmiotu,2,-0.011260428154255063,4
+attention_output,pierwszy token podmiotu,3,-0.010629461765272246,4
+attention_output,pierwszy token podmiotu,4,-0.013387922012781259,4
+attention_output,pierwszy token podmiotu,5,-0.011623889319641896,4
+attention_output,pierwszy token podmiotu,6,-0.03306540358814204,4
+attention_output,pierwszy token podmiotu,7,-0.03460893399644532,4
+attention_output,pierwszy token podmiotu,8,-0.005658907780329217,4
+attention_output,pierwszy token podmiotu,9,0.009175986576056488,4
+attention_output,pierwszy token podmiotu,10,0.00940819795481602,4
+attention_output,pierwszy token podmiotu,11,0.009505159383082324,4
+attention_output,pierwszy token podmiotu,12,0.010765244649936195,4
+attention_output,pierwszy token podmiotu,13,0.015781625305504345,4
+attention_output,pierwszy token podmiotu,14,0.01749875500464397,4
+attention_output,pierwszy token podmiotu,15,0.01632309559078494,4
+attention_output,pierwszy token podmiotu,16,0.01588345935775789,4
+attention_output,pierwszy token podmiotu,17,0.012301041435838564,4
+attention_output,pierwszy token podmiotu,18,0.013561998022417395,4
+attention_output,pierwszy token podmiotu,19,0.005568337562521395,4
+attention_output,pierwszy token podmiotu,20,0.0019607003053966976,4
+attention_output,pierwszy token podmiotu,21,0.002321917476642334,4
+attention_output,pierwszy token podmiotu,22,0.0019570195003806834,4
+attention_output,pierwszy token podmiotu,23,-0.000268073166784104,4
+attention_output,pierwszy token podmiotu,24,0.0006213729438000931,4
+attention_output,pierwszy token podmiotu,25,0.0006036136881419541,4
+attention_output,pierwszy token podmiotu,26,0.00044846277812832594,4
+attention_output,pierwszy token podmiotu,27,0.000494220423192196,4
+attention_output,pierwszy token podmiotu,28,8.422300551018036e-05,4
+attention_output,pierwszy token podmiotu,29,0.0005197157818987875,4
+attention_output,pierwszy token podmiotu,30,0.0004542828703313683,4
+attention_output,pierwszy token podmiotu,31,-0.000467210908061606,4
+attention_output,pierwszy token podmiotu,32,-0.0003051728767393897,4
+attention_output,pierwszy token podmiotu,33,0.0006575909389702028,4
+attention_output,pierwszy token podmiotu,34,0.00045425735367273163,4
+attention_output,pierwszy token podmiotu,35,0.00036446643117107934,4
+attention_output,pierwszy token podmiotu,36,0.0006531813905038516,4
+attention_output,pierwszy token podmiotu,37,0.000640605852107205,4
+attention_output,pierwszy token podmiotu,38,0.000806017963086658,4
+attention_output,pierwszy token podmiotu,39,0.0008127485987787903,4
+attention_output,pierwszy token podmiotu,40,0.0006399183796675173,4
+attention_output,pierwszy token podmiotu,41,0.000581313826200855,4
+attention_output,pierwszy token podmiotu,42,0.00042471013912269835,4
+attention_output,pierwszy token podmiotu,43,-1.0480313467259983e-05,4
+attention_output,pierwszy token podmiotu,44,5.971072343009706e-05,4
+attention_output,pierwszy token podmiotu,45,0.00013441213611723287,4
+attention_output,pierwszy token podmiotu,46,-0.00019843181395020037,4
+attention_output,pierwszy token podmiotu,47,-0.00013062184278304543,4
+attention_output,środkowe tokeny podmiotu,0,0.13279482135772855,2
+attention_output,środkowe tokeny podmiotu,1,0.10126502892768849,2
+attention_output,środkowe tokeny podmiotu,2,0.11432470961368153,2
+attention_output,środkowe tokeny podmiotu,3,0.05217118427145895,2
+attention_output,środkowe tokeny podmiotu,4,0.032627549428503204,2
+attention_output,środkowe tokeny podmiotu,5,0.020530798973070072,2
+attention_output,środkowe tokeny podmiotu,6,-0.00074470083588164,2
+attention_output,środkowe tokeny podmiotu,7,0.0001436432614932647,2
+attention_output,środkowe tokeny podmiotu,8,-0.0029895664235146226,2
+attention_output,środkowe tokeny podmiotu,9,-0.0036496420330368986,2
+attention_output,środkowe tokeny podmiotu,10,-0.0017659505292579249,2
+attention_output,środkowe tokeny podmiotu,11,-0.003656107935561611,2
+attention_output,środkowe tokeny podmiotu,12,-0.0037612900629174304,2
+attention_output,środkowe tokeny podmiotu,13,-0.005473524509528493,2
+attention_output,środkowe tokeny podmiotu,14,-0.0036568100338547228,2
+attention_output,środkowe tokeny podmiotu,15,-0.0019992564942871373,2
+attention_output,środkowe tokeny podmiotu,16,0.0009077250777477256,2
+attention_output,środkowe tokeny podmiotu,17,0.0005514366165640544,2
+attention_output,środkowe tokeny podmiotu,18,0.005357216564608771,2
+attention_output,środkowe tokeny podmiotu,19,0.006591680173518482,2
+attention_output,środkowe tokeny podmiotu,20,0.009325813713187577,2
+attention_output,środkowe tokeny podmiotu,21,0.011664230539716979,2
+attention_output,środkowe tokeny podmiotu,22,0.011700552969440673,2
+attention_output,środkowe tokeny podmiotu,23,0.014417014388093069,2
+attention_output,środkowe tokeny podmiotu,24,0.013103150648314042,2
+attention_output,środkowe tokeny podmiotu,25,0.015476940895193862,2
+attention_output,środkowe tokeny podmiotu,26,0.020549477009766393,2
+attention_output,środkowe tokeny podmiotu,27,0.019756404080628825,2
+attention_output,środkowe tokeny podmiotu,28,0.024411061185878477,2
+attention_output,środkowe tokeny podmiotu,29,0.024348085318959357,2
+attention_output,środkowe tokeny podmiotu,30,0.019155876896721602,2
+attention_output,środkowe tokeny podmiotu,31,0.014375738145004228,2
+attention_output,środkowe tokeny podmiotu,32,0.012851603286240066,2
+attention_output,środkowe tokeny podmiotu,33,0.010052912630020276,2
+attention_output,środkowe tokeny podmiotu,34,0.00975502414798569,2
+attention_output,środkowe tokeny podmiotu,35,0.008149086766361422,2
+attention_output,środkowe tokeny podmiotu,36,0.004185181777276166,2
+attention_output,środkowe tokeny podmiotu,37,0.003906363935179737,2
+attention_output,środkowe tokeny podmiotu,38,0.0005300642612851103,2
+attention_output,środkowe tokeny podmiotu,39,4.11859828282021e-05,2
+attention_output,środkowe tokeny podmiotu,40,7.41443735840265e-05,2
+attention_output,środkowe tokeny podmiotu,41,4.2275145591010206e-05,2
+attention_output,środkowe tokeny podmiotu,42,0.00033153918793707026,2
+attention_output,środkowe tokeny podmiotu,43,0.00018200423878220304,2
+attention_output,środkowe tokeny podmiotu,44,0.00014138706228925785,2
+attention_output,środkowe tokeny podmiotu,45,0.00017892333595913526,2
+attention_output,środkowe tokeny podmiotu,46,0.00011583025117579569,2
+attention_output,środkowe tokeny podmiotu,47,5.977961480843108e-05,2
+block_output,dalsze tokeny,0,-0.0024905261004512097,4
+block_output,dalsze tokeny,1,-0.00367927267966662,4
+block_output,dalsze tokeny,2,-0.005454593055342545,4
+block_output,dalsze tokeny,3,-0.005571321779468804,4
+block_output,dalsze tokeny,4,-0.005658863257471159,4
+block_output,dalsze tokeny,5,-0.005455800530538709,4
+block_output,dalsze tokeny,6,-0.004710229041570281,4
+block_output,dalsze tokeny,7,-0.004195570863624502,4
+block_output,dalsze tokeny,8,-0.0031134914571403303,4
+block_output,dalsze tokeny,9,-0.002289324541984439,4
+block_output,dalsze tokeny,10,-0.0018285526594572022,4
+block_output,dalsze tokeny,11,-0.0013515605938057053,4
+block_output,dalsze tokeny,12,0.0006360552004652383,4
+block_output,dalsze tokeny,13,0.0006934105051400049,4
+block_output,dalsze tokeny,14,0.0014716650585280845,4
+block_output,dalsze tokeny,15,0.0029087608982851197,4
+block_output,dalsze tokeny,16,0.004341289594139805,4
+block_output,dalsze tokeny,17,0.009619186519764275,4
+block_output,dalsze tokeny,18,0.010671644948275584,4
+block_output,dalsze tokeny,19,0.011803126208500339,4
+block_output,dalsze tokeny,20,0.013620332388348286,4
+block_output,dalsze tokeny,21,0.013721716743353948,4
+block_output,dalsze tokeny,22,0.013013353412824884,4
+block_output,dalsze tokeny,23,0.011565016320668774,4
+block_output,dalsze tokeny,24,0.013604685360789154,4
+block_output,dalsze tokeny,25,0.011208962687381755,4
+block_output,dalsze tokeny,26,0.01008073292984281,4
+block_output,dalsze tokeny,27,0.010550020743815166,4
+block_output,dalsze tokeny,28,0.00962106629070547,4
+block_output,dalsze tokeny,29,0.008919288095783386,4
+block_output,dalsze tokeny,30,0.010162987850241435,4
+block_output,dalsze tokeny,31,0.007284943318359712,4
+block_output,dalsze tokeny,32,0.00732594817186414,4
+block_output,dalsze tokeny,33,0.006908024256631848,4
+block_output,dalsze tokeny,34,0.006704972478414695,4
+block_output,dalsze tokeny,35,0.006313643406588796,4
+block_output,dalsze tokeny,36,0.004977291683660487,4
+block_output,dalsze tokeny,37,0.004553987659258571,4
+block_output,dalsze tokeny,38,0.0040868675590095445,4
+block_output,dalsze tokeny,39,0.004328544375656951,4
+block_output,dalsze tokeny,40,0.0039816895666744635,4
+block_output,dalsze tokeny,41,0.004167824741297881,4
+block_output,dalsze tokeny,42,0.00392040865589955,4
+block_output,dalsze tokeny,43,0.0036775346486562673,4
+block_output,dalsze tokeny,44,0.0033436808572009117,4
+block_output,dalsze tokeny,45,0.00034503018296776265,4
+block_output,dalsze tokeny,46,0.0003375837997748154,4
+block_output,dalsze tokeny,47,-1.2460893971578432e-16,4
+block_output,ostatni token podmiotu,0,0.45144405801908477,5
+block_output,ostatni token podmiotu,1,0.4844277865237482,5
+block_output,ostatni token podmiotu,2,0.5145177587033445,5
+block_output,ostatni token podmiotu,3,0.5641348943278025,5
+block_output,ostatni token podmiotu,4,0.6566584940324989,5
+block_output,ostatni token podmiotu,5,0.7104119986417471,5
+block_output,ostatni token podmiotu,6,0.7321356134681826,5
+block_output,ostatni token podmiotu,7,0.7600571706927906,5
+block_output,ostatni token podmiotu,8,0.77464269544819,5
+block_output,ostatni token podmiotu,9,0.8125355585610942,5
+block_output,ostatni token podmiotu,10,0.8478211595958454,5
+block_output,ostatni token podmiotu,11,0.873241302353495,5
+block_output,ostatni token podmiotu,12,0.8939817400545594,5
+block_output,ostatni token podmiotu,13,0.902052279869204,5
+block_output,ostatni token podmiotu,14,0.7795347420618748,5
+block_output,ostatni token podmiotu,15,0.7581295056480717,5
+block_output,ostatni token podmiotu,16,0.6823157920691629,5
+block_output,ostatni token podmiotu,17,0.5121971600895299,5
+block_output,ostatni token podmiotu,18,0.45065450153547537,5
+block_output,ostatni token podmiotu,19,0.41265817102227664,5
+block_output,ostatni token podmiotu,20,0.4114745890147703,5
+block_output,ostatni token podmiotu,21,0.3778255553668377,5
+block_output,ostatni token podmiotu,22,0.33880016129537693,5
+block_output,ostatni token podmiotu,23,0.2998040120459515,5
+block_output,ostatni token podmiotu,24,0.2905877921104475,5
+block_output,ostatni token podmiotu,25,0.2673888405862003,5
+block_output,ostatni token podmiotu,26,0.22471502868803644,5
+block_output,ostatni token podmiotu,27,0.20391879547780892,5
+block_output,ostatni token podmiotu,28,0.18800237249563134,5
+block_output,ostatni token podmiotu,29,0.1717744426327442,5
+block_output,ostatni token podmiotu,30,0.14948638791821062,5
+block_output,ostatni token podmiotu,31,0.12772262046514818,5
+block_output,ostatni token podmiotu,32,0.09394761692281975,5
+block_output,ostatni token podmiotu,33,0.08776094250061454,5
+block_output,ostatni token podmiotu,34,0.08046944276791577,5
+block_output,ostatni token podmiotu,35,0.06142757783518036,5
+block_output,ostatni token podmiotu,36,0.038941019192864926,5
+block_output,ostatni token podmiotu,37,0.029272211066825583,5
+block_output,ostatni token podmiotu,38,0.025666002900204942,5
+block_output,ostatni token podmiotu,39,0.01877855756617556,5
+block_output,ostatni token podmiotu,40,0.016828498457269636,5
+block_output,ostatni token podmiotu,41,0.02351414744550811,5
+block_output,ostatni token podmiotu,42,0.007974685167987619,5
+block_output,ostatni token podmiotu,43,0.010254205985274783,5
+block_output,ostatni token podmiotu,44,0.005189284326626478,5
+block_output,ostatni token podmiotu,45,0.001858683167946716,5
+block_output,ostatni token podmiotu,46,0.0007010320910025172,5
+block_output,ostatni token podmiotu,47,-9.968715177262746e-17,5
+block_output,ostatni token zdania,0,1.0232503669261456e-05,5
+block_output,ostatni token zdania,1,0.0005721461666704546,5
+block_output,ostatni token zdania,2,0.0005117958571683012,5
+block_output,ostatni token zdania,3,0.0015451627414382477,5
+block_output,ostatni token zdania,4,0.003264268233993834,5
+block_output,ostatni token zdania,5,0.005562616840158005,5
+block_output,ostatni token zdania,6,0.00594973160333718,5
+block_output,ostatni token zdania,7,0.00813730371260119,5
+block_output,ostatni token zdania,8,0.008735826450855202,5
+block_output,ostatni token zdania,9,0.007864994815344296,5
+block_output,ostatni token zdania,10,0.008533508576329712,5
+block_output,ostatni token zdania,11,0.00929985009655677,5
+block_output,ostatni token zdania,12,0.008723343278680133,5
+block_output,ostatni token zdania,13,0.010157532220482348,5
+block_output,ostatni token zdania,14,0.013081459268259595,5
+block_output,ostatni token zdania,15,0.017537962101080946,5
+block_output,ostatni token zdania,16,0.026376659168674887,5
+block_output,ostatni token zdania,17,0.03920576702624089,5
+block_output,ostatni token zdania,18,0.05074417526744007,5
+block_output,ostatni token zdania,19,0.061861222693175455,5
+block_output,ostatni token zdania,20,0.06854025309188384,5
+block_output,ostatni token zdania,21,0.09260293692711923,5
+block_output,ostatni token zdania,22,0.10298832060878364,5
+block_output,ostatni token zdania,23,0.11741303763712763,5
+block_output,ostatni token zdania,24,0.17201447937810252,5
+block_output,ostatni token zdania,25,0.18462094806250087,5
+block_output,ostatni token zdania,26,0.22488681958747114,5
+block_output,ostatni token zdania,27,0.307826101685746,5
+block_output,ostatni token zdania,28,0.33163305586041086,5
+block_output,ostatni token zdania,29,0.4675919480819819,5
+block_output,ostatni token zdania,30,0.5823409127133632,5
+block_output,ostatni token zdania,31,0.6394443354817778,5
+block_output,ostatni token zdania,32,0.7320899432250914,5
+block_output,ostatni token zdania,33,0.7875494367766491,5
+block_output,ostatni token zdania,34,0.8202839378998709,5
+block_output,ostatni token zdania,35,0.8787160664054493,5
+block_output,ostatni token zdania,36,0.9468752973200569,5
+block_output,ostatni token zdania,37,0.9384390551476581,5
+block_output,ostatni token zdania,38,0.9321104723939326,5
+block_output,ostatni token zdania,39,0.9743122660667319,5
+block_output,ostatni token zdania,40,0.9645480332517853,5
+block_output,ostatni token zdania,41,0.9486914325764882,5
+block_output,ostatni token zdania,42,0.9380044913994542,5
+block_output,ostatni token zdania,43,0.9520158595773355,5
+block_output,ostatni token zdania,44,0.970277112772628,5
+block_output,ostatni token zdania,45,0.9843480774806282,5
+block_output,ostatni token zdania,46,0.9918102070680483,5
+block_output,ostatni token zdania,47,1.000001116055571,5
+block_output,pierwszy po podmiocie,0,-0.00042007226621400626,4
+block_output,pierwszy po podmiocie,1,0.0006611359695524779,4
+block_output,pierwszy po podmiocie,2,0.0002497793036451414,4
+block_output,pierwszy po podmiocie,3,0.0017468283802334877,4
+block_output,pierwszy po podmiocie,4,0.0010176937137096997,4
+block_output,pierwszy po podmiocie,5,0.0010891270757161541,4
+block_output,pierwszy po podmiocie,6,0.0005892609115113831,4
+block_output,pierwszy po podmiocie,7,0.0019429573276085888,4
+block_output,pierwszy po podmiocie,8,0.0025420446970753495,4
+block_output,pierwszy po podmiocie,9,0.001669733609274143,4
+block_output,pierwszy po podmiocie,10,0.0011507336805157496,4
+block_output,pierwszy po podmiocie,11,0.0008080455455259897,4
+block_output,pierwszy po podmiocie,12,0.0017590037423505169,4
+block_output,pierwszy po podmiocie,13,0.0037670307828398713,4
+block_output,pierwszy po podmiocie,14,0.010570571135133437,4
+block_output,pierwszy po podmiocie,15,0.01703063486537358,4
+block_output,pierwszy po podmiocie,16,0.019821210835101848,4
+block_output,pierwszy po podmiocie,17,0.020744594836154318,4
+block_output,pierwszy po podmiocie,18,0.019920519083220622,4
+block_output,pierwszy po podmiocie,19,0.016143238455814897,4
+block_output,pierwszy po podmiocie,20,0.017567903308864964,4
+block_output,pierwszy po podmiocie,21,0.016234975559589145,4
+block_output,pierwszy po podmiocie,22,0.01533552727800617,4
+block_output,pierwszy po podmiocie,23,0.015436824622288793,4
+block_output,pierwszy po podmiocie,24,0.014356241368043459,4
+block_output,pierwszy po podmiocie,25,0.011389516170985627,4
+block_output,pierwszy po podmiocie,26,0.010140231710496786,4
+block_output,pierwszy po podmiocie,27,0.009437711104242515,4
+block_output,pierwszy po podmiocie,28,0.008841850666371307,4
+block_output,pierwszy po podmiocie,29,0.008712779541506378,4
+block_output,pierwszy po podmiocie,30,0.008919873820318714,4
+block_output,pierwszy po podmiocie,31,0.0059743944743999395,4
+block_output,pierwszy po podmiocie,32,0.003594636038622285,4
+block_output,pierwszy po podmiocie,33,0.003193254233088815,4
+block_output,pierwszy po podmiocie,34,0.0031167838861004835,4
+block_output,pierwszy po podmiocie,35,0.0022784919510224575,4
+block_output,pierwszy po podmiocie,36,0.0023082218952225775,4
+block_output,pierwszy po podmiocie,37,0.002045056068824172,4
+block_output,pierwszy po podmiocie,38,0.0018945079225297357,4
+block_output,pierwszy po podmiocie,39,0.002343370547394462,4
+block_output,pierwszy po podmiocie,40,0.0017772174896317364,4
+block_output,pierwszy po podmiocie,41,0.0015457799686221373,4
+block_output,pierwszy po podmiocie,42,0.0007362793751952504,4
+block_output,pierwszy po podmiocie,43,0.0004901573798068399,4
+block_output,pierwszy po podmiocie,44,0.00046133008787003577,4
+block_output,pierwszy po podmiocie,45,0.0001427685677719785,4
+block_output,pierwszy po podmiocie,46,0.00018219523348521094,4
+block_output,pierwszy po podmiocie,47,-1.2460893971578432e-16,4
+block_output,pierwszy token podmiotu,0,0.17221505535556403,4
+block_output,pierwszy token podmiotu,1,0.1618753817347109,4
+block_output,pierwszy token podmiotu,2,0.14414774825900128,4
+block_output,pierwszy token podmiotu,3,0.1427992547226603,4
+block_output,pierwszy token podmiotu,4,0.13405680906808468,4
+block_output,pierwszy token podmiotu,5,0.12825321071247917,4
+block_output,pierwszy token podmiotu,6,0.12629166506556352,4
+block_output,pierwszy token podmiotu,7,0.12704353987680353,4
+block_output,pierwszy token podmiotu,8,0.12325971112922127,4
+block_output,pierwszy token podmiotu,9,0.11718266123235803,4
+block_output,pierwszy token podmiotu,10,0.11793628071852887,4
+block_output,pierwszy token podmiotu,11,0.11646895640367455,4
+block_output,pierwszy token podmiotu,12,0.10355861862260013,4
+block_output,pierwszy token podmiotu,13,0.1001175269329896,4
+block_output,pierwszy token podmiotu,14,0.08000287196469034,4
+block_output,pierwszy token podmiotu,15,0.06785001691124011,4
+block_output,pierwszy token podmiotu,16,0.06723707896981651,4
+block_output,pierwszy token podmiotu,17,0.06311495907831169,4
+block_output,pierwszy token podmiotu,18,0.06157431329799083,4
+block_output,pierwszy token podmiotu,19,0.06015847981254906,4
+block_output,pierwszy token podmiotu,20,0.06311673299570822,4
+block_output,pierwszy token podmiotu,21,0.05579256039328453,4
+block_output,pierwszy token podmiotu,22,0.0526934807455464,4
+block_output,pierwszy token podmiotu,23,0.051309690052140144,4
+block_output,pierwszy token podmiotu,24,0.049273303280146,4
+block_output,pierwszy token podmiotu,25,0.0476592031463273,4
+block_output,pierwszy token podmiotu,26,0.04133926214806355,4
+block_output,pierwszy token podmiotu,27,0.039604834124527276,4
+block_output,pierwszy token podmiotu,28,0.03915403874530221,4
+block_output,pierwszy token podmiotu,29,0.03702277029734417,4
+block_output,pierwszy token podmiotu,30,0.02497556835324647,4
+block_output,pierwszy token podmiotu,31,0.01763649441315442,4
+block_output,pierwszy token podmiotu,32,0.016164477072804398,4
+block_output,pierwszy token podmiotu,33,0.01511788185752724,4
+block_output,pierwszy token podmiotu,34,0.012778705577785862,4
+block_output,pierwszy token podmiotu,35,0.00901219182498519,4
+block_output,pierwszy token podmiotu,36,0.007072610480674357,4
+block_output,pierwszy token podmiotu,37,0.004106260204874718,4
+block_output,pierwszy token podmiotu,38,0.004324839250718766,4
+block_output,pierwszy token podmiotu,39,0.004109293917318729,4
+block_output,pierwszy token podmiotu,40,0.001651967342671242,4
+block_output,pierwszy token podmiotu,41,0.0023778486568560324,4
+block_output,pierwszy token podmiotu,42,0.0021773106374032777,4
+block_output,pierwszy token podmiotu,43,0.000290065199293942,4
+block_output,pierwszy token podmiotu,44,0.0002000762082042745,4
+block_output,pierwszy token podmiotu,45,-0.00017827698054010912,4
+block_output,pierwszy token podmiotu,46,-0.00017301665812888105,4
+block_output,pierwszy token podmiotu,47,-4.383069111025923e-17,4
+block_output,środkowe tokeny podmiotu,0,0.31721622675535177,2
+block_output,środkowe tokeny podmiotu,1,0.3808962406523007,2
+block_output,środkowe tokeny podmiotu,2,0.4037172505944964,2
+block_output,środkowe tokeny podmiotu,3,0.41145032553952177,2
+block_output,środkowe tokeny podmiotu,4,0.3782644619824051,2
+block_output,środkowe tokeny podmiotu,5,0.36934523334924824,2
+block_output,środkowe tokeny podmiotu,6,0.3881988265512334,2
+block_output,środkowe tokeny podmiotu,7,0.39042492011442614,2
+block_output,środkowe tokeny podmiotu,8,0.3906903890087256,2
+block_output,środkowe tokeny podmiotu,9,0.3944213391138715,2
+block_output,środkowe tokeny podmiotu,10,0.3969618249690147,2
+block_output,środkowe tokeny podmiotu,11,0.38969072433687585,2
+block_output,środkowe tokeny podmiotu,12,0.38193983562650485,2
+block_output,środkowe tokeny podmiotu,13,0.3800530764005109,2
+block_output,środkowe tokeny podmiotu,14,0.3557352004417598,2
+block_output,środkowe tokeny podmiotu,15,0.3083495742196745,2
+block_output,środkowe tokeny podmiotu,16,0.2865319792190114,2
+block_output,środkowe tokeny podmiotu,17,0.236627889464884,2
+block_output,środkowe tokeny podmiotu,18,0.2366350707791524,2
+block_output,środkowe tokeny podmiotu,19,0.2241881777452355,2
+block_output,środkowe tokeny podmiotu,20,0.2312048524728049,2
+block_output,środkowe tokeny podmiotu,21,0.21677451930238845,2
+block_output,środkowe tokeny podmiotu,22,0.1898188009189418,2
+block_output,środkowe tokeny podmiotu,23,0.14172299903080676,2
+block_output,środkowe tokeny podmiotu,24,0.1294751613177875,2
+block_output,środkowe tokeny podmiotu,25,0.1234674494661181,2
+block_output,środkowe tokeny podmiotu,26,0.11965647555797392,2
+block_output,środkowe tokeny podmiotu,27,0.1216577624662261,2
+block_output,środkowe tokeny podmiotu,28,0.11601955073386927,2
+block_output,środkowe tokeny podmiotu,29,0.10404437908752304,2
+block_output,środkowe tokeny podmiotu,30,0.06431124440481893,2
+block_output,środkowe tokeny podmiotu,31,0.05199159122647991,2
+block_output,środkowe tokeny podmiotu,32,0.03548029460409346,2
+block_output,środkowe tokeny podmiotu,33,0.03226288110136378,2
+block_output,środkowe tokeny podmiotu,34,0.030057448457057934,2
+block_output,środkowe tokeny podmiotu,35,0.028021701210397338,2
+block_output,środkowe tokeny podmiotu,36,0.02544587590155477,2
+block_output,środkowe tokeny podmiotu,37,0.023307660030835772,2
+block_output,środkowe tokeny podmiotu,38,0.01893774658394912,2
+block_output,środkowe tokeny podmiotu,39,0.008938799251171243,2
+block_output,środkowe tokeny podmiotu,40,0.007282255064034796,2
+block_output,środkowe tokeny podmiotu,41,0.006020353076713569,2
+block_output,środkowe tokeny podmiotu,42,0.0031796046781003844,2
+block_output,środkowe tokeny podmiotu,43,0.0018878148260436,2
+block_output,środkowe tokeny podmiotu,44,0.001972651540561138,2
+block_output,środkowe tokeny podmiotu,45,0.00011054646098028432,2
+block_output,środkowe tokeny podmiotu,46,0.00012886085370948685,2
+block_output,środkowe tokeny podmiotu,47,-4.773560869160172e-17,2
+mlp_activation,dalsze tokeny,0,-0.006880988296302307,4
+mlp_activation,dalsze tokeny,1,-0.007358447673732091,4
+mlp_activation,dalsze tokeny,2,-0.009328806943324306,4
+mlp_activation,dalsze tokeny,3,-0.009698959581374508,4
+mlp_activation,dalsze tokeny,4,-0.0106428822710612,4
+mlp_activation,dalsze tokeny,5,-0.010748420742249389,4
+mlp_activation,dalsze tokeny,6,-0.010299418634211091,4
+mlp_activation,dalsze tokeny,7,-0.010591357471752279,4
+mlp_activation,dalsze tokeny,8,-0.006580548174183324,4
+mlp_activation,dalsze tokeny,9,-0.0065880197412332975,4
+mlp_activation,dalsze tokeny,10,-0.0059303062113376485,4
+mlp_activation,dalsze tokeny,11,-0.0063371167476804074,4
+mlp_activation,dalsze tokeny,12,-0.0031668578673893504,4
+mlp_activation,dalsze tokeny,13,-0.004275182551994964,4
+mlp_activation,dalsze tokeny,14,-0.0013805714673348866,4
+mlp_activation,dalsze tokeny,15,-0.002318446098761564,4
+mlp_activation,dalsze tokeny,16,-0.00012418667100939256,4
+mlp_activation,dalsze tokeny,17,0.0023503475580299612,4
+mlp_activation,dalsze tokeny,18,8.913715001771709e-05,4
+mlp_activation,dalsze tokeny,19,0.0037857787927433216,4
+mlp_activation,dalsze tokeny,20,0.0015901355276600523,4
+mlp_activation,dalsze tokeny,21,-0.0004455321916977819,4
+mlp_activation,dalsze tokeny,22,-0.0024520978602278233,4
+mlp_activation,dalsze tokeny,23,-0.0032505345553591673,4
+mlp_activation,dalsze tokeny,24,0.0004302742301288318,4
+mlp_activation,dalsze tokeny,25,0.0005321242291579525,4
+mlp_activation,dalsze tokeny,26,-0.000527326392337976,4
+mlp_activation,dalsze tokeny,27,6.969055899200033e-05,4
+mlp_activation,dalsze tokeny,28,-4.5700554368326065e-05,4
+mlp_activation,dalsze tokeny,29,0.0020715401257099275,4
+mlp_activation,dalsze tokeny,30,0.0008349321457181902,4
+mlp_activation,dalsze tokeny,31,0.002160537562029958,4
+mlp_activation,dalsze tokeny,32,0.004893297764373099,4
+mlp_activation,dalsze tokeny,33,0.004927970444722738,4
+mlp_activation,dalsze tokeny,34,0.0033403164577339647,4
+mlp_activation,dalsze tokeny,35,0.002454578687799847,4
+mlp_activation,dalsze tokeny,36,0.002127472416184092,4
+mlp_activation,dalsze tokeny,37,0.001596387850308605,4
+mlp_activation,dalsze tokeny,38,0.0015658556574813453,4
+mlp_activation,dalsze tokeny,39,0.0004415807242218369,4
+mlp_activation,dalsze tokeny,40,-5.946288610396617e-05,4
+mlp_activation,dalsze tokeny,41,0.00016740825758404187,4
+mlp_activation,dalsze tokeny,42,5.079373398454056e-05,4
+mlp_activation,dalsze tokeny,43,-0.0001270728135844628,4
+mlp_activation,dalsze tokeny,44,1.4835385708149969e-05,4
+mlp_activation,dalsze tokeny,45,-1.3004492257480071e-05,4
+mlp_activation,dalsze tokeny,46,0.00012795834090878716,4
+mlp_activation,dalsze tokeny,47,0.00015835178009456204,4
+mlp_activation,ostatni token podmiotu,0,0.46479359765868944,5
+mlp_activation,ostatni token podmiotu,1,0.477173216558192,5
+mlp_activation,ostatni token podmiotu,2,0.4939964292830331,5
+mlp_activation,ostatni token podmiotu,3,0.5096525332837762,5
+mlp_activation,ostatni token podmiotu,4,0.534379416446726,5
+mlp_activation,ostatni token podmiotu,5,0.5456749823725546,5
+mlp_activation,ostatni token podmiotu,6,0.5239487875926027,5
+mlp_activation,ostatni token podmiotu,7,0.5712621504936249,5
+mlp_activation,ostatni token podmiotu,8,0.40963538939922317,5
+mlp_activation,ostatni token podmiotu,9,0.42118842933041234,5
+mlp_activation,ostatni token podmiotu,10,0.4791723781522629,5
+mlp_activation,ostatni token podmiotu,11,0.5647795194610467,5
+mlp_activation,ostatni token podmiotu,12,0.5570008013943974,5
+mlp_activation,ostatni token podmiotu,13,0.48001252302122205,5
+mlp_activation,ostatni token podmiotu,14,0.3757531520967145,5
+mlp_activation,ostatni token podmiotu,15,0.38350830896157795,5
+mlp_activation,ostatni token podmiotu,16,0.3721629139575,5
+mlp_activation,ostatni token podmiotu,17,0.40493793082626695,5
+mlp_activation,ostatni token podmiotu,18,0.37005895658591165,5
+mlp_activation,ostatni token podmiotu,19,0.3840966188753647,5
+mlp_activation,ostatni token podmiotu,20,0.2972410490402422,5
+mlp_activation,ostatni token podmiotu,21,0.26500083737933033,5
+mlp_activation,ostatni token podmiotu,22,0.22407989182801794,5
+mlp_activation,ostatni token podmiotu,23,0.18852433357439063,5
+mlp_activation,ostatni token podmiotu,24,0.17712821676017007,5
+mlp_activation,ostatni token podmiotu,25,0.14206212744724828,5
+mlp_activation,ostatni token podmiotu,26,0.11772907972199671,5
+mlp_activation,ostatni token podmiotu,27,0.09563510631571637,5
+mlp_activation,ostatni token podmiotu,28,0.07935703452092269,5
+mlp_activation,ostatni token podmiotu,29,0.05733218609562331,5
+mlp_activation,ostatni token podmiotu,30,0.045092172042231114,5
+mlp_activation,ostatni token podmiotu,31,0.037860111240420505,5
+mlp_activation,ostatni token podmiotu,32,0.03604419747571651,5
+mlp_activation,ostatni token podmiotu,33,0.011899708629828617,5
+mlp_activation,ostatni token podmiotu,34,0.006583547624110902,5
+mlp_activation,ostatni token podmiotu,35,0.0015136125053886395,5
+mlp_activation,ostatni token podmiotu,36,-0.002020439619421651,5
+mlp_activation,ostatni token podmiotu,37,-0.0019144356086428214,5
+mlp_activation,ostatni token podmiotu,38,-0.0005542248977162635,5
+mlp_activation,ostatni token podmiotu,39,-0.0014269853923399509,5
+mlp_activation,ostatni token podmiotu,40,0.0028307062952677856,5
+mlp_activation,ostatni token podmiotu,41,0.00037690937070481085,5
+mlp_activation,ostatni token podmiotu,42,-0.0011062361778561673,5
+mlp_activation,ostatni token podmiotu,43,-0.0002722747151043817,5
+mlp_activation,ostatni token podmiotu,44,-0.0008256678575685025,5
+mlp_activation,ostatni token podmiotu,45,0.0002758862718970379,5
+mlp_activation,ostatni token podmiotu,46,-0.00017121845235813766,5
+mlp_activation,ostatni token podmiotu,47,0.000356527473951721,5
+mlp_activation,ostatni token zdania,0,0.0014093978646283242,5
+mlp_activation,ostatni token zdania,1,-0.00041122253238511065,5
+mlp_activation,ostatni token zdania,2,-3.140557879433561e-05,5
+mlp_activation,ostatni token zdania,3,0.0019200061908311733,5
+mlp_activation,ostatni token zdania,4,0.0014774403114534427,5
+mlp_activation,ostatni token zdania,5,0.0017636227446195189,5
+mlp_activation,ostatni token zdania,6,0.0010196713593483356,5
+mlp_activation,ostatni token zdania,7,0.00038343040617732466,5
+mlp_activation,ostatni token zdania,8,-0.008752134646644047,5
+mlp_activation,ostatni token zdania,9,-0.010535820158605606,5
+mlp_activation,ostatni token zdania,10,-0.015390247481302927,5
+mlp_activation,ostatni token zdania,11,-0.016082055163336433,5
+mlp_activation,ostatni token zdania,12,-0.019277822738678695,5
+mlp_activation,ostatni token zdania,13,-0.013071097111870305,5
+mlp_activation,ostatni token zdania,14,-0.01678010400303426,5
+mlp_activation,ostatni token zdania,15,-0.019035544340293954,5
+mlp_activation,ostatni token zdania,16,-0.014440745951588726,5
+mlp_activation,ostatni token zdania,17,-0.011355324393827892,5
+mlp_activation,ostatni token zdania,18,-0.013110543904063493,5
+mlp_activation,ostatni token zdania,19,-0.02462944174248465,5
+mlp_activation,ostatni token zdania,20,-0.02036423159542402,5
+mlp_activation,ostatni token zdania,21,-0.0018107932760390113,5
+mlp_activation,ostatni token zdania,22,-0.009871645276800959,5
+mlp_activation,ostatni token zdania,23,0.005184922745454764,5
+mlp_activation,ostatni token zdania,24,0.010991797752792746,5
+mlp_activation,ostatni token zdania,25,0.011593628604360154,5
+mlp_activation,ostatni token zdania,26,0.014882080695331212,5
+mlp_activation,ostatni token zdania,27,0.03306370539961458,5
+mlp_activation,ostatni token zdania,28,0.05768859639992931,5
+mlp_activation,ostatni token zdania,29,0.07940090278745371,5
+mlp_activation,ostatni token zdania,30,0.08589163345650856,5
+mlp_activation,ostatni token zdania,31,0.10389682628784622,5
+mlp_activation,ostatni token zdania,32,0.13278446426543725,5
+mlp_activation,ostatni token zdania,33,0.14557378335518015,5
+mlp_activation,ostatni token zdania,34,0.16379667974546488,5
+mlp_activation,ostatni token zdania,35,0.17352765060891134,5
+mlp_activation,ostatni token zdania,36,0.17070873077334453,5
+mlp_activation,ostatni token zdania,37,0.16326975689638348,5
+mlp_activation,ostatni token zdania,38,0.13291204676414403,5
+mlp_activation,ostatni token zdania,39,0.08654930307526502,5
+mlp_activation,ostatni token zdania,40,0.062168870393782535,5
+mlp_activation,ostatni token zdania,41,0.027400141721645305,5
+mlp_activation,ostatni token zdania,42,0.0052084406172748605,5
+mlp_activation,ostatni token zdania,43,0.010235103992643449,5
+mlp_activation,ostatni token zdania,44,0.01713076103931434,5
+mlp_activation,ostatni token zdania,45,0.014097459685515906,5
+mlp_activation,ostatni token zdania,46,0.006607497961876823,5
+mlp_activation,ostatni token zdania,47,0.00550595891333254,5
+mlp_activation,pierwszy po podmiocie,0,-7.764429145281704e-06,4
+mlp_activation,pierwszy po podmiocie,1,-0.0024828643347151493,4
+mlp_activation,pierwszy po podmiocie,2,-0.00354780430411389,4
+mlp_activation,pierwszy po podmiocie,3,-0.003074593034775656,4
+mlp_activation,pierwszy po podmiocie,4,-0.0023567098459654893,4
+mlp_activation,pierwszy po podmiocie,5,-0.0018804395460448476,4
+mlp_activation,pierwszy po podmiocie,6,-0.005270575930531423,4
+mlp_activation,pierwszy po podmiocie,7,-0.01076621214178643,4
+mlp_activation,pierwszy po podmiocie,8,-0.007249323915700824,4
+mlp_activation,pierwszy po podmiocie,9,-0.0016384956639260552,4
+mlp_activation,pierwszy po podmiocie,10,0.00043752006226235873,4
+mlp_activation,pierwszy po podmiocie,11,0.004889779101320645,4
+mlp_activation,pierwszy po podmiocie,12,0.005503489337841265,4
+mlp_activation,pierwszy po podmiocie,13,0.00310037225955272,4
+mlp_activation,pierwszy po podmiocie,14,0.0013049912232858903,4
+mlp_activation,pierwszy po podmiocie,15,0.0010408751039418735,4
+mlp_activation,pierwszy po podmiocie,16,0.002461812981076128,4
+mlp_activation,pierwszy po podmiocie,17,0.005396091366266259,4
+mlp_activation,pierwszy po podmiocie,18,0.0026636917088167142,4
+mlp_activation,pierwszy po podmiocie,19,-0.001742834402249276,4
+mlp_activation,pierwszy po podmiocie,20,-0.004822147516843868,4
+mlp_activation,pierwszy po podmiocie,21,-0.00886421703715974,4
+mlp_activation,pierwszy po podmiocie,22,-0.010877657000645434,4
+mlp_activation,pierwszy po podmiocie,23,-0.006232832141597748,4
+mlp_activation,pierwszy po podmiocie,24,-0.005920616899760111,4
+mlp_activation,pierwszy po podmiocie,25,-0.0027636131696306323,4
+mlp_activation,pierwszy po podmiocie,26,-0.0013829190406212334,4
+mlp_activation,pierwszy po podmiocie,27,-0.002919597593978162,4
+mlp_activation,pierwszy po podmiocie,28,0.0022587844307923165,4
+mlp_activation,pierwszy po podmiocie,29,0.0013683469051506921,4
+mlp_activation,pierwszy po podmiocie,30,0.0014380224389332252,4
+mlp_activation,pierwszy po podmiocie,31,0.0023616568419782135,4
+mlp_activation,pierwszy po podmiocie,32,0.002059646436108374,4
+mlp_activation,pierwszy po podmiocie,33,0.0008150922681964889,4
+mlp_activation,pierwszy po podmiocie,34,8.407493511300722e-05,4
+mlp_activation,pierwszy po podmiocie,35,0.00017231672388989718,4
+mlp_activation,pierwszy po podmiocie,36,6.808045361456853e-08,4
+mlp_activation,pierwszy po podmiocie,37,0.00012529633943896874,4
+mlp_activation,pierwszy po podmiocie,38,0.00010127993385463735,4
+mlp_activation,pierwszy po podmiocie,39,8.55709209369364e-06,4
+mlp_activation,pierwszy po podmiocie,40,-0.0001698833262165821,4
+mlp_activation,pierwszy po podmiocie,41,-0.00044195082628824777,4
+mlp_activation,pierwszy po podmiocie,42,-0.00023539384650551426,4
+mlp_activation,pierwszy po podmiocie,43,-0.00012349019815112506,4
+mlp_activation,pierwszy po podmiocie,44,-0.000169668397520492,4
+mlp_activation,pierwszy po podmiocie,45,-0.0003408180054308742,4
+mlp_activation,pierwszy po podmiocie,46,-1.6868985566104837e-05,4
+mlp_activation,pierwszy po podmiocie,47,-3.1569167357679685e-05,4
+mlp_activation,pierwszy token podmiotu,0,0.17546716917274732,4
+mlp_activation,pierwszy token podmiotu,1,0.17564446972891573,4
+mlp_activation,pierwszy token podmiotu,2,0.1753175415546355,4
+mlp_activation,pierwszy token podmiotu,3,0.1754358078194035,4
+mlp_activation,pierwszy token podmiotu,4,0.17553087234836137,4
+mlp_activation,pierwszy token podmiotu,5,0.17549943222098152,4
+mlp_activation,pierwszy token podmiotu,6,0.14885200985224092,4
+mlp_activation,pierwszy token podmiotu,7,0.1760781028833704,4
+mlp_activation,pierwszy token podmiotu,8,0.060881914295736174,4
+mlp_activation,pierwszy token podmiotu,9,0.033216604342290734,4
+mlp_activation,pierwszy token podmiotu,10,0.0006402157794946628,4
+mlp_activation,pierwszy token podmiotu,11,0.012652730567014573,4
+mlp_activation,pierwszy token podmiotu,12,0.027373441149506662,4
+mlp_activation,pierwszy token podmiotu,13,0.032579567358775006,4
+mlp_activation,pierwszy token podmiotu,14,0.038248022009702544,4
+mlp_activation,pierwszy token podmiotu,15,0.04594629513864235,4
+mlp_activation,pierwszy token podmiotu,16,0.03430374305189991,4
+mlp_activation,pierwszy token podmiotu,17,0.03569260318895243,4
+mlp_activation,pierwszy token podmiotu,18,0.045397491835668526,4
+mlp_activation,pierwszy token podmiotu,19,0.04317797423347892,4
+mlp_activation,pierwszy token podmiotu,20,0.03487535537732065,4
+mlp_activation,pierwszy token podmiotu,21,0.039480980311910344,4
+mlp_activation,pierwszy token podmiotu,22,0.03028562477130487,4
+mlp_activation,pierwszy token podmiotu,23,0.035272569212300445,4
+mlp_activation,pierwszy token podmiotu,24,0.03737921299928739,4
+mlp_activation,pierwszy token podmiotu,25,0.02985057769573294,4
+mlp_activation,pierwszy token podmiotu,26,0.03205085258901212,4
+mlp_activation,pierwszy token podmiotu,27,0.028192442915480072,4
+mlp_activation,pierwszy token podmiotu,28,0.023674723669106487,4
+mlp_activation,pierwszy token podmiotu,29,0.021692427241473716,4
+mlp_activation,pierwszy token podmiotu,30,0.017375328144163173,4
+mlp_activation,pierwszy token podmiotu,31,0.014799466870790394,4
+mlp_activation,pierwszy token podmiotu,32,0.012565829554594881,4
+mlp_activation,pierwszy token podmiotu,33,0.004957824724078399,4
+mlp_activation,pierwszy token podmiotu,34,0.004991523489651181,4
+mlp_activation,pierwszy token podmiotu,35,0.0025817067356227936,4
+mlp_activation,pierwszy token podmiotu,36,-0.0006831225670477158,4
+mlp_activation,pierwszy token podmiotu,37,-0.0005002350850587138,4
+mlp_activation,pierwszy token podmiotu,38,-0.00013675744069616754,4
+mlp_activation,pierwszy token podmiotu,39,-0.0006706541849421368,4
+mlp_activation,pierwszy token podmiotu,40,-0.0004438886765023944,4
+mlp_activation,pierwszy token podmiotu,41,-0.00016641824286929492,4
+mlp_activation,pierwszy token podmiotu,42,0.00038773629678226913,4
+mlp_activation,pierwszy token podmiotu,43,0.0010845741725559915,4
+mlp_activation,pierwszy token podmiotu,44,0.0009160948190640914,4
+mlp_activation,pierwszy token podmiotu,45,0.0007487325771120122,4
+mlp_activation,pierwszy token podmiotu,46,0.0004695033923452376,4
+mlp_activation,pierwszy token podmiotu,47,-4.696758560187282e-05,4
+mlp_activation,środkowe tokeny podmiotu,0,0.3439944233269598,2
+mlp_activation,środkowe tokeny podmiotu,1,0.33918598364084357,2
+mlp_activation,środkowe tokeny podmiotu,2,0.3716587381106077,2
+mlp_activation,środkowe tokeny podmiotu,3,0.39130306400720316,2
+mlp_activation,środkowe tokeny podmiotu,4,0.40206452155710615,2
+mlp_activation,środkowe tokeny podmiotu,5,0.38663068999050726,2
+mlp_activation,środkowe tokeny podmiotu,6,0.35734915724822425,2
+mlp_activation,środkowe tokeny podmiotu,7,0.3296132767996496,2
+mlp_activation,środkowe tokeny podmiotu,8,0.21198143471945766,2
+mlp_activation,środkowe tokeny podmiotu,9,0.2433109910806615,2
+mlp_activation,środkowe tokeny podmiotu,10,0.19923565470190016,2
+mlp_activation,środkowe tokeny podmiotu,11,0.2470007769454186,2
+mlp_activation,środkowe tokeny podmiotu,12,0.22790058216943918,2
+mlp_activation,środkowe tokeny podmiotu,13,0.26432181625853307,2
+mlp_activation,środkowe tokeny podmiotu,14,0.24745631036780902,2
+mlp_activation,środkowe tokeny podmiotu,15,0.2726509446602749,2
+mlp_activation,środkowe tokeny podmiotu,16,0.28907339421224154,2
+mlp_activation,środkowe tokeny podmiotu,17,0.29924834775078574,2
+mlp_activation,środkowe tokeny podmiotu,18,0.2748908722630926,2
+mlp_activation,środkowe tokeny podmiotu,19,0.22714517489909344,2
+mlp_activation,środkowe tokeny podmiotu,20,0.11791050659920951,2
+mlp_activation,środkowe tokeny podmiotu,21,0.09683504760552318,2
+mlp_activation,środkowe tokeny podmiotu,22,0.1208741505833345,2
+mlp_activation,środkowe tokeny podmiotu,23,0.08002076892073595,2
+mlp_activation,środkowe tokeny podmiotu,24,0.07066901690974908,2
+mlp_activation,środkowe tokeny podmiotu,25,0.05080751901549378,2
+mlp_activation,środkowe tokeny podmiotu,26,0.04070224430188108,2
+mlp_activation,środkowe tokeny podmiotu,27,0.028302942013685634,2
+mlp_activation,środkowe tokeny podmiotu,28,0.023426729405001144,2
+mlp_activation,środkowe tokeny podmiotu,29,0.02451481444925768,2
+mlp_activation,środkowe tokeny podmiotu,30,0.024423015637464567,2
+mlp_activation,środkowe tokeny podmiotu,31,0.020325312361931233,2
+mlp_activation,środkowe tokeny podmiotu,32,0.017853086269415508,2
+mlp_activation,środkowe tokeny podmiotu,33,0.009983058479518015,2
+mlp_activation,środkowe tokeny podmiotu,34,0.009040763113774762,2
+mlp_activation,środkowe tokeny podmiotu,35,0.00685465376589939,2
+mlp_activation,środkowe tokeny podmiotu,36,0.0051920960028454975,2
+mlp_activation,środkowe tokeny podmiotu,37,0.00394622903964344,2
+mlp_activation,środkowe tokeny podmiotu,38,0.004660832646383395,2
+mlp_activation,środkowe tokeny podmiotu,39,0.003313940869857884,2
+mlp_activation,środkowe tokeny podmiotu,40,0.002130927910576793,2
+mlp_activation,środkowe tokeny podmiotu,41,0.001283138826510968,2
+mlp_activation,środkowe tokeny podmiotu,42,0.0005604268031031924,2
+mlp_activation,środkowe tokeny podmiotu,43,2.9036340204425277e-05,2
+mlp_activation,środkowe tokeny podmiotu,44,8.919901618050202e-05,2
+mlp_activation,środkowe tokeny podmiotu,45,0.000139349393560906,2
+mlp_activation,środkowe tokeny podmiotu,46,8.490190042147739e-05,2
+mlp_activation,środkowe tokeny podmiotu,47,-4.063415818667677e-06,2

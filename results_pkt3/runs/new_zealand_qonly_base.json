@@ -1,0 +1,339 @@
+{
+ "key": "new_zealand_qonly",
+ "model": "base",
+ "gold": false,
+ "question": "is all of new zealand in the same time zone",
+ "passage": "Time in New Zealand, by law, is divided into two standard time zones. The main islands use New Zealand Standard Time (NZST), 12 hours in advance of Coordinated Universal Time (UTC) / military M (Mike), while the outlying Chatham Islands use Chatham Standard Time (CHAST), 12 hours 45 minutes in advance of UTC / military M^ (Mike-Three).",
+ "noise": [
+  "new zealand"
+ ],
+ "tokens": [
+  "Time",
+  "in",
+  "New",
+  "Zealand",
+  ",",
+  "by",
+  "law",
+  ",",
+  "is",
+  "divided",
+  "into",
+  "two",
+  "standard",
+  "time",
+  "zones",
+  ".",
+  "The",
+  "main",
+  "islands",
+  "use",
+  "New",
+  "Zealand",
+  "Standard",
+  "Time",
+  "(",
+  "NZ",
+  "ST",
+  "),",
+  "12",
+  "hours",
+  "in",
+  "advance",
+  "of",
+  "Coord",
+  "inated",
+  "Universal",
+  "Time",
+  "(",
+  "UTC",
+  ")",
+  "/",
+  "military",
+  "M",
+  "(",
+  "Mike",
+  "),",
+  "while",
+  "the",
+  "out",
+  "lying",
+  "Ch",
+  "atham",
+  "Islands",
+  "use",
+  "Ch",
+  "atham",
+  "Standard",
+  "Time",
+  "(",
+  "CH",
+  "AST",
+  "),",
+  "12",
+  "hours",
+  "45",
+  "minutes",
+  "in",
+  "advance",
+  "of",
+  "UTC",
+  "/",
+  "military",
+  "M",
+  "^",
+  "(",
+  "Mike",
+  "-",
+  "Three",
+  ").",
+  "·",
+  "Question",
+  ":",
+  "is",
+  "all",
+  "of",
+  "new",
+  "zeal",
+  "and",
+  "in",
+  "the",
+  "same",
+  "time",
+  "zone",
+  "?",
+  "·",
+  "Answer",
+  ":"
+ ],
+ "noised": [
+  85,
+  86,
+  87
+ ],
+ "rows": [
+  {
+   "positions": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[0–16] pasaż"
+  },
+  {
+   "positions": [
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[17–33] pasaż"
+  },
+  {
+   "positions": [
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[34–50] pasaż"
+  },
+  {
+   "positions": [
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[51–67] pasaż"
+  },
+  {
+   "positions": [
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[68–78] pasaż"
+  },
+  {
+   "positions": [
+    79,
+    80,
+    81
+   ],
+   "role": "reszta promptu",
+   "label": "[79–81] prompt"
+  },
+  {
+   "positions": [
+    82
+   ],
+   "role": "reszta pytania",
+   "label": "82 is"
+  },
+  {
+   "positions": [
+    83
+   ],
+   "role": "reszta pytania",
+   "label": "83 all"
+  },
+  {
+   "positions": [
+    84
+   ],
+   "role": "reszta pytania",
+   "label": "84 of"
+  },
+  {
+   "positions": [
+    85
+   ],
+   "role": "podmiot w pytaniu: wcześniejsze",
+   "label": "85 new*"
+  },
+  {
+   "positions": [
+    86
+   ],
+   "role": "podmiot w pytaniu: wcześniejsze",
+   "label": "86 zeal*"
+  },
+  {
+   "positions": [
+    87
+   ],
+   "role": "podmiot w pytaniu: ostatni token",
+   "label": "87 and*"
+  },
+  {
+   "positions": [
+    88
+   ],
+   "role": "reszta pytania",
+   "label": "88 in"
+  },
+  {
+   "positions": [
+    89
+   ],
+   "role": "reszta pytania",
+   "label": "89 the"
+  },
+  {
+   "positions": [
+    90
+   ],
+   "role": "reszta pytania",
+   "label": "90 same"
+  },
+  {
+   "positions": [
+    91
+   ],
+   "role": "reszta pytania",
+   "label": "91 time"
+  },
+  {
+   "positions": [
+    92
+   ],
+   "role": "reszta pytania",
+   "label": "92 zone"
+  },
+  {
+   "positions": [
+    93
+   ],
+   "role": "reszta pytania",
+   "label": "93 ?"
+  },
+  {
+   "positions": [
+    94,
+    95
+   ],
+   "role": "reszta promptu",
+   "label": "[94–95] prompt"
+  },
+  {
+   "positions": [
+    96
+   ],
+   "role": "ostatni token",
+   "label": "96 :"
+  }
+ ],
+ "probs": {
+  "p_no_clean": 0.30774471163749695,
+  "p_yes_clean": 0.15271715819835663,
+  "p_no_corr": 0.2829839587211609,
+  "p_yes_corr": 0.19087736308574677
+ }
+}

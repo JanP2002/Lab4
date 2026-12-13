@@ -1,0 +1,15 @@
+key,prompt,answer,rank,p_clean,p_corrupted,top3,accepted
+miles,Miles Davis plays the,trumpet,1,0.0865926593542099,0.005002347286790609,"trumpet (0.09), piano (0.09), sax (0.05)",False
+colosseum,The Colosseum is located in the city of,Rome,1,0.5678629875183105,0.003864228492602706,"Rome (0.57), Naples (0.09), Ver (0.06)",True
+merkel,The mother tongue of Angela Merkel is,German,1,0.7491596937179565,0.2614658772945404,"German (0.75), the (0.03), a (0.02)",True
+japan,The capital of Japan is,Tokyo,1,0.2376437932252884,0.12460637092590332,"Tokyo (0.24), the (0.07), a (0.05)",False
+iphone,The iPhone was developed by,Apple,1,0.30213555693626404,0.08738424628973007,"Apple (0.30), Steve (0.26), a (0.10)",True
+lebron,LeBron James professionally plays the sport of,basketball,1,0.941727876663208,0.04063735529780388,"basketball (0.94), hoops (0.01), professional (0.01)",True
+brazil,The official language of Brazil is,Portuguese,1,0.9429281949996948,0.40872374176979065,"Portuguese (0.94), Spanish (0.01), English (0.01)",True
+microsoft,Microsoft was founded by Bill,Gates,1,0.9981228709220886,0.5091601014137268,"Gates (1.00), Hew (0.00), and (0.00)",False
+eiffel,The Eiffel Tower is located in the city of,Paris,1,0.9340544939041138,0.0047140223905444145,"Paris (0.93), E (0.01), the (0.00)",True
+hamlet,The play Hamlet was written by,William,1,0.4966418147087097,0.01870597153902054,"William (0.50), Shakespeare (0.13), the (0.08)",True
+romeo,Romeo and Juliet was written by William,Shakespeare,1,0.9896895885467529,0.285515695810318,"Shakespeare (0.99), Make (0.00), Sh (0.00)",True
+hendrix,Jimi Hendrix was famous for playing the,guitar,1,0.18018211424350739,0.01786399818956852,"guitar (0.18), electric (0.15), blues (0.13)",False
+france,The capital city of France is,Paris,27,0.005356027744710445,0.00782726425677538,"the (0.10), a (0.10), home (0.04)",False
+russia,The capital of Russia is,Moscow,1,0.1986485719680786,0.127546027302742,"Moscow (0.20), the (0.07), St (0.07)",False

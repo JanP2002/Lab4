@@ -1,0 +1,14 @@
+{
+  "model": "gpt2-xl",
+  "prompt": "The iPhone was developed by",
+  "subject_positions": [
+    1
+  ],
+  "answer_ids": [
+    4196
+  ],
+  "n_samples": 10,
+  "seed": 1,
+  "noise_level": 0.13462981581687927,
+  "window": 10
+}

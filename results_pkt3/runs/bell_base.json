@@ -1,0 +1,303 @@
+{
+ "key": "bell",
+ "model": "base",
+ "gold": true,
+ "question": "did alexander graham bell propose answering the phone with ahoy",
+ "passage": "Alexander Graham Bell originally suggested 'ahoy-hoy' be adopted as the standard greeting when answering a telephone, before 'hello' (suggested by Thomas Edison) became common.",
+ "noise": [
+  "alexander graham bell"
+ ],
+ "tokens": [
+  "Alexander",
+  "Graham",
+  "Bell",
+  "originally",
+  "suggested",
+  "'",
+  "ah",
+  "oy",
+  "-",
+  "h",
+  "oy",
+  "'",
+  "be",
+  "adopted",
+  "as",
+  "the",
+  "standard",
+  "greeting",
+  "when",
+  "answering",
+  "a",
+  "telephone",
+  ",",
+  "before",
+  "'",
+  "hello",
+  "'",
+  "(",
+  "suggest",
+  "ed",
+  "by",
+  "Thomas",
+  "Edison",
+  ")",
+  "became",
+  "common",
+  ".",
+  "·",
+  "Question",
+  ":",
+  "did",
+  "a",
+  "lex",
+  "ander",
+  "gra",
+  "ham",
+  "bell",
+  "propose",
+  "answering",
+  "the",
+  "phone",
+  "with",
+  "ah",
+  "oy",
+  "?",
+  "·",
+  "Answer",
+  ":"
+ ],
+ "noised": [
+  0,
+  1,
+  2,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46
+ ],
+ "rows": [
+  {
+   "positions": [
+    0
+   ],
+   "role": "podmiot w pasażu",
+   "label": "0 Alexander*"
+  },
+  {
+   "positions": [
+    1
+   ],
+   "role": "podmiot w pasażu",
+   "label": "1 Graham*"
+  },
+  {
+   "positions": [
+    2
+   ],
+   "role": "podmiot w pasażu",
+   "label": "2 Bell*"
+  },
+  {
+   "positions": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[3–10] pasaż"
+  },
+  {
+   "positions": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[11–18] pasaż"
+  },
+  {
+   "positions": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[19–26] pasaż"
+  },
+  {
+   "positions": [
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[27–34] pasaż"
+  },
+  {
+   "positions": [
+    35,
+    36
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[35–36] pasaż"
+  },
+  {
+   "positions": [
+    37,
+    38,
+    39
+   ],
+   "role": "reszta promptu",
+   "label": "[37–39] prompt"
+  },
+  {
+   "positions": [
+    40
+   ],
+   "role": "reszta pytania",
+   "label": "40 did"
+  },
+  {
+   "positions": [
+    41
+   ],
+   "role": "podmiot w pytaniu: wcześniejsze",
+   "label": "41 a*"
+  },
+  {
+   "positions": [
+    42
+   ],
+   "role": "podmiot w pytaniu: wcześniejsze",
+   "label": "42 lex*"
+  },
+  {
+   "positions": [
+    43
+   ],
+   "role": "podmiot w pytaniu: wcześniejsze",
+   "label": "43 ander*"
+  },
+  {
+   "positions": [
+    44
+   ],
+   "role": "podmiot w pytaniu: wcześniejsze",
+   "label": "44 gra*"
+  },
+  {
+   "positions": [
+    45
+   ],
+   "role": "podmiot w pytaniu: wcześniejsze",
+   "label": "45 ham*"
+  },
+  {
+   "positions": [
+    46
+   ],
+   "role": "podmiot w pytaniu: ostatni token",
+   "label": "46 bell*"
+  },
+  {
+   "positions": [
+    47
+   ],
+   "role": "reszta pytania",
+   "label": "47 propose"
+  },
+  {
+   "positions": [
+    48
+   ],
+   "role": "reszta pytania",
+   "label": "48 answering"
+  },
+  {
+   "positions": [
+    49
+   ],
+   "role": "reszta pytania",
+   "label": "49 the"
+  },
+  {
+   "positions": [
+    50
+   ],
+   "role": "reszta pytania",
+   "label": "50 phone"
+  },
+  {
+   "positions": [
+    51
+   ],
+   "role": "reszta pytania",
+   "label": "51 with"
+  },
+  {
+   "positions": [
+    52
+   ],
+   "role": "reszta pytania",
+   "label": "52 ah"
+  },
+  {
+   "positions": [
+    53
+   ],
+   "role": "reszta pytania",
+   "label": "53 oy"
+  },
+  {
+   "positions": [
+    54
+   ],
+   "role": "reszta pytania",
+   "label": "54 ?"
+  },
+  {
+   "positions": [
+    55,
+    56
+   ],
+   "role": "reszta promptu",
+   "label": "[55–56] prompt"
+  },
+  {
+   "positions": [
+    57
+   ],
+   "role": "ostatni token",
+   "label": "57 :"
+  }
+ ],
+ "probs": {
+  "p_no_clean": 0.32444682717323303,
+  "p_yes_clean": 0.2345065176486969,
+  "p_no_corr": 0.28854379057884216,
+  "p_yes_corr": 0.1714421510696411
+ }
+}

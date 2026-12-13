@@ -1,0 +1,18 @@
+{
+  "model": "gpt2-xl",
+  "prompt": "The Colosseum is located in the city of",
+  "subject_positions": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "answer_ids": [
+    10598
+  ],
+  "n_samples": 10,
+  "seed": 1,
+  "noise_level": 0.13462981581687927,
+  "window": 10
+}

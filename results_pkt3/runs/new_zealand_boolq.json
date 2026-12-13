@@ -1,0 +1,347 @@
+{
+ "key": "new_zealand",
+ "model": "boolq",
+ "gold": false,
+ "question": "is all of new zealand in the same time zone",
+ "passage": "Time in New Zealand, by law, is divided into two standard time zones. The main islands use New Zealand Standard Time (NZST), 12 hours in advance of Coordinated Universal Time (UTC) / military M (Mike), while the outlying Chatham Islands use Chatham Standard Time (CHAST), 12 hours 45 minutes in advance of UTC / military M^ (Mike-Three).",
+ "noise": [
+  "new zealand"
+ ],
+ "tokens": [
+  "is",
+  "all",
+  "of",
+  "new",
+  "zeal",
+  "and",
+  "in",
+  "the",
+  "same",
+  "time",
+  "zone",
+  "Time",
+  "in",
+  "New",
+  "Zealand",
+  ",",
+  "by",
+  "law",
+  ",",
+  "is",
+  "divided",
+  "into",
+  "two",
+  "standard",
+  "time",
+  "zones",
+  ".",
+  "The",
+  "main",
+  "islands",
+  "use",
+  "New",
+  "Zealand",
+  "Standard",
+  "Time",
+  "(",
+  "NZ",
+  "ST",
+  "),",
+  "12",
+  "hours",
+  "in",
+  "advance",
+  "of",
+  "Coord",
+  "inated",
+  "Universal",
+  "Time",
+  "(",
+  "UTC",
+  ")",
+  "/",
+  "military",
+  "M",
+  "(",
+  "Mike",
+  "),",
+  "while",
+  "the",
+  "out",
+  "lying",
+  "Ch",
+  "atham",
+  "Islands",
+  "use",
+  "Ch",
+  "atham",
+  "Standard",
+  "Time",
+  "(",
+  "CH",
+  "AST",
+  "),",
+  "12",
+  "hours",
+  "45",
+  "minutes",
+  "in",
+  "advance",
+  "of",
+  "UTC",
+  "/",
+  "military",
+  "M",
+  "^",
+  "(",
+  "Mike",
+  "-",
+  "Three",
+  ")."
+ ],
+ "noised": [
+  3,
+  4,
+  5,
+  13,
+  14,
+  31,
+  32
+ ],
+ "rows": [
+  {
+   "positions": [
+    0
+   ],
+   "role": "reszta pytania",
+   "label": "0 is"
+  },
+  {
+   "positions": [
+    1
+   ],
+   "role": "reszta pytania",
+   "label": "1 all"
+  },
+  {
+   "positions": [
+    2
+   ],
+   "role": "reszta pytania",
+   "label": "2 of"
+  },
+  {
+   "positions": [
+    3
+   ],
+   "role": "podmiot w pytaniu: wcześniejsze",
+   "label": "3 new*"
+  },
+  {
+   "positions": [
+    4
+   ],
+   "role": "podmiot w pytaniu: wcześniejsze",
+   "label": "4 zeal*"
+  },
+  {
+   "positions": [
+    5
+   ],
+   "role": "podmiot w pytaniu: ostatni token",
+   "label": "5 and*"
+  },
+  {
+   "positions": [
+    6
+   ],
+   "role": "reszta pytania",
+   "label": "6 in"
+  },
+  {
+   "positions": [
+    7
+   ],
+   "role": "reszta pytania",
+   "label": "7 the"
+  },
+  {
+   "positions": [
+    8
+   ],
+   "role": "reszta pytania",
+   "label": "8 same"
+  },
+  {
+   "positions": [
+    9
+   ],
+   "role": "reszta pytania",
+   "label": "9 time"
+  },
+  {
+   "positions": [
+    10
+   ],
+   "role": "reszta pytania",
+   "label": "10 zone"
+  },
+  {
+   "positions": [
+    11,
+    12
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[11–12] pasaż"
+  },
+  {
+   "positions": [
+    13
+   ],
+   "role": "podmiot w pasażu",
+   "label": "13 New*"
+  },
+  {
+   "positions": [
+    14
+   ],
+   "role": "podmiot w pasażu",
+   "label": "14 Zealand*"
+  },
+  {
+   "positions": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[15–29] pasaż"
+  },
+  {
+   "positions": [
+    30
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[30–30] pasaż"
+  },
+  {
+   "positions": [
+    31
+   ],
+   "role": "podmiot w pasażu",
+   "label": "31 New*"
+  },
+  {
+   "positions": [
+    32
+   ],
+   "role": "podmiot w pasażu",
+   "label": "32 Zealand*"
+  },
+  {
+   "positions": [
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[33–47] pasaż"
+  },
+  {
+   "positions": [
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[48–62] pasaż"
+  },
+  {
+   "positions": [
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[63–77] pasaż"
+  },
+  {
+   "positions": [
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[78–88] pasaż"
+  },
+  {
+   "positions": [
+    89
+   ],
+   "role": "ostatni token",
+   "label": "89 )."
+  }
+ ],
+ "probs": {
+  "p_no_clean": 0.8397642970085144,
+  "p_yes_clean": 0.1602357029914856,
+  "p_no_corr": 0.4487608075141907,
+  "p_yes_corr": 0.5512391924858093
+ }
+}

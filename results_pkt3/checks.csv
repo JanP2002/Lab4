@@ -1,0 +1,35 @@
+test,max |różnica|,próg,zaliczony,model
+precyzja fp16: czysty w batchu 1 i 10,0.00012978259474039078,0.002,True,boolq
+szum zerowy = czysty,0.0,1e-05,True,boolq
+"warstwa 0, wszystkie tokeny = czysty",0.0,1e-05,True,boolq
+"ostatnia warstwa, ostatni token = czysty",0.0,1e-05,True,boolq
+pozycja przed szumem = zaszumiony,0.0,1e-05,True,boolq
+to samo ziarno = ten sam wynik,0.0,1e-05,True,boolq
+"cache = przebieg źródłowy (block_output, warstwa 5)",0.0,1e-05,True,boolq
+"cache = przebieg źródłowy (block_output, warstwa 20)",0.0,1e-05,True,boolq
+"cache = przebieg źródłowy (block_output, warstwa 40)",0.0,1e-05,True,boolq
+"cache = przebieg źródłowy (mlp_activation, warstwa 5)",0.0,1e-05,True,boolq
+"cache = przebieg źródłowy (mlp_activation, warstwa 20)",0.0,1e-05,True,boolq
+"cache = przebieg źródłowy (mlp_activation, warstwa 40)",0.0,1e-05,True,boolq
+"cache = przebieg źródłowy (attention_output, warstwa 5)",0.0,1e-05,True,boolq
+"cache = przebieg źródłowy (attention_output, warstwa 20)",0.0,1e-05,True,boolq
+"cache = przebieg źródłowy (attention_output, warstwa 40)",0.0,1e-05,True,boolq
+precyzja fp16: czysty w batchu 1 i 10,0.0006144493818283081,0.002,True,base
+szum zerowy = czysty,0.0,1e-05,True,base
+"warstwa 0, wszystkie tokeny = czysty",0.0,1e-05,True,base
+"ostatnia warstwa, ostatni token = czysty",0.0,1e-05,True,base
+pozycja przed szumem = zaszumiony,0.0,1e-05,True,base
+to samo ziarno = ten sam wynik,0.0,1e-05,True,base
+"cache = przebieg źródłowy (block_output, warstwa 5)",0.0,1e-05,True,base
+"cache = przebieg źródłowy (block_output, warstwa 20)",0.0,1e-05,True,base
+"cache = przebieg źródłowy (block_output, warstwa 40)",0.0,1e-05,True,base
+"cache = przebieg źródłowy (mlp_activation, warstwa 5)",0.0,1e-05,True,base
+"cache = przebieg źródłowy (mlp_activation, warstwa 20)",0.0,1e-05,True,base
+"cache = przebieg źródłowy (mlp_activation, warstwa 40)",0.0,1e-05,True,base
+"cache = przebieg źródłowy (attention_output, warstwa 5)",0.0,1e-05,True,base
+"cache = przebieg źródłowy (attention_output, warstwa 20)",0.0,1e-05,True,base
+"cache = przebieg źródłowy (attention_output, warstwa 40)",0.0,1e-05,True,base
+"regresja z punktem 2 (colosseum, block_output)",0.0009688735008239746,,True,base
+"regresja z punktem 2 (colosseum, mlp_activation)",0.00021227076649660281,,True,base
+"regresja z punktem 2 (colosseum, attention_output)",0.0005551576614379883,,True,base
+"fp16 (GPU) = fp32 (CPU), 36 komórek",0.0031251907348632812,,False,boolq

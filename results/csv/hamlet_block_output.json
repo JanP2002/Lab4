@@ -1,0 +1,15 @@
+{
+  "model": "gpt2-xl",
+  "prompt": "The play Hamlet was written by",
+  "subject_positions": [
+    2,
+    3
+  ],
+  "answer_ids": [
+    3977
+  ],
+  "n_samples": 10,
+  "seed": 1,
+  "noise_level": 0.13462981581687927,
+  "window": 1
+}

@@ -1,0 +1,1873 @@
+model,stream,role,layer,effect,n_examples
+gpt2-xl,attention_output,ostatni token,0,0.0013254912745425174,10
+gpt2-xl,attention_output,ostatni token,1,0.0004967180628788259,10
+gpt2-xl,attention_output,ostatni token,2,0.0007348989945166973,10
+gpt2-xl,attention_output,ostatni token,3,0.0005113180025489883,10
+gpt2-xl,attention_output,ostatni token,4,0.0023857744658991654,10
+gpt2-xl,attention_output,ostatni token,5,0.0019833263248121404,10
+gpt2-xl,attention_output,ostatni token,6,0.0009211783452700184,10
+gpt2-xl,attention_output,ostatni token,7,0.00022897452530188379,10
+gpt2-xl,attention_output,ostatni token,8,-4.3511743242319324e-05,10
+gpt2-xl,attention_output,ostatni token,9,-0.00016213809253740052,10
+gpt2-xl,attention_output,ostatni token,10,-0.000819308734422336,10
+gpt2-xl,attention_output,ostatni token,11,0.002810456141138312,10
+gpt2-xl,attention_output,ostatni token,12,0.0036105754173009984,10
+gpt2-xl,attention_output,ostatni token,13,0.004514934838327028,10
+gpt2-xl,attention_output,ostatni token,14,0.00010855826682625303,10
+gpt2-xl,attention_output,ostatni token,15,-0.0016645298645113604,10
+gpt2-xl,attention_output,ostatni token,16,-0.0022110119818977148,10
+gpt2-xl,attention_output,ostatni token,17,-0.004666286809550368,10
+gpt2-xl,attention_output,ostatni token,18,-0.00309882738784365,10
+gpt2-xl,attention_output,ostatni token,19,0.0011367518882305972,10
+gpt2-xl,attention_output,ostatni token,20,0.0034650406501043783,10
+gpt2-xl,attention_output,ostatni token,21,0.006718752129085298,10
+gpt2-xl,attention_output,ostatni token,22,0.00662375582183945,10
+gpt2-xl,attention_output,ostatni token,23,0.006624655971617382,10
+gpt2-xl,attention_output,ostatni token,24,0.010585044294112656,10
+gpt2-xl,attention_output,ostatni token,25,0.013364691743807477,10
+gpt2-xl,attention_output,ostatni token,26,0.014647988575752353,10
+gpt2-xl,attention_output,ostatni token,27,0.019255927327711076,10
+gpt2-xl,attention_output,ostatni token,28,0.01632995430121027,10
+gpt2-xl,attention_output,ostatni token,29,0.015700313804301445,10
+gpt2-xl,attention_output,ostatni token,30,0.013664328196463005,10
+gpt2-xl,attention_output,ostatni token,31,0.014677562848435938,10
+gpt2-xl,attention_output,ostatni token,32,0.007734026273681105,10
+gpt2-xl,attention_output,ostatni token,33,0.009029961370401452,10
+gpt2-xl,attention_output,ostatni token,34,0.007399278776952373,10
+gpt2-xl,attention_output,ostatni token,35,0.005356364990623847,10
+gpt2-xl,attention_output,ostatni token,36,0.010367479158707565,10
+gpt2-xl,attention_output,ostatni token,37,0.010022561388751561,10
+gpt2-xl,attention_output,ostatni token,38,0.009721166915669205,10
+gpt2-xl,attention_output,ostatni token,39,0.009791646760947547,10
+gpt2-xl,attention_output,ostatni token,40,0.01224008372434257,10
+gpt2-xl,attention_output,ostatni token,41,0.009010726190212297,10
+gpt2-xl,attention_output,ostatni token,42,0.01206903149506226,10
+gpt2-xl,attention_output,ostatni token,43,0.008903614597958714,10
+gpt2-xl,attention_output,ostatni token,44,0.009060362240778747,10
+gpt2-xl,attention_output,ostatni token,45,0.010270990786340228,10
+gpt2-xl,attention_output,ostatni token,46,0.005603884869976922,10
+gpt2-xl,attention_output,ostatni token,47,0.0056068260745472664,10
+gpt2-xl,attention_output,podmiot w pasażu,0,-0.0013027445646837399,10
+gpt2-xl,attention_output,podmiot w pasażu,1,-0.002349039551659753,10
+gpt2-xl,attention_output,podmiot w pasażu,2,-0.001869605348425573,10
+gpt2-xl,attention_output,podmiot w pasażu,3,-0.0012087651766169792,10
+gpt2-xl,attention_output,podmiot w pasażu,4,-0.0008480447688862418,10
+gpt2-xl,attention_output,podmiot w pasażu,5,-0.0004985663296556222,10
+gpt2-xl,attention_output,podmiot w pasażu,6,-0.0006026382822099456,10
+gpt2-xl,attention_output,podmiot w pasażu,7,0.0005367522134711188,10
+gpt2-xl,attention_output,podmiot w pasażu,8,-0.0005083506277212026,10
+gpt2-xl,attention_output,podmiot w pasażu,9,-0.00021790237266717914,10
+gpt2-xl,attention_output,podmiot w pasażu,10,0.000714233435826006,10
+gpt2-xl,attention_output,podmiot w pasażu,11,0.0007404298815156844,10
+gpt2-xl,attention_output,podmiot w pasażu,12,0.0011190032726211556,10
+gpt2-xl,attention_output,podmiot w pasażu,13,0.0016312819280329433,10
+gpt2-xl,attention_output,podmiot w pasażu,14,0.002188204034442111,10
+gpt2-xl,attention_output,podmiot w pasażu,15,0.0019226419564927245,10
+gpt2-xl,attention_output,podmiot w pasażu,16,0.002008095849373534,10
+gpt2-xl,attention_output,podmiot w pasażu,17,0.001947925552888284,10
+gpt2-xl,attention_output,podmiot w pasażu,18,0.0021216095489577096,10
+gpt2-xl,attention_output,podmiot w pasażu,19,0.0019617109747854826,10
+gpt2-xl,attention_output,podmiot w pasażu,20,0.0016154296746948046,10
+gpt2-xl,attention_output,podmiot w pasażu,21,0.0014951663026518524,10
+gpt2-xl,attention_output,podmiot w pasażu,22,0.00109443790148003,10
+gpt2-xl,attention_output,podmiot w pasażu,23,0.0009576999933965539,10
+gpt2-xl,attention_output,podmiot w pasażu,24,0.000821698757604356,10
+gpt2-xl,attention_output,podmiot w pasażu,25,0.0007991865769279644,10
+gpt2-xl,attention_output,podmiot w pasażu,26,0.0006501404114003245,10
+gpt2-xl,attention_output,podmiot w pasażu,27,0.00044629377080740993,10
+gpt2-xl,attention_output,podmiot w pasażu,28,0.00028793326316920386,10
+gpt2-xl,attention_output,podmiot w pasażu,29,0.00027003699982040873,10
+gpt2-xl,attention_output,podmiot w pasażu,30,0.00025056773503210125,10
+gpt2-xl,attention_output,podmiot w pasażu,31,0.00022184550911004994,10
+gpt2-xl,attention_output,podmiot w pasażu,32,0.0001900738425797169,10
+gpt2-xl,attention_output,podmiot w pasażu,33,0.00011993085185191005,10
+gpt2-xl,attention_output,podmiot w pasażu,34,0.00014872338252537874,10
+gpt2-xl,attention_output,podmiot w pasażu,35,-3.672076152627371e-05,10
+gpt2-xl,attention_output,podmiot w pasażu,36,5.4999598988554415e-05,10
+gpt2-xl,attention_output,podmiot w pasażu,37,0.0001177053786809117,10
+gpt2-xl,attention_output,podmiot w pasażu,38,0.00010719578716719293,10
+gpt2-xl,attention_output,podmiot w pasażu,39,8.5817262061742e-05,10
+gpt2-xl,attention_output,podmiot w pasażu,40,7.225134824075783e-05,10
+gpt2-xl,attention_output,podmiot w pasażu,41,7.850376285020963e-05,10
+gpt2-xl,attention_output,podmiot w pasażu,42,-5.1423695558086285e-05,10
+gpt2-xl,attention_output,podmiot w pasażu,43,-5.12515164405769e-05,10
+gpt2-xl,attention_output,podmiot w pasażu,44,-2.6650691389304428e-05,10
+gpt2-xl,attention_output,podmiot w pasażu,45,4.230913883073015e-05,10
+gpt2-xl,attention_output,podmiot w pasażu,46,4.404098476159191e-05,10
+gpt2-xl,attention_output,podmiot w pasażu,47,2.5725199045873176e-05,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,0,0.0005331960609893771,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,1,-0.00245810481112812,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,2,-0.00010241722181029145,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,3,0.001360648966630923,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,4,-0.000321466042296642,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,5,-0.0008063932462558987,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,6,-0.0008436781293143902,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,7,0.0015995943442202454,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,8,0.0016528993364466281,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,9,0.0007044706310922078,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,10,-0.0012012594331236748,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,11,5.110699038608501e-05,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,12,0.006172286496840246,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,13,0.009514143707786698,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,14,0.009789278320093825,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,15,0.009239833371678968,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,16,0.00845803500999171,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,17,0.0072478231764134815,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,18,0.0075051901904173044,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,19,0.00796938566570185,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,20,0.00712600856509491,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,21,0.007349346099818304,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,22,0.0028944337897575056,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,23,0.002262790252532415,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,24,0.0021342886079151633,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,25,0.0017256156809695388,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,26,-0.00039455330927548604,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,27,-0.0007890767196715998,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,28,-0.0009398222605993767,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,29,-0.0003187144480709447,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,30,-0.00034073474610708533,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,31,-0.00046208426619939735,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,32,-0.00036548153216846567,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,33,-0.0009656938244818724,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,34,-0.0014255599416157561,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,35,-0.001332599801706158,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,36,-0.0008799388086972671,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,37,-0.0006989541052193016,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,38,-0.00028526056383071374,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,39,-0.0004833035963574317,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,40,-6.863658901821723e-05,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,41,-8.713948026453088e-05,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,42,-0.00018749007880499712,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,43,-9.001017366077612e-05,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,44,0.00011023363477636882,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,45,0.00020379751960570292,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,46,9.542932380689484e-05,10
+gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,47,0.00018944167889426434,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,0,0.0037931137204294473,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,1,0.0075383087826909586,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,2,0.00820843986984153,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,3,0.00984569817292451,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,4,0.010940471830038438,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,5,0.01004491039375924,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,6,0.008941259356183935,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,7,0.013243193902630535,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,8,0.0087254456834649,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,9,0.007226648205584732,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,10,0.0061189858172127935,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,11,0.003150780184394762,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,12,0.005825074428357979,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,13,0.005606809933616456,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,14,0.0014855211160658569,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,15,0.001899015601704929,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,16,0.0018439610914245078,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,17,0.0014656623594928352,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,18,0.0022002084534366575,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,19,0.0025128869191624256,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,20,0.003221194378786271,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,21,0.0030499407825192023,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,22,0.0018899311683814007,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,23,0.001690138797470854,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,24,0.0021394115239949545,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,25,0.0023337704988233158,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,26,4.26971982011538e-05,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,27,-0.0002988104935400046,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,28,-0.0008633079983195446,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,29,-0.0004275075477874683,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,30,-0.00031407375218295985,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,31,0.0005879954178736275,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,32,0.0010709223035650884,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,33,0.0015565421764585582,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,34,0.001228851250707929,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,35,0.0015519305629031947,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,36,0.0016923344821612497,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,37,0.0016955193462131729,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,38,0.0015728933000982459,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,39,0.0017729969415094832,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,40,0.0011292417074395841,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,41,0.0011385311716111128,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,42,0.0006066992920933604,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,43,0.00043963454611536614,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,44,-7.671558751911388e-05,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,45,-1.7785557097215188e-05,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,46,7.8058767796656e-05,10
+gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,47,-3.480785311175645e-05,10
+gpt2-xl,attention_output,reszta pasażu (blok),0,0.0004302818098960868,10
+gpt2-xl,attention_output,reszta pasażu (blok),1,0.0007581437264067946,10
+gpt2-xl,attention_output,reszta pasażu (blok),2,0.0007349032742987004,10
+gpt2-xl,attention_output,reszta pasażu (blok),3,0.0008187265715889602,10
+gpt2-xl,attention_output,reszta pasażu (blok),4,0.0007839433975927984,10
+gpt2-xl,attention_output,reszta pasażu (blok),5,0.0006734090865875099,10
+gpt2-xl,attention_output,reszta pasażu (blok),6,0.00040619760916641806,10
+gpt2-xl,attention_output,reszta pasażu (blok),7,0.0004980999068566732,10
+gpt2-xl,attention_output,reszta pasażu (blok),8,0.0004569332452261884,10
+gpt2-xl,attention_output,reszta pasażu (blok),9,0.0004480516782676431,10
+gpt2-xl,attention_output,reszta pasażu (blok),10,0.0003745546958004676,10
+gpt2-xl,attention_output,reszta pasażu (blok),11,3.2586816595603016e-06,10
+gpt2-xl,attention_output,reszta pasażu (blok),12,-0.00021080531677250577,10
+gpt2-xl,attention_output,reszta pasażu (blok),13,-0.00045425506875618177,10
+gpt2-xl,attention_output,reszta pasażu (blok),14,-0.0005387105911041643,10
+gpt2-xl,attention_output,reszta pasażu (blok),15,-0.000587427607155336,10
+gpt2-xl,attention_output,reszta pasażu (blok),16,-0.00057063749846984,10
+gpt2-xl,attention_output,reszta pasażu (blok),17,-0.00046839531214216534,10
+gpt2-xl,attention_output,reszta pasażu (blok),18,-0.0002568858566566137,10
+gpt2-xl,attention_output,reszta pasażu (blok),19,-0.00020892328315937235,10
+gpt2-xl,attention_output,reszta pasażu (blok),20,-0.00019455676477665243,10
+gpt2-xl,attention_output,reszta pasażu (blok),21,-5.0629202306518366e-05,10
+gpt2-xl,attention_output,reszta pasażu (blok),22,9.876326950983261e-05,10
+gpt2-xl,attention_output,reszta pasażu (blok),23,0.0003913565799102468,10
+gpt2-xl,attention_output,reszta pasażu (blok),24,0.0004046233251127786,10
+gpt2-xl,attention_output,reszta pasażu (blok),25,0.00038550351810623905,10
+gpt2-xl,attention_output,reszta pasażu (blok),26,0.00039655715952694495,10
+gpt2-xl,attention_output,reszta pasażu (blok),27,0.0003937497892287173,10
+gpt2-xl,attention_output,reszta pasażu (blok),28,0.0003176325419021393,10
+gpt2-xl,attention_output,reszta pasażu (blok),29,0.0002283205428933878,10
+gpt2-xl,attention_output,reszta pasażu (blok),30,0.00034254120254522573,10
+gpt2-xl,attention_output,reszta pasażu (blok),31,0.0002967558812384081,10
+gpt2-xl,attention_output,reszta pasażu (blok),32,0.00019763222463200502,10
+gpt2-xl,attention_output,reszta pasażu (blok),33,0.00020816281422599567,10
+gpt2-xl,attention_output,reszta pasażu (blok),34,0.0001738049444690671,10
+gpt2-xl,attention_output,reszta pasażu (blok),35,0.0002459641208763079,10
+gpt2-xl,attention_output,reszta pasażu (blok),36,0.0001591889027165117,10
+gpt2-xl,attention_output,reszta pasażu (blok),37,0.0001758878843411786,10
+gpt2-xl,attention_output,reszta pasażu (blok),38,0.00014865090555662934,10
+gpt2-xl,attention_output,reszta pasażu (blok),39,0.000161647049328402,10
+gpt2-xl,attention_output,reszta pasażu (blok),40,9.414310660132985e-05,10
+gpt2-xl,attention_output,reszta pasażu (blok),41,0.00014992274916482805,10
+gpt2-xl,attention_output,reszta pasażu (blok),42,0.0001464096186607991,10
+gpt2-xl,attention_output,reszta pasażu (blok),43,0.0001294551727781496,10
+gpt2-xl,attention_output,reszta pasażu (blok),44,0.00018313699415226298,10
+gpt2-xl,attention_output,reszta pasażu (blok),45,0.0001487823446694901,10
+gpt2-xl,attention_output,reszta pasażu (blok),46,0.00016717017823362606,10
+gpt2-xl,attention_output,reszta pasażu (blok),47,0.00010717305257013673,10
+gpt2-xl,attention_output,reszta promptu,0,-0.000350074096921546,10
+gpt2-xl,attention_output,reszta promptu,1,-2.0911812780119443e-05,10
+gpt2-xl,attention_output,reszta promptu,2,-0.00012737314361108143,10
+gpt2-xl,attention_output,reszta promptu,3,-0.00014388970642786325,10
+gpt2-xl,attention_output,reszta promptu,4,-0.00016229857837229134,10
+gpt2-xl,attention_output,reszta promptu,5,-0.0005975787278733908,10
+gpt2-xl,attention_output,reszta promptu,6,-0.0009103523967109506,10
+gpt2-xl,attention_output,reszta promptu,7,-0.0007276812699803265,10
+gpt2-xl,attention_output,reszta promptu,8,0.0004164927310930988,10
+gpt2-xl,attention_output,reszta promptu,9,0.0009212210529010945,10
+gpt2-xl,attention_output,reszta promptu,10,0.001108824219368676,10
+gpt2-xl,attention_output,reszta promptu,11,-6.44118596410087e-05,10
+gpt2-xl,attention_output,reszta promptu,12,0.0003330559785620746,10
+gpt2-xl,attention_output,reszta promptu,13,1.4995022530733814e-05,10
+gpt2-xl,attention_output,reszta promptu,14,-0.0002474400220317502,10
+gpt2-xl,attention_output,reszta promptu,15,0.0006441885949811238,10
+gpt2-xl,attention_output,reszta promptu,16,0.0005304296620241261,10
+gpt2-xl,attention_output,reszta promptu,17,2.4008354460666735e-05,10
+gpt2-xl,attention_output,reszta promptu,18,0.00016608320301787495,10
+gpt2-xl,attention_output,reszta promptu,19,-0.00026092366348541286,10
+gpt2-xl,attention_output,reszta promptu,20,-0.0004010863078713317,10
+gpt2-xl,attention_output,reszta promptu,21,-0.000506750675295145,10
+gpt2-xl,attention_output,reszta promptu,22,-0.0009254507799993233,10
+gpt2-xl,attention_output,reszta promptu,23,-0.0006267787233272759,10
+gpt2-xl,attention_output,reszta promptu,24,-0.000685926979952664,10
+gpt2-xl,attention_output,reszta promptu,25,-0.0009485562564767819,10
+gpt2-xl,attention_output,reszta promptu,26,-0.0008564172906929013,10
+gpt2-xl,attention_output,reszta promptu,27,-0.0004266035825841591,10
+gpt2-xl,attention_output,reszta promptu,28,-0.0005245150321171232,10
+gpt2-xl,attention_output,reszta promptu,29,-0.00041916223937631667,10
+gpt2-xl,attention_output,reszta promptu,30,-0.00018168110480950572,10
+gpt2-xl,attention_output,reszta promptu,31,0.0001209929883148636,10
+gpt2-xl,attention_output,reszta promptu,32,0.0001816497483649232,10
+gpt2-xl,attention_output,reszta promptu,33,0.00023831536075514249,10
+gpt2-xl,attention_output,reszta promptu,34,0.0003607387138590462,10
+gpt2-xl,attention_output,reszta promptu,35,0.0002511106329109447,10
+gpt2-xl,attention_output,reszta promptu,36,0.0002698599324327894,10
+gpt2-xl,attention_output,reszta promptu,37,8.06286212013535e-05,10
+gpt2-xl,attention_output,reszta promptu,38,-7.709610795150479e-05,10
+gpt2-xl,attention_output,reszta promptu,39,0.00010779924570211152,10
+gpt2-xl,attention_output,reszta promptu,40,4.2735952481146035e-05,10
+gpt2-xl,attention_output,reszta promptu,41,-2.387486313455145e-05,10
+gpt2-xl,attention_output,reszta promptu,42,-3.182355973244122e-05,10
+gpt2-xl,attention_output,reszta promptu,43,-7.784390816241438e-05,10
+gpt2-xl,attention_output,reszta promptu,44,2.9099615261346525e-06,10
+gpt2-xl,attention_output,reszta promptu,45,5.271298686713721e-05,10
+gpt2-xl,attention_output,reszta promptu,46,2.7246770024869083e-05,10
+gpt2-xl,attention_output,reszta promptu,47,6.298845842448719e-05,10
+gpt2-xl,attention_output,reszta pytania,0,0.0004672930867985429,10
+gpt2-xl,attention_output,reszta pytania,1,0.0004070675242088908,10
+gpt2-xl,attention_output,reszta pytania,2,0.00013552057784015436,10
+gpt2-xl,attention_output,reszta pytania,3,-0.00013859936488271006,10
+gpt2-xl,attention_output,reszta pytania,4,-0.0002560838437283353,10
+gpt2-xl,attention_output,reszta pytania,5,-0.00033104015471637925,10
+gpt2-xl,attention_output,reszta pytania,6,-0.0006910530672485629,10
+gpt2-xl,attention_output,reszta pytania,7,-0.0012445072861629845,10
+gpt2-xl,attention_output,reszta pytania,8,-0.0008857178650546254,10
+gpt2-xl,attention_output,reszta pytania,9,-0.0004111053244132484,10
+gpt2-xl,attention_output,reszta pytania,10,-0.00046416235286140015,10
+gpt2-xl,attention_output,reszta pytania,11,-0.0004461319909583382,10
+gpt2-xl,attention_output,reszta pytania,12,-4.2921363113983256e-05,10
+gpt2-xl,attention_output,reszta pytania,13,7.430692747338527e-05,10
+gpt2-xl,attention_output,reszta pytania,14,0.0003887732209676971,10
+gpt2-xl,attention_output,reszta pytania,15,0.00043858414377275455,10
+gpt2-xl,attention_output,reszta pytania,16,0.000560078280455973,10
+gpt2-xl,attention_output,reszta pytania,17,0.0007446338338832044,10
+gpt2-xl,attention_output,reszta pytania,18,0.0005752228876362405,10
+gpt2-xl,attention_output,reszta pytania,19,0.0007163477685464062,10
+gpt2-xl,attention_output,reszta pytania,20,0.000781274498352549,10
+gpt2-xl,attention_output,reszta pytania,21,0.0010838688788059557,10
+gpt2-xl,attention_output,reszta pytania,22,0.0006717063566939624,10
+gpt2-xl,attention_output,reszta pytania,23,0.0007330274847802062,10
+gpt2-xl,attention_output,reszta pytania,24,0.0006586210300898647,10
+gpt2-xl,attention_output,reszta pytania,25,0.00018881604947824896,10
+gpt2-xl,attention_output,reszta pytania,26,0.00024121894028566012,10
+gpt2-xl,attention_output,reszta pytania,27,0.00011988133151418474,10
+gpt2-xl,attention_output,reszta pytania,28,4.990444965738044e-05,10
+gpt2-xl,attention_output,reszta pytania,29,0.00010059079708645937,10
+gpt2-xl,attention_output,reszta pytania,30,-5.2890527653635334e-05,10
+gpt2-xl,attention_output,reszta pytania,31,-8.250744340755132e-05,10
+gpt2-xl,attention_output,reszta pytania,32,-0.0002232426254381656,10
+gpt2-xl,attention_output,reszta pytania,33,-0.00018389657531626944,10
+gpt2-xl,attention_output,reszta pytania,34,-0.00019173893077114663,10
+gpt2-xl,attention_output,reszta pytania,35,-0.00020539840585136394,10
+gpt2-xl,attention_output,reszta pytania,36,-0.0001917072840476982,10
+gpt2-xl,attention_output,reszta pytania,37,-0.00012402463938654737,10
+gpt2-xl,attention_output,reszta pytania,38,-0.00011343145682864135,10
+gpt2-xl,attention_output,reszta pytania,39,-5.4387382349387035e-05,10
+gpt2-xl,attention_output,reszta pytania,40,-6.099165644960588e-05,10
+gpt2-xl,attention_output,reszta pytania,41,-5.642568888085929e-05,10
+gpt2-xl,attention_output,reszta pytania,42,-5.3844406049327064e-05,10
+gpt2-xl,attention_output,reszta pytania,43,-5.832751543379635e-05,10
+gpt2-xl,attention_output,reszta pytania,44,8.325800610766462e-06,10
+gpt2-xl,attention_output,reszta pytania,45,1.743881877652243e-05,10
+gpt2-xl,attention_output,reszta pytania,46,2.6109078185646376e-05,10
+gpt2-xl,attention_output,reszta pytania,47,3.780658039018939e-05,10
+gpt2-xl,block_output,ostatni token,0,0.0001440180484832354,10
+gpt2-xl,block_output,ostatni token,1,0.0003840413883591076,10
+gpt2-xl,block_output,ostatni token,2,0.0005471198755223228,10
+gpt2-xl,block_output,ostatni token,3,0.0009556739391464953,10
+gpt2-xl,block_output,ostatni token,4,0.0013254912745425174,10
+gpt2-xl,block_output,ostatni token,5,0.0004967180628788259,10
+gpt2-xl,block_output,ostatni token,6,0.0007348989945166973,10
+gpt2-xl,block_output,ostatni token,7,0.0005113180025489883,10
+gpt2-xl,block_output,ostatni token,8,0.0023857744658991654,10
+gpt2-xl,block_output,ostatni token,9,0.0019833263248121404,10
+gpt2-xl,block_output,ostatni token,10,0.001131747314537268,10
+gpt2-xl,block_output,ostatni token,11,0.0006783378173084609,10
+gpt2-xl,block_output,ostatni token,12,0.0011704218980832625,10
+gpt2-xl,block_output,ostatni token,13,0.0006315155992115129,10
+gpt2-xl,block_output,ostatni token,14,0.0011258739539399987,10
+gpt2-xl,block_output,ostatni token,15,0.0009364351911332391,10
+gpt2-xl,block_output,ostatni token,16,0.00155319608420596,10
+gpt2-xl,block_output,ostatni token,17,0.003196782781056645,10
+gpt2-xl,block_output,ostatni token,18,0.0019462925632154071,10
+gpt2-xl,block_output,ostatni token,19,0.0015033649984675268,10
+gpt2-xl,block_output,ostatni token,20,0.00016278874144989852,10
+gpt2-xl,block_output,ostatni token,21,-0.003201572620974946,10
+gpt2-xl,block_output,ostatni token,22,-0.0008699597223163991,10
+gpt2-xl,block_output,ostatni token,23,0.003480363298960387,10
+gpt2-xl,block_output,ostatni token,24,0.007195484801006113,10
+gpt2-xl,block_output,ostatni token,25,0.010005069721242548,10
+gpt2-xl,block_output,ostatni token,26,0.011244151779017853,10
+gpt2-xl,block_output,ostatni token,27,0.012707016429305152,10
+gpt2-xl,block_output,ostatni token,28,0.014943265663517896,10
+gpt2-xl,block_output,ostatni token,29,0.016462943805940856,10
+gpt2-xl,block_output,ostatni token,30,0.015716804784432416,10
+gpt2-xl,block_output,ostatni token,31,0.014957376414822476,10
+gpt2-xl,block_output,ostatni token,32,0.013978921883748035,10
+gpt2-xl,block_output,ostatni token,33,0.014410009062169687,10
+gpt2-xl,block_output,ostatni token,34,0.013626352764720883,10
+gpt2-xl,block_output,ostatni token,35,0.018767532545973704,10
+gpt2-xl,block_output,ostatni token,36,0.017380435818377487,10
+gpt2-xl,block_output,ostatni token,37,0.020665730529001752,10
+gpt2-xl,block_output,ostatni token,38,0.020818014076267953,10
+gpt2-xl,block_output,ostatni token,39,0.021571408846753088,10
+gpt2-xl,block_output,ostatni token,40,0.02672377133104419,10
+gpt2-xl,block_output,ostatni token,41,0.027260864155119496,10
+gpt2-xl,block_output,ostatni token,42,0.026637776823420035,10
+gpt2-xl,block_output,ostatni token,43,0.02942815414090833,10
+gpt2-xl,block_output,ostatni token,44,0.03049478053443827,10
+gpt2-xl,block_output,ostatni token,45,0.032846509806563555,10
+gpt2-xl,block_output,ostatni token,46,0.03303808806306456,10
+gpt2-xl,block_output,ostatni token,47,0.03207510489187569,10
+gpt2-xl,block_output,podmiot w pasażu,0,-0.0008148969604568274,10
+gpt2-xl,block_output,podmiot w pasażu,1,-0.0013755714562043043,10
+gpt2-xl,block_output,podmiot w pasażu,2,-0.0004168512913707482,10
+gpt2-xl,block_output,podmiot w pasażu,3,-6.231845375982877e-06,10
+gpt2-xl,block_output,podmiot w pasażu,4,-0.0008974102024212047,10
+gpt2-xl,block_output,podmiot w pasażu,5,-0.0018830747151491706,10
+gpt2-xl,block_output,podmiot w pasażu,6,-0.0019398873638076498,10
+gpt2-xl,block_output,podmiot w pasażu,7,-0.0024095712459224145,10
+gpt2-xl,block_output,podmiot w pasażu,8,-0.002740246555659438,10
+gpt2-xl,block_output,podmiot w pasażu,9,-0.0022932975027662923,10
+gpt2-xl,block_output,podmiot w pasażu,10,-0.0022777828421583234,10
+gpt2-xl,block_output,podmiot w pasażu,11,-0.0025155965953174934,10
+gpt2-xl,block_output,podmiot w pasażu,12,-0.002231274190561407,10
+gpt2-xl,block_output,podmiot w pasażu,13,-0.002043948642503267,10
+gpt2-xl,block_output,podmiot w pasażu,14,-0.0020478575561274455,10
+gpt2-xl,block_output,podmiot w pasażu,15,-0.0020007061741269634,10
+gpt2-xl,block_output,podmiot w pasażu,16,-0.0020557222844998935,10
+gpt2-xl,block_output,podmiot w pasażu,17,-0.0012721006932801407,10
+gpt2-xl,block_output,podmiot w pasażu,18,-0.0010588487673153255,10
+gpt2-xl,block_output,podmiot w pasażu,19,-0.0007203422554770495,10
+gpt2-xl,block_output,podmiot w pasażu,20,-0.0005922079402774269,10
+gpt2-xl,block_output,podmiot w pasażu,21,-0.000437973074005063,10
+gpt2-xl,block_output,podmiot w pasażu,22,-0.0004774421982164049,10
+gpt2-xl,block_output,podmiot w pasażu,23,-0.0006748263468154805,10
+gpt2-xl,block_output,podmiot w pasażu,24,-0.0008530856529163076,10
+gpt2-xl,block_output,podmiot w pasażu,25,-0.001127852083522203,10
+gpt2-xl,block_output,podmiot w pasażu,26,-0.0013205958324281589,10
+gpt2-xl,block_output,podmiot w pasażu,27,-0.0012648182782220964,10
+gpt2-xl,block_output,podmiot w pasażu,28,-0.0011982382579882856,10
+gpt2-xl,block_output,podmiot w pasażu,29,-0.00166912119803729,10
+gpt2-xl,block_output,podmiot w pasażu,30,-0.0012495882825248894,10
+gpt2-xl,block_output,podmiot w pasażu,31,-0.0009065078367198597,10
+gpt2-xl,block_output,podmiot w pasażu,32,-0.0009269447153117812,10
+gpt2-xl,block_output,podmiot w pasażu,33,-0.0006214615492269431,10
+gpt2-xl,block_output,podmiot w pasażu,34,-0.0010851276217178712,10
+gpt2-xl,block_output,podmiot w pasażu,35,-0.001147183757935914,10
+gpt2-xl,block_output,podmiot w pasażu,36,-0.0005327241800086853,10
+gpt2-xl,block_output,podmiot w pasażu,37,-0.0007424262147607653,10
+gpt2-xl,block_output,podmiot w pasażu,38,-0.0002942052757100564,10
+gpt2-xl,block_output,podmiot w pasażu,39,2.7537510829126822e-05,10
+gpt2-xl,block_output,podmiot w pasażu,40,9.934146190797953e-05,10
+gpt2-xl,block_output,podmiot w pasażu,41,-0.0001963573087105006,10
+gpt2-xl,block_output,podmiot w pasażu,42,-6.952848074234779e-05,10
+gpt2-xl,block_output,podmiot w pasażu,43,0.00011513592675749995,10
+gpt2-xl,block_output,podmiot w pasażu,44,0.00019905777682558738,10
+gpt2-xl,block_output,podmiot w pasażu,45,9.942946865622822e-05,10
+gpt2-xl,block_output,podmiot w pasażu,46,-4.86407323122276e-05,10
+gpt2-xl,block_output,podmiot w pasażu,47,0.0,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,0,-0.00010075766025999244,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,1,-0.0005875738231561067,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,2,-0.0004804871652809184,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,3,-0.000477610498664427,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,4,-0.0001132369463183569,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,5,-0.00022824567767268933,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,6,-0.0031299752507561287,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,7,-0.004716377075303912,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,8,-0.0023697559103270983,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,9,-0.0027493802507093323,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,10,-0.001600019111674894,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,11,-0.0003940021877760047,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,12,0.0011181433452436662,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,13,0.002259904241243382,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,14,-2.1182315234613557e-05,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,15,0.0007693680719057794,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,16,0.004632475285636034,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,17,0.00405632083694224,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,18,0.0027942144660797474,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,19,0.0016485410222985997,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,20,0.0014902590492375245,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,21,0.003127812900282251,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,22,0.0030000837042122807,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,23,-0.0002725462815362345,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,24,-0.0014343237656629538,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,25,-0.0014714865408308464,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,26,-0.00037170435623110065,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,27,0.0002494013393315064,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,28,-0.0007673256126032979,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,29,-0.0011212924481309393,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,30,-0.0012119325718288499,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,31,0.0003583240927231168,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,32,0.0004736429622158145,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,33,0.00038618753335658564,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,34,0.0009846263014006318,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,35,0.0007937930470480415,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,36,0.0010422076117119206,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,37,0.0008092177671869316,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,38,-0.00013916368894799634,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,39,-0.00019923185488167626,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,40,7.445028355560491e-05,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,41,-9.447799030343207e-05,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,42,-5.520610902209899e-05,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,43,-0.00015391733724406942,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,44,1.3834033753074015e-05,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,45,-5.050453143093381e-05,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,46,-1.2791882783835807e-05,10
+gpt2-xl,block_output,podmiot w pytaniu: ostatni token,47,0.0,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,0,0.015912504684396943,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,1,0.015822506407373045,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,2,0.01463731601791266,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,3,0.01432894916144381,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,4,0.013774445659688897,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,5,0.014196061103660751,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,6,0.01364532139255895,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,7,0.012768239876174878,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,8,0.013462190024450735,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,9,0.013923866990649935,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,10,0.01497453605984142,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,11,0.015052625365548754,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,12,0.014254113348403683,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,13,0.013169896317918997,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,14,0.011685805089860087,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,15,0.011855582074740672,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,16,0.011396882465935511,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,17,0.01086368625074143,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,18,0.009707701424027364,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,19,0.009114535994733474,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,20,0.008453759172634752,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,21,0.008265806011666144,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,22,0.007800757454196196,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,23,0.007800218380636647,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,24,0.007717825951292395,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,25,0.007119709567813051,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,26,0.0069167985704346405,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,27,0.006827786151008652,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,28,0.006537206664570037,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,29,0.006360303759594415,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,30,0.005690384207077224,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,31,0.005636183779683432,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,32,0.005443563558754691,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,33,0.004618479584557293,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,34,0.00555617189864665,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,35,0.0030397387590360343,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,36,0.0038945639622305827,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,37,0.0027140958852344436,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,38,0.002737673858086266,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,39,0.0027104273118140412,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,40,0.0013171134517926408,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,41,0.001813869281959278,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,42,0.0017677130730155831,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,43,0.0003140311324401772,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,44,-0.000216165778476296,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,45,-0.0006104238063380792,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,46,-0.0002064760613638931,10
+gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,47,0.0,10
+gpt2-xl,block_output,reszta pasażu (blok),0,0.00023656054382996988,10
+gpt2-xl,block_output,reszta pasażu (blok),1,0.000164925394185401,10
+gpt2-xl,block_output,reszta pasażu (blok),2,0.00013057852380768837,10
+gpt2-xl,block_output,reszta pasażu (blok),3,0.00010354533019745911,10
+gpt2-xl,block_output,reszta pasażu (blok),4,0.0002875421567149457,10
+gpt2-xl,block_output,reszta pasażu (blok),5,0.0005904174606415752,10
+gpt2-xl,block_output,reszta pasażu (blok),6,0.0005720428571354009,10
+gpt2-xl,block_output,reszta pasażu (blok),7,0.0006630957197597155,10
+gpt2-xl,block_output,reszta pasażu (blok),8,0.0006344805200776493,10
+gpt2-xl,block_output,reszta pasażu (blok),9,0.0007267338521381123,10
+gpt2-xl,block_output,reszta pasażu (blok),10,0.0008108677395657737,10
+gpt2-xl,block_output,reszta pasażu (blok),11,0.0008783459277810598,10
+gpt2-xl,block_output,reszta pasażu (blok),12,0.0009292021737063487,10
+gpt2-xl,block_output,reszta pasażu (blok),13,0.0009178860286991648,10
+gpt2-xl,block_output,reszta pasażu (blok),14,0.0009147796583388268,10
+gpt2-xl,block_output,reszta pasażu (blok),15,0.0008044623297026206,10
+gpt2-xl,block_output,reszta pasażu (blok),16,0.0007973886657196442,10
+gpt2-xl,block_output,reszta pasażu (blok),17,0.0006240140663399294,10
+gpt2-xl,block_output,reszta pasażu (blok),18,0.0005549924666611204,10
+gpt2-xl,block_output,reszta pasażu (blok),19,0.0004065044275279814,10
+gpt2-xl,block_output,reszta pasażu (blok),20,0.0006389025079778953,10
+gpt2-xl,block_output,reszta pasażu (blok),21,0.0007767964250640194,10
+gpt2-xl,block_output,reszta pasażu (blok),22,0.0007996645702576645,10
+gpt2-xl,block_output,reszta pasażu (blok),23,0.0004943076033991983,10
+gpt2-xl,block_output,reszta pasażu (blok),24,0.0005714261560003454,10
+gpt2-xl,block_output,reszta pasażu (blok),25,0.0006385154116954758,10
+gpt2-xl,block_output,reszta pasażu (blok),26,0.0007201455176480793,10
+gpt2-xl,block_output,reszta pasażu (blok),27,0.0006170927445750354,10
+gpt2-xl,block_output,reszta pasażu (blok),28,0.0003895715658333569,10
+gpt2-xl,block_output,reszta pasażu (blok),29,0.000282722326585797,10
+gpt2-xl,block_output,reszta pasażu (blok),30,0.00037206095147458566,10
+gpt2-xl,block_output,reszta pasażu (blok),31,0.0003770183780181655,10
+gpt2-xl,block_output,reszta pasażu (blok),32,0.00048414814285012317,10
+gpt2-xl,block_output,reszta pasażu (blok),33,0.00046356849849751207,10
+gpt2-xl,block_output,reszta pasażu (blok),34,0.0004763805050729683,10
+gpt2-xl,block_output,reszta pasażu (blok),35,0.00044414294770988666,10
+gpt2-xl,block_output,reszta pasażu (blok),36,0.00034745529560993815,10
+gpt2-xl,block_output,reszta pasażu (blok),37,0.0002706900465597374,10
+gpt2-xl,block_output,reszta pasażu (blok),38,0.00029359887498814726,10
+gpt2-xl,block_output,reszta pasażu (blok),39,0.00042313529930738963,10
+gpt2-xl,block_output,reszta pasażu (blok),40,0.00041865291419687227,10
+gpt2-xl,block_output,reszta pasażu (blok),41,0.00038131117446236606,10
+gpt2-xl,block_output,reszta pasażu (blok),42,0.00039283416100786985,10
+gpt2-xl,block_output,reszta pasażu (blok),43,0.00033919586155918135,10
+gpt2-xl,block_output,reszta pasażu (blok),44,0.0003560584797210455,10
+gpt2-xl,block_output,reszta pasażu (blok),45,9.688646528002625e-05,10
+gpt2-xl,block_output,reszta pasażu (blok),46,-2.8883543787652024e-05,10
+gpt2-xl,block_output,reszta pasażu (blok),47,0.0,10
+gpt2-xl,block_output,reszta promptu,0,0.00010394175616112444,10
+gpt2-xl,block_output,reszta promptu,1,0.00019481562921373207,10
+gpt2-xl,block_output,reszta promptu,2,5.614063668571978e-05,10
+gpt2-xl,block_output,reszta promptu,3,-0.0005100997975687971,10
+gpt2-xl,block_output,reszta promptu,4,-0.000546463290872648,10
+gpt2-xl,block_output,reszta promptu,5,-0.00023766500839827177,10
+gpt2-xl,block_output,reszta promptu,6,0.00017185107684257185,10
+gpt2-xl,block_output,reszta promptu,7,0.00022435873816996355,10
+gpt2-xl,block_output,reszta promptu,8,-7.391360008824898e-05,10
+gpt2-xl,block_output,reszta promptu,9,-0.00013947361248753122,10
+gpt2-xl,block_output,reszta promptu,10,4.362006799944751e-05,10
+gpt2-xl,block_output,reszta promptu,11,0.00033980155809391064,10
+gpt2-xl,block_output,reszta promptu,12,0.0004748235753539276,10
+gpt2-xl,block_output,reszta promptu,13,0.00041759257494817793,10
+gpt2-xl,block_output,reszta promptu,14,6.265165120886152e-06,10
+gpt2-xl,block_output,reszta promptu,15,-3.1852095515530475e-05,10
+gpt2-xl,block_output,reszta promptu,16,-0.00017683686031312872,10
+gpt2-xl,block_output,reszta promptu,17,-9.58916328116205e-05,10
+gpt2-xl,block_output,reszta promptu,18,-0.00029572022218622154,10
+gpt2-xl,block_output,reszta promptu,19,0.0002159045377561064,10
+gpt2-xl,block_output,reszta promptu,20,0.0002915853543758118,10
+gpt2-xl,block_output,reszta promptu,21,-0.00025759446681888345,10
+gpt2-xl,block_output,reszta promptu,22,-0.0003462189130352289,10
+gpt2-xl,block_output,reszta promptu,23,-0.0006957803080671759,10
+gpt2-xl,block_output,reszta promptu,24,-0.0008152696258617809,10
+gpt2-xl,block_output,reszta promptu,25,-0.0007805834928832023,10
+gpt2-xl,block_output,reszta promptu,26,-0.000663902522737786,10
+gpt2-xl,block_output,reszta promptu,27,-0.0006488286099765705,10
+gpt2-xl,block_output,reszta promptu,28,-0.0005728595586785956,10
+gpt2-xl,block_output,reszta promptu,29,-0.0006978531562398249,10
+gpt2-xl,block_output,reszta promptu,30,-0.0006825180999518066,10
+gpt2-xl,block_output,reszta promptu,31,-0.00029321854110185563,10
+gpt2-xl,block_output,reszta promptu,32,-0.0003179869895817006,10
+gpt2-xl,block_output,reszta promptu,33,-0.0003929625967874162,10
+gpt2-xl,block_output,reszta promptu,34,-0.00042770163887553283,10
+gpt2-xl,block_output,reszta promptu,35,9.448154316252789e-05,10
+gpt2-xl,block_output,reszta promptu,36,3.5939719264443946e-05,10
+gpt2-xl,block_output,reszta promptu,37,0.00010134360494298555,10
+gpt2-xl,block_output,reszta promptu,38,0.00010995445729914954,10
+gpt2-xl,block_output,reszta promptu,39,7.695516575847162e-05,10
+gpt2-xl,block_output,reszta promptu,40,6.924849225086737e-05,10
+gpt2-xl,block_output,reszta promptu,41,8.383471264665487e-05,10
+gpt2-xl,block_output,reszta promptu,42,0.00019081288156880537,10
+gpt2-xl,block_output,reszta promptu,43,8.351324599258637e-05,10
+gpt2-xl,block_output,reszta promptu,44,4.9999012545218215e-05,10
+gpt2-xl,block_output,reszta promptu,45,0.00013557427317312243,10
+gpt2-xl,block_output,reszta promptu,46,0.00012389571269616207,10
+gpt2-xl,block_output,reszta promptu,47,0.0,10
+gpt2-xl,block_output,reszta pytania,0,-8.341423162880723e-06,10
+gpt2-xl,block_output,reszta pytania,1,-9.340147877502506e-05,10
+gpt2-xl,block_output,reszta pytania,2,8.772269593057482e-05,10
+gpt2-xl,block_output,reszta pytania,3,0.0003540551987452198,10
+gpt2-xl,block_output,reszta pytania,4,0.0004978512788697762,10
+gpt2-xl,block_output,reszta pytania,5,0.00042995282913103926,10
+gpt2-xl,block_output,reszta pytania,6,0.0005215632284675077,10
+gpt2-xl,block_output,reszta pytania,7,0.0002642802506131811,10
+gpt2-xl,block_output,reszta pytania,8,0.0002475933111591515,10
+gpt2-xl,block_output,reszta pytania,9,0.0002091164434273261,10
+gpt2-xl,block_output,reszta pytania,10,6.2165036344886e-05,10
+gpt2-xl,block_output,reszta pytania,11,1.681775823519424e-05,10
+gpt2-xl,block_output,reszta pytania,12,2.590167936183827e-05,10
+gpt2-xl,block_output,reszta pytania,13,-0.0001758881353160669,10
+gpt2-xl,block_output,reszta pytania,14,-0.00015090875076202514,10
+gpt2-xl,block_output,reszta pytania,15,-0.00011014220762841365,10
+gpt2-xl,block_output,reszta pytania,16,0.0001092642777495953,10
+gpt2-xl,block_output,reszta pytania,17,0.00014743733980113167,10
+gpt2-xl,block_output,reszta pytania,18,0.0004614861931677306,10
+gpt2-xl,block_output,reszta pytania,19,0.0008781625200535834,10
+gpt2-xl,block_output,reszta pytania,20,0.0008835503542072902,10
+gpt2-xl,block_output,reszta pytania,21,0.0010433978900662231,10
+gpt2-xl,block_output,reszta pytania,22,0.0008194417979907684,10
+gpt2-xl,block_output,reszta pytania,23,0.0009203785018832482,10
+gpt2-xl,block_output,reszta pytania,24,0.0007883189228094585,10
+gpt2-xl,block_output,reszta pytania,25,0.000775840073662115,10
+gpt2-xl,block_output,reszta pytania,26,0.00010460373895632042,10
+gpt2-xl,block_output,reszta pytania,27,-0.0003362822756869906,10
+gpt2-xl,block_output,reszta pytania,28,-0.00020011429509358866,10
+gpt2-xl,block_output,reszta pytania,29,-0.00031430383177705645,10
+gpt2-xl,block_output,reszta pytania,30,-0.00028181805638791976,10
+gpt2-xl,block_output,reszta pytania,31,-0.00037018128766130485,10
+gpt2-xl,block_output,reszta pytania,32,-0.00028401148888491007,10
+gpt2-xl,block_output,reszta pytania,33,-0.00030306498988769067,10
+gpt2-xl,block_output,reszta pytania,34,-0.00030646592670794965,10
+gpt2-xl,block_output,reszta pytania,35,-0.0003197648929450629,10
+gpt2-xl,block_output,reszta pytania,36,-0.0002458252977781611,10
+gpt2-xl,block_output,reszta pytania,37,-0.00016673238494723815,10
+gpt2-xl,block_output,reszta pytania,38,-0.00017247761681279898,10
+gpt2-xl,block_output,reszta pytania,39,-0.0001798014000388426,10
+gpt2-xl,block_output,reszta pytania,40,-0.00022892026244948014,10
+gpt2-xl,block_output,reszta pytania,41,-0.00017307736059170902,10
+gpt2-xl,block_output,reszta pytania,42,-3.805938231916724e-05,10
+gpt2-xl,block_output,reszta pytania,43,0.00013292334152408938,10
+gpt2-xl,block_output,reszta pytania,44,0.00010422048618304242,10
+gpt2-xl,block_output,reszta pytania,45,3.532374326925681e-05,10
+gpt2-xl,block_output,reszta pytania,46,1.6463628274954043e-05,10
+gpt2-xl,block_output,reszta pytania,47,0.0,10
+gpt2-xl,mlp_activation,ostatni token,0,0.0001092752156321708,10
+gpt2-xl,mlp_activation,ostatni token,1,0.00013138366666483602,10
+gpt2-xl,mlp_activation,ostatni token,2,-0.0001624346489712436,10
+gpt2-xl,mlp_activation,ostatni token,3,0.0005051126174937081,10
+gpt2-xl,mlp_activation,ostatni token,4,-0.00018451848185098706,10
+gpt2-xl,mlp_activation,ostatni token,5,0.0006174865784181083,10
+gpt2-xl,mlp_activation,ostatni token,6,-3.591025577985296e-05,10
+gpt2-xl,mlp_activation,ostatni token,7,0.0008792512210239522,10
+gpt2-xl,mlp_activation,ostatni token,8,0.00015944625417598223,10
+gpt2-xl,mlp_activation,ostatni token,9,0.0008128807261652771,10
+gpt2-xl,mlp_activation,ostatni token,10,-0.0015955424760323023,10
+gpt2-xl,mlp_activation,ostatni token,11,0.00013997681814826858,10
+gpt2-xl,mlp_activation,ostatni token,12,0.001033194685104649,10
+gpt2-xl,mlp_activation,ostatni token,13,0.000649498102122742,10
+gpt2-xl,mlp_activation,ostatni token,14,-0.0003139671733120575,10
+gpt2-xl,mlp_activation,ostatni token,15,0.0007438189402447393,10
+gpt2-xl,mlp_activation,ostatni token,16,0.0015557505921883652,10
+gpt2-xl,mlp_activation,ostatni token,17,-0.001148193429181582,10
+gpt2-xl,mlp_activation,ostatni token,18,-0.0009693556695144989,10
+gpt2-xl,mlp_activation,ostatni token,19,-0.003938210205792686,10
+gpt2-xl,mlp_activation,ostatni token,20,-0.007632574580408541,10
+gpt2-xl,mlp_activation,ostatni token,21,-0.0012759878786528678,10
+gpt2-xl,mlp_activation,ostatni token,22,0.0038546769411107185,10
+gpt2-xl,mlp_activation,ostatni token,23,-0.0036088628454009506,10
+gpt2-xl,mlp_activation,ostatni token,24,0.005206661856119172,10
+gpt2-xl,mlp_activation,ostatni token,25,0.009618580567897328,10
+gpt2-xl,mlp_activation,ostatni token,26,0.009407714685068453,10
+gpt2-xl,mlp_activation,ostatni token,27,0.00969694513056354,10
+gpt2-xl,mlp_activation,ostatni token,28,0.007228959834216864,10
+gpt2-xl,mlp_activation,ostatni token,29,0.009653845500110114,10
+gpt2-xl,mlp_activation,ostatni token,30,0.014256623967394532,10
+gpt2-xl,mlp_activation,ostatni token,31,0.01235735244189562,10
+gpt2-xl,mlp_activation,ostatni token,32,0.0072329409748186635,10
+gpt2-xl,mlp_activation,ostatni token,33,0.014732447187946446,10
+gpt2-xl,mlp_activation,ostatni token,34,0.008703726668802836,10
+gpt2-xl,mlp_activation,ostatni token,35,0.007819612352624638,10
+gpt2-xl,mlp_activation,ostatni token,36,0.009982129496836667,10
+gpt2-xl,mlp_activation,ostatni token,37,0.010981443606973496,10
+gpt2-xl,mlp_activation,ostatni token,38,0.008294447153353552,10
+gpt2-xl,mlp_activation,ostatni token,39,0.010316591570698697,10
+gpt2-xl,mlp_activation,ostatni token,40,0.015502167390618948,10
+gpt2-xl,mlp_activation,ostatni token,41,0.007279127389212303,10
+gpt2-xl,mlp_activation,ostatni token,42,0.015138320920438663,10
+gpt2-xl,mlp_activation,ostatni token,43,0.0060317742529946315,10
+gpt2-xl,mlp_activation,ostatni token,44,0.007078926496946724,10
+gpt2-xl,mlp_activation,ostatni token,45,0.010551379884158923,10
+gpt2-xl,mlp_activation,ostatni token,46,0.006141641245155255,10
+gpt2-xl,mlp_activation,ostatni token,47,0.007005684883649571,10
+gpt2-xl,mlp_activation,podmiot w pasażu,0,-0.0011963049151254904,10
+gpt2-xl,mlp_activation,podmiot w pasażu,1,-0.001162615505995115,10
+gpt2-xl,mlp_activation,podmiot w pasażu,2,-0.0011989158582706276,10
+gpt2-xl,mlp_activation,podmiot w pasażu,3,-0.0012526897682724981,10
+gpt2-xl,mlp_activation,podmiot w pasażu,4,-0.00134162058257772,10
+gpt2-xl,mlp_activation,podmiot w pasażu,5,-0.0015689061122937872,10
+gpt2-xl,mlp_activation,podmiot w pasażu,6,-0.0012509904674485896,10
+gpt2-xl,mlp_activation,podmiot w pasażu,7,-0.0009468087144730054,10
+gpt2-xl,mlp_activation,podmiot w pasażu,8,-0.0016906930891106362,10
+gpt2-xl,mlp_activation,podmiot w pasażu,9,-0.0022663600694919515,10
+gpt2-xl,mlp_activation,podmiot w pasażu,10,-0.0007209230864208868,10
+gpt2-xl,mlp_activation,podmiot w pasażu,11,-0.0011012168556326276,10
+gpt2-xl,mlp_activation,podmiot w pasażu,12,-0.0014183526491209641,10
+gpt2-xl,mlp_activation,podmiot w pasażu,13,-0.0011984844739172252,10
+gpt2-xl,mlp_activation,podmiot w pasażu,14,-0.00223967290250921,10
+gpt2-xl,mlp_activation,podmiot w pasażu,15,-0.0019383845824994465,10
+gpt2-xl,mlp_activation,podmiot w pasażu,16,-0.0015856831522067041,10
+gpt2-xl,mlp_activation,podmiot w pasażu,17,-0.0013886161952726623,10
+gpt2-xl,mlp_activation,podmiot w pasażu,18,-0.0017320333261458764,10
+gpt2-xl,mlp_activation,podmiot w pasażu,19,-0.0015211627864362795,10
+gpt2-xl,mlp_activation,podmiot w pasażu,20,-0.0016111329588219116,10
+gpt2-xl,mlp_activation,podmiot w pasażu,21,-0.0012171135959833021,10
+gpt2-xl,mlp_activation,podmiot w pasażu,22,-0.000640795592042257,10
+gpt2-xl,mlp_activation,podmiot w pasażu,23,-0.0002432990732424781,10
+gpt2-xl,mlp_activation,podmiot w pasażu,24,-0.0005979322238139096,10
+gpt2-xl,mlp_activation,podmiot w pasażu,25,-0.0007147239844566081,10
+gpt2-xl,mlp_activation,podmiot w pasażu,26,-0.00031691835145877904,10
+gpt2-xl,mlp_activation,podmiot w pasażu,27,-0.000567969353099771,10
+gpt2-xl,mlp_activation,podmiot w pasażu,28,-0.00017558353931004531,10
+gpt2-xl,mlp_activation,podmiot w pasażu,29,-0.0005938319295637229,10
+gpt2-xl,mlp_activation,podmiot w pasażu,30,-0.0006582422443397482,10
+gpt2-xl,mlp_activation,podmiot w pasażu,31,-0.0004613273956918549,10
+gpt2-xl,mlp_activation,podmiot w pasażu,32,-0.00035937308333885005,10
+gpt2-xl,mlp_activation,podmiot w pasażu,33,-0.00033273715037268446,10
+gpt2-xl,mlp_activation,podmiot w pasażu,34,-0.00036240092131831724,10
+gpt2-xl,mlp_activation,podmiot w pasażu,35,-0.00046050022594975784,10
+gpt2-xl,mlp_activation,podmiot w pasażu,36,-0.0002691935216980203,10
+gpt2-xl,mlp_activation,podmiot w pasażu,37,2.2480015045561654e-05,10
+gpt2-xl,mlp_activation,podmiot w pasażu,38,-0.00012947659050054636,10
+gpt2-xl,mlp_activation,podmiot w pasażu,39,-0.00025301630033535945,10
+gpt2-xl,mlp_activation,podmiot w pasażu,40,-0.00031975532636901153,10
+gpt2-xl,mlp_activation,podmiot w pasażu,41,-0.00045199684113342525,10
+gpt2-xl,mlp_activation,podmiot w pasażu,42,-0.0004765704190845997,10
+gpt2-xl,mlp_activation,podmiot w pasażu,43,-0.00043816507580542055,10
+gpt2-xl,mlp_activation,podmiot w pasażu,44,-0.0003199007175461846,10
+gpt2-xl,mlp_activation,podmiot w pasażu,45,-6.39442161304123e-05,10
+gpt2-xl,mlp_activation,podmiot w pasażu,46,-2.3459583710893077e-05,10
+gpt2-xl,mlp_activation,podmiot w pasażu,47,6.135589710516231e-06,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,0,-0.00019269190284755268,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,1,0.00040198475030031047,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,2,0.0019395582362623954,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,3,0.0013019137498109345,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,4,0.0018961781752474983,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,5,0.002374074825986938,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,6,0.0034914124980116035,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,7,-7.780630864419047e-05,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,8,-0.007873511986588927,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,9,-0.013938519772280633,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,10,-0.006886876395173991,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,11,-0.0055236584120156584,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,12,-0.012879776908709156,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,13,-0.016084823624288112,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,14,-0.013628154372094626,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,15,-0.013063900600240142,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,16,-0.010689787300279002,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,17,-0.01318431439232563,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,18,-0.009152638735956902,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,19,-0.01211907029435641,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,20,-0.009211702677668687,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,21,-0.005110735162294433,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,22,-0.0037834405408109562,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,23,-0.0034701733815132585,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,24,-0.0028731546033481993,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,25,-0.00409098429271223,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,26,-0.004622855493132544,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,27,-0.0025441952997209806,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,28,-0.0010578997946419644,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,29,-0.00030782324520118866,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,30,-0.00036263648593636846,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,31,-0.002349598050487345,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,32,-0.0021740575508398087,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,33,-0.001336075854853813,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,34,-0.0012635328712299499,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,35,-0.0005908681312636998,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,36,-0.0005638896464968457,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,37,-0.00042807965457024034,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,38,-0.0002832199162128513,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,39,-0.00025909479682246773,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,40,6.6020647574494e-06,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,41,0.0001973144649862313,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,42,0.0003012326196983106,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,43,-0.00013093647752810967,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,44,8.320804990890606e-05,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,45,2.3723497850758336e-05,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,46,1.0578708303909946e-05,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,47,3.245399551311534e-05,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,0,0.01538603457218883,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,1,0.016210501180625194,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,2,0.01617162127552994,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,3,0.016963941998641534,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,4,0.01704429851466324,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,5,0.017481990402238926,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,6,0.014665937408221755,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,7,0.010318521588669862,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,8,0.01411819690401204,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,9,0.011788406645156822,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,10,0.011196747106871813,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,11,0.007797612496745904,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,12,0.008971917954972122,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,13,0.00484313777782699,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,14,0.0031388841532327093,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,15,0.0021026096620699207,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,16,0.0011641701564602453,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,17,0.003175408516520077,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,18,0.0022100893816771267,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,19,0.0050954381655534476,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,20,0.005506454731830268,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,21,0.004340940197216184,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,22,0.004704106099505721,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,23,0.004677458509881562,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,24,0.005732642884320895,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,25,0.005764405268697035,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,26,0.005151133344463843,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,27,0.0036236141382082364,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,28,0.004967600251625575,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,29,0.002611279245525824,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,30,0.0020461047257840726,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,31,0.0015910511221690269,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,32,0.001062855616632111,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,33,0.001199615590718552,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,34,0.0008560031710537885,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,35,0.0018263584853448352,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,36,0.001624209137062673,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,37,0.0010366739347907098,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,38,0.00010128939123207328,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,39,0.00011793784469817833,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,40,-0.0004154987167430801,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,41,0.00016867383339375542,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,42,-0.0001509665074604741,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,43,-0.00033560387558185736,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,44,-7.323121812662591e-05,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,45,-0.0001694532603940468,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,46,-0.0006198263347790459,10
+gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,47,-0.0005312751248978266,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),0,0.0003016703523599248,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),1,0.00028779755240907146,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),2,0.0003500454503540256,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),3,0.00031571325091003485,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),4,8.17022169375087e-05,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),5,7.314424744604853e-05,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),6,0.00011257129498218297,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),7,-0.0001481828208783975,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),8,-9.165095036782631e-05,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),9,4.1738490423356675e-05,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),10,0.0001328701101298995,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),11,0.00039811643513857996,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),12,0.0003985298157463079,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),13,0.0005163595589141512,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),14,0.0007368471746411066,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),15,0.000577290106990028,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),16,0.0006564369742246496,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),17,0.0005614614336495601,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),18,0.0006364351591404697,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),19,0.0006230786842090204,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),20,0.0005474689973738571,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),21,0.0006013131983242756,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),22,0.0007358409675774028,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),23,0.0003579095786006124,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),24,9.418626942893699e-05,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),25,0.00027891773186657136,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),26,0.0002976390428648973,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),27,0.00040589447262850547,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),28,0.0003875798802581211,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),29,0.0003244329109758707,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),30,0.00041466358449414656,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),31,0.000493095252781598,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),32,0.0003696628161925468,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),33,0.0003467379798652302,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),34,0.00037374107866857705,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),35,0.0003951831962646653,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),36,0.00035794394785585516,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),37,0.00034296042415912596,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),38,0.0002568014503810734,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),39,0.0001473271857886465,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),40,0.00013729690770528753,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),41,0.0001493795091466477,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),42,0.0001234568169315565,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),43,6.220895325020597e-05,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),44,7.980309563261392e-05,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),45,8.508292717880413e-05,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),46,1.1282789036195405e-05,10
+gpt2-xl,mlp_activation,reszta pasażu (blok),47,-1.7264276744120807e-05,10
+gpt2-xl,mlp_activation,reszta promptu,0,0.00041127331538440005,10
+gpt2-xl,mlp_activation,reszta promptu,1,-2.0958926023836867e-05,10
+gpt2-xl,mlp_activation,reszta promptu,2,-0.0005030413927548854,10
+gpt2-xl,mlp_activation,reszta promptu,3,-0.00030381739103097215,10
+gpt2-xl,mlp_activation,reszta promptu,4,-0.0005043566518762865,10
+gpt2-xl,mlp_activation,reszta promptu,5,-0.0012881893464198185,10
+gpt2-xl,mlp_activation,reszta promptu,6,-0.0008440507399651547,10
+gpt2-xl,mlp_activation,reszta promptu,7,-0.00040182736373940985,10
+gpt2-xl,mlp_activation,reszta promptu,8,-0.0005425736151696947,10
+gpt2-xl,mlp_activation,reszta promptu,9,-9.304304996688162e-05,10
+gpt2-xl,mlp_activation,reszta promptu,10,-0.0005382295706557155,10
+gpt2-xl,mlp_activation,reszta promptu,11,0.00013706121732187936,10
+gpt2-xl,mlp_activation,reszta promptu,12,6.696552756179086e-05,10
+gpt2-xl,mlp_activation,reszta promptu,13,0.0003583935698144969,10
+gpt2-xl,mlp_activation,reszta promptu,14,-9.940896378923814e-05,10
+gpt2-xl,mlp_activation,reszta promptu,15,-5.900112191412621e-05,10
+gpt2-xl,mlp_activation,reszta promptu,16,0.00018567342718895651,10
+gpt2-xl,mlp_activation,reszta promptu,17,-0.00023982520753027258,10
+gpt2-xl,mlp_activation,reszta promptu,18,-0.0004560174655561883,10
+gpt2-xl,mlp_activation,reszta promptu,19,-0.0009165672513853446,10
+gpt2-xl,mlp_activation,reszta promptu,20,-0.0011429032966009667,10
+gpt2-xl,mlp_activation,reszta promptu,21,-0.0017879519368370483,10
+gpt2-xl,mlp_activation,reszta promptu,22,-0.0012522133828903298,10
+gpt2-xl,mlp_activation,reszta promptu,23,-0.0013805152823330945,10
+gpt2-xl,mlp_activation,reszta promptu,24,-0.0011900193330091318,10
+gpt2-xl,mlp_activation,reszta promptu,25,-0.0005793710090627041,10
+gpt2-xl,mlp_activation,reszta promptu,26,-0.0005688759754228639,10
+gpt2-xl,mlp_activation,reszta promptu,27,-0.0005066556746651546,10
+gpt2-xl,mlp_activation,reszta promptu,28,-0.0007028508245509213,10
+gpt2-xl,mlp_activation,reszta promptu,29,-6.677044590093217e-05,10
+gpt2-xl,mlp_activation,reszta promptu,30,-0.0002512440728520221,10
+gpt2-xl,mlp_activation,reszta promptu,31,-3.4482738347091366e-05,10
+gpt2-xl,mlp_activation,reszta promptu,32,-7.083133511006368e-05,10
+gpt2-xl,mlp_activation,reszta promptu,33,-6.64793857859558e-05,10
+gpt2-xl,mlp_activation,reszta promptu,34,-0.0003627123109533698,10
+gpt2-xl,mlp_activation,reszta promptu,35,-0.0001274947267604437,10
+gpt2-xl,mlp_activation,reszta promptu,36,-0.0001390277483157898,10
+gpt2-xl,mlp_activation,reszta promptu,37,-0.0003194770810523107,10
+gpt2-xl,mlp_activation,reszta promptu,38,-0.0002659831345554808,10
+gpt2-xl,mlp_activation,reszta promptu,39,-0.00025556407269522187,10
+gpt2-xl,mlp_activation,reszta promptu,40,-0.0001523413530392953,10
+gpt2-xl,mlp_activation,reszta promptu,41,-7.323641302312833e-05,10
+gpt2-xl,mlp_activation,reszta promptu,42,4.0069868499850723e-05,10
+gpt2-xl,mlp_activation,reszta promptu,43,8.534283545932608e-05,10
+gpt2-xl,mlp_activation,reszta promptu,44,6.932224903921369e-05,10
+gpt2-xl,mlp_activation,reszta promptu,45,3.365762489696278e-05,10
+gpt2-xl,mlp_activation,reszta promptu,46,3.8744378346167174e-05,10
+gpt2-xl,mlp_activation,reszta promptu,47,5.698949488015525e-05,10
+gpt2-xl,mlp_activation,reszta pytania,0,-7.582203684812452e-05,10
+gpt2-xl,mlp_activation,reszta pytania,1,-0.0003058686491246389,10
+gpt2-xl,mlp_activation,reszta pytania,2,-0.000272515098346256,10
+gpt2-xl,mlp_activation,reszta pytania,3,-0.00020338134043988623,10
+gpt2-xl,mlp_activation,reszta pytania,4,-0.0004631838487028545,10
+gpt2-xl,mlp_activation,reszta pytania,5,-0.0001961381275604637,10
+gpt2-xl,mlp_activation,reszta pytania,6,-0.0002967259566447951,10
+gpt2-xl,mlp_activation,reszta pytania,7,0.00013145822183463122,10
+gpt2-xl,mlp_activation,reszta pytania,8,0.00019569615492448937,10
+gpt2-xl,mlp_activation,reszta pytania,9,-0.0005045925174276815,10
+gpt2-xl,mlp_activation,reszta pytania,10,-0.000632314673536759,10
+gpt2-xl,mlp_activation,reszta pytania,11,-0.00047239146450050605,10
+gpt2-xl,mlp_activation,reszta pytania,12,-0.0002303530947146886,10
+gpt2-xl,mlp_activation,reszta pytania,13,-0.00036452057632252265,10
+gpt2-xl,mlp_activation,reszta pytania,14,0.00021635986754766547,10
+gpt2-xl,mlp_activation,reszta pytania,15,0.00042975084991661946,10
+gpt2-xl,mlp_activation,reszta pytania,16,3.158574759198375e-05,10
+gpt2-xl,mlp_activation,reszta pytania,17,-0.00011100807161211106,10
+gpt2-xl,mlp_activation,reszta pytania,18,0.0006104745932750663,10
+gpt2-xl,mlp_activation,reszta pytania,19,0.0002559879612062992,10
+gpt2-xl,mlp_activation,reszta pytania,20,0.0003242317333874994,10
+gpt2-xl,mlp_activation,reszta pytania,21,0.0005151158361992277,10
+gpt2-xl,mlp_activation,reszta pytania,22,2.2861616515710765e-06,10
+gpt2-xl,mlp_activation,reszta pytania,23,-0.00034585094375943576,10
+gpt2-xl,mlp_activation,reszta pytania,24,-0.0009580026952396802,10
+gpt2-xl,mlp_activation,reszta pytania,25,-0.000927033218662808,10
+gpt2-xl,mlp_activation,reszta pytania,26,0.00022630091076797742,10
+gpt2-xl,mlp_activation,reszta pytania,27,-0.0002296663574609395,10
+gpt2-xl,mlp_activation,reszta pytania,28,-0.0002190585634654406,10
+gpt2-xl,mlp_activation,reszta pytania,29,-0.0004946415239714234,10
+gpt2-xl,mlp_activation,reszta pytania,30,-0.0004041110035045513,10
+gpt2-xl,mlp_activation,reszta pytania,31,-0.00040613022285767236,10
+gpt2-xl,mlp_activation,reszta pytania,32,-0.0003921868597948448,10
+gpt2-xl,mlp_activation,reszta pytania,33,-0.0002222860908082422,10
+gpt2-xl,mlp_activation,reszta pytania,34,-8.706323322315039e-05,10
+gpt2-xl,mlp_activation,reszta pytania,35,-8.751903603659757e-05,10
+gpt2-xl,mlp_activation,reszta pytania,36,-3.290294710693273e-05,10
+gpt2-xl,mlp_activation,reszta pytania,37,-0.00010701566285608514,10
+gpt2-xl,mlp_activation,reszta pytania,38,-0.00012841564475048038,10
+gpt2-xl,mlp_activation,reszta pytania,39,-0.00014167665428866167,10
+gpt2-xl,mlp_activation,reszta pytania,40,-0.0002021645716933493,10
+gpt2-xl,mlp_activation,reszta pytania,41,-0.000140856250265058,10
+gpt2-xl,mlp_activation,reszta pytania,42,-0.00013844806740987,10
+gpt2-xl,mlp_activation,reszta pytania,43,-9.640560470972162e-05,10
+gpt2-xl,mlp_activation,reszta pytania,44,-7.152249591383799e-05,10
+gpt2-xl,mlp_activation,reszta pytania,45,-0.00011781832877773395,10
+gpt2-xl,mlp_activation,reszta pytania,46,-9.871531183930247e-05,10
+gpt2-xl,mlp_activation,reszta pytania,47,-3.884715541700608e-05,10
+boolq_gpt2-xl,attention_output,ostatni token,0,0.0032318031445539353,10
+boolq_gpt2-xl,attention_output,ostatni token,1,0.0022040918487955695,10
+boolq_gpt2-xl,attention_output,ostatni token,2,0.0025628625081808355,10
+boolq_gpt2-xl,attention_output,ostatni token,3,-0.0008738559640278975,10
+boolq_gpt2-xl,attention_output,ostatni token,4,-0.0003795377966667901,10
+boolq_gpt2-xl,attention_output,ostatni token,5,-0.004166730661090345,10
+boolq_gpt2-xl,attention_output,ostatni token,6,-0.006427404424853544,10
+boolq_gpt2-xl,attention_output,ostatni token,7,-0.0090994954591808,10
+boolq_gpt2-xl,attention_output,ostatni token,8,-0.01348478097378406,10
+boolq_gpt2-xl,attention_output,ostatni token,9,-0.03627429336419892,10
+boolq_gpt2-xl,attention_output,ostatni token,10,-0.02995947825627725,10
+boolq_gpt2-xl,attention_output,ostatni token,11,-0.021605092804248355,10
+boolq_gpt2-xl,attention_output,ostatni token,12,-0.025407098853592342,10
+boolq_gpt2-xl,attention_output,ostatni token,13,-0.017260552002848446,10
+boolq_gpt2-xl,attention_output,ostatni token,14,-0.0014200364472943872,10
+boolq_gpt2-xl,attention_output,ostatni token,15,0.08215327063694261,10
+boolq_gpt2-xl,attention_output,ostatni token,16,0.1386900990893319,10
+boolq_gpt2-xl,attention_output,ostatni token,17,0.2216060000233802,10
+boolq_gpt2-xl,attention_output,ostatni token,18,0.29956565749131153,10
+boolq_gpt2-xl,attention_output,ostatni token,19,0.3255869669238507,10
+boolq_gpt2-xl,attention_output,ostatni token,20,0.3920201890567737,10
+boolq_gpt2-xl,attention_output,ostatni token,21,0.4231629553240551,10
+boolq_gpt2-xl,attention_output,ostatni token,22,0.448505684574857,10
+boolq_gpt2-xl,attention_output,ostatni token,23,0.4644489856866053,10
+boolq_gpt2-xl,attention_output,ostatni token,24,0.4709772499467677,10
+boolq_gpt2-xl,attention_output,ostatni token,25,0.4702567926789417,10
+boolq_gpt2-xl,attention_output,ostatni token,26,0.4492934464457729,10
+boolq_gpt2-xl,attention_output,ostatni token,27,0.43339616375969847,10
+boolq_gpt2-xl,attention_output,ostatni token,28,0.4027420989537146,10
+boolq_gpt2-xl,attention_output,ostatni token,29,0.3837893432284006,10
+boolq_gpt2-xl,attention_output,ostatni token,30,0.35014857908636604,10
+boolq_gpt2-xl,attention_output,ostatni token,31,0.3174704608246534,10
+boolq_gpt2-xl,attention_output,ostatni token,32,0.27522353748573286,10
+boolq_gpt2-xl,attention_output,ostatni token,33,0.24287428427835622,10
+boolq_gpt2-xl,attention_output,ostatni token,34,0.18723549667329867,10
+boolq_gpt2-xl,attention_output,ostatni token,35,0.1700127454630141,10
+boolq_gpt2-xl,attention_output,ostatni token,36,0.1637018069727791,10
+boolq_gpt2-xl,attention_output,ostatni token,37,0.1465333299843205,10
+boolq_gpt2-xl,attention_output,ostatni token,38,0.13359813627806322,10
+boolq_gpt2-xl,attention_output,ostatni token,39,0.14218319441047572,10
+boolq_gpt2-xl,attention_output,ostatni token,40,0.13759363887572257,10
+boolq_gpt2-xl,attention_output,ostatni token,41,0.14966634295634385,10
+boolq_gpt2-xl,attention_output,ostatni token,42,0.14390900199588175,10
+boolq_gpt2-xl,attention_output,ostatni token,43,0.13580127673462877,10
+boolq_gpt2-xl,attention_output,ostatni token,44,0.124566927133991,10
+boolq_gpt2-xl,attention_output,ostatni token,45,0.10163603005678937,10
+boolq_gpt2-xl,attention_output,ostatni token,46,0.09714074565380854,10
+boolq_gpt2-xl,attention_output,ostatni token,47,0.08755158273772698,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,0,0.0057456887649113405,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,1,0.013689418267311992,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,2,0.01478332920714694,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,3,0.017666040467447085,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,4,0.016846147331279388,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,5,0.02364179597290006,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,6,0.03060748927570845,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,7,0.018137260651768346,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,8,0.03204672966977269,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,9,0.02678188277867637,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,10,0.02231915219607413,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,11,0.015532626988783268,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,12,0.0636689343354756,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,13,0.11131327328096692,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,14,0.12165842990205884,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,15,0.1195394922158611,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,16,0.13007494263165187,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,17,0.13393762742517723,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,18,0.1344376438579493,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,19,0.12935358695422117,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,20,0.12723774006115834,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,21,0.11765145870152041,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,22,0.09681068464706867,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,23,0.06781304899145912,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,24,0.03929644599904836,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,25,0.023030208625817658,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,26,0.006902173815544879,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,27,0.0003519855334378175,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,28,-0.0026423131145658567,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,29,-0.0024455344126419055,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,30,-0.0026979884953150434,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,31,-0.0013151492248589488,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,32,-0.0008241721665977324,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,33,-0.0004621791434915766,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,34,-0.0006677622626463818,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,35,5.7063156829477694e-05,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,36,-0.0002608758924857249,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,37,0.00030623932367921953,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,38,0.0006585213542674038,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,39,3.968190589453318e-05,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,40,0.00012380755617993514,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,41,2.5179395449105255e-05,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,42,0.00016434000347502437,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,43,1.014722097788846e-05,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,44,-0.0003052669177015544,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,45,-0.0005036858797390166,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,46,-0.000495220600718019,10
+boolq_gpt2-xl,attention_output,podmiot w pasażu,47,-0.0003226908886459743,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,0,0.09048746018514553,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,1,0.08770058621759068,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,2,0.10681933025426633,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,3,0.09983521608893332,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,4,0.08981539687741318,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,5,0.08855763314430287,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,6,0.061482884101008835,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,7,0.062327910792844006,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,8,0.02193461164360816,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,9,0.011256099843772464,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,10,-0.014434726132646994,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,11,-0.00739480776402489,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,12,0.009719180840606337,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,13,0.011329308662469966,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,14,0.02420950789811798,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,15,0.04541655313506691,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,16,0.025137014004273435,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,17,0.030641712376402046,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,18,0.05635764855801013,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,19,0.029869202003748898,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,20,0.028087872639705677,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,21,0.010488908683756413,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,22,0.0050594302769573,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,23,0.007726580264961258,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,24,0.0037581156995803383,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,25,-0.0019155835556611699,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,26,-0.0016489765440127603,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,27,-0.002296113809136641,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,28,-0.0023436746423813695,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,29,0.0014342057565845019,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,30,0.001587029129292508,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,31,0.0021266006772922685,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,32,0.001757394312292018,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,33,0.0006804502070876116,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,34,0.00048819022481135416,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,35,-1.3158621584846091e-05,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,36,-0.0004620727112705965,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,37,-0.0007366410107838561,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,38,-0.0003320525059476504,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,39,-0.0005264412407403114,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,40,-0.00044973464899065546,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,41,-0.000634866654342123,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,42,-0.0007186891597523418,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,43,-0.0005841509039855031,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,44,-0.00032315363311067696,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,45,-0.0002387652637228325,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,46,-0.00014128425836133928,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: ostatni token,47,-0.00010821026594342525,9
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,0,0.033564752108940596,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,1,0.024462310582103193,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,2,0.007901416945119578,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,3,0.015395338648960633,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,4,0.01631191327669583,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,5,0.026911335240972667,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,6,0.04561869895435061,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,7,0.034295382503837,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,8,0.01606949024796307,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,9,0.03704705981465022,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,10,0.007904853114466938,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,11,0.011761179474049265,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,12,0.015212556989346532,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,13,-0.00010349405207766421,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,14,0.016422883099133367,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,15,0.010243538320481412,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,16,0.004624346377779604,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,17,-0.000413235946580745,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,18,0.0017536513291351453,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,19,-0.0053749838981890456,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,20,-0.011285479543480822,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,21,-0.005965307433704261,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,22,-0.004235396270961715,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,23,0.004421013118429969,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,24,0.001810290256923071,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,25,0.00217494023144943,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,26,0.0021899987919159545,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,27,0.0011085379768153007,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,28,0.0007336056940503249,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,29,-0.00013299573101489495,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,30,0.00021866749516492016,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,31,0.00018536653000508058,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,32,0.000311702309962334,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,33,-5.4101593965053766e-05,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,34,3.85981783286941e-05,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,35,4.1405391863348197e-07,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,36,-0.00027744486721617036,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,37,-0.0005507507923496199,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,38,-0.00010199638762934855,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,39,-0.00010001845043388601,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,40,-0.0004316736243468953,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,41,-0.0005329282914562116,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,42,-0.00048329897824876564,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,43,-0.00034506663742153644,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,44,-0.00030297169040990814,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,45,-0.0003143590311406319,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,46,-0.00023170283389564172,10
+boolq_gpt2-xl,attention_output,podmiot w pytaniu: wcześniejsze,47,-0.00022722414420903392,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),0,0.00917357826756283,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),1,0.011885262137771647,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),2,0.0162764679311973,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),3,0.019609912247234636,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),4,0.01852454733217338,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),5,0.022404151197207026,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),6,0.02292357376366553,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),7,0.02388048683104207,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),8,0.024458968742733993,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),9,0.02442519801115468,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),10,0.025886643957843163,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),11,0.028882672054714183,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),12,0.03759692033790766,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),13,0.06112515226408952,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),14,0.09317000001327494,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),15,0.10161351340965145,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),16,0.1240094925835529,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),17,0.12872949745242857,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),18,0.1335591580945872,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),19,0.138890558618161,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),20,0.14043725557598535,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),21,0.1392386281762921,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),22,0.13203060819225854,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),23,0.1075694094027037,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),24,0.08481928099488087,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),25,0.07066088967654643,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),26,0.053407482838178075,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),27,0.04057972681312783,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),28,0.031076514784963667,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),29,0.02142729798941087,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),30,0.01190481969929324,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),31,0.0077234006722303435,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),32,0.003922035345120752,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),33,0.0032502181201514136,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),34,0.002160824072811073,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),35,0.001471050825702226,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),36,0.0011564763903058938,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),37,0.0008492730195275011,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),38,0.0005693712866207238,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),39,0.00026230005453519616,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),40,0.00035753706089990144,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),41,0.00032657302489472526,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),42,0.0003492571400734902,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),43,0.00032828628943327905,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),44,0.0002664971981573447,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),45,0.0004310622412111721,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),46,0.00031422620830525545,10
+boolq_gpt2-xl,attention_output,reszta pasażu (blok),47,0.00022637622058602845,10
+boolq_gpt2-xl,attention_output,reszta pytania,0,0.008637030309413004,10
+boolq_gpt2-xl,attention_output,reszta pytania,1,0.012258416019210207,10
+boolq_gpt2-xl,attention_output,reszta pytania,2,0.016014999262983817,10
+boolq_gpt2-xl,attention_output,reszta pytania,3,0.01831222961427294,10
+boolq_gpt2-xl,attention_output,reszta pytania,4,0.018020891697516202,10
+boolq_gpt2-xl,attention_output,reszta pytania,5,0.018715516874760193,10
+boolq_gpt2-xl,attention_output,reszta pytania,6,0.018192511204772662,10
+boolq_gpt2-xl,attention_output,reszta pytania,7,0.017484011435129284,10
+boolq_gpt2-xl,attention_output,reszta pytania,8,0.016521364950776444,10
+boolq_gpt2-xl,attention_output,reszta pytania,9,0.01687514442573001,10
+boolq_gpt2-xl,attention_output,reszta pytania,10,0.018173318950000697,10
+boolq_gpt2-xl,attention_output,reszta pytania,11,0.019935663272522525,10
+boolq_gpt2-xl,attention_output,reszta pytania,12,0.020004242799866446,10
+boolq_gpt2-xl,attention_output,reszta pytania,13,0.018052723623487678,10
+boolq_gpt2-xl,attention_output,reszta pytania,14,0.023891539188543955,10
+boolq_gpt2-xl,attention_output,reszta pytania,15,0.03192582391606184,10
+boolq_gpt2-xl,attention_output,reszta pytania,16,0.029475557262603,10
+boolq_gpt2-xl,attention_output,reszta pytania,17,0.027966228027799973,10
+boolq_gpt2-xl,attention_output,reszta pytania,18,0.02657963987382672,10
+boolq_gpt2-xl,attention_output,reszta pytania,19,0.022865557092393185,10
+boolq_gpt2-xl,attention_output,reszta pytania,20,0.017683782525635815,10
+boolq_gpt2-xl,attention_output,reszta pytania,21,0.016794616462795904,10
+boolq_gpt2-xl,attention_output,reszta pytania,22,0.013011104346058627,10
+boolq_gpt2-xl,attention_output,reszta pytania,23,0.010791986590453124,10
+boolq_gpt2-xl,attention_output,reszta pytania,24,0.007050812203615695,10
+boolq_gpt2-xl,attention_output,reszta pytania,25,0.0012375121211789623,10
+boolq_gpt2-xl,attention_output,reszta pytania,26,0.000886578498784347,10
+boolq_gpt2-xl,attention_output,reszta pytania,27,0.0006438486339411767,10
+boolq_gpt2-xl,attention_output,reszta pytania,28,0.0002677578319265958,10
+boolq_gpt2-xl,attention_output,reszta pytania,29,0.0009308639648422689,10
+boolq_gpt2-xl,attention_output,reszta pytania,30,0.0011053693486789134,10
+boolq_gpt2-xl,attention_output,reszta pytania,31,0.0007449005341896123,10
+boolq_gpt2-xl,attention_output,reszta pytania,32,0.0003659584114413046,10
+boolq_gpt2-xl,attention_output,reszta pytania,33,7.646246914235696e-05,10
+boolq_gpt2-xl,attention_output,reszta pytania,34,0.00012968230381739946,10
+boolq_gpt2-xl,attention_output,reszta pytania,35,0.00011292527891092865,10
+boolq_gpt2-xl,attention_output,reszta pytania,36,8.56549610565886e-05,10
+boolq_gpt2-xl,attention_output,reszta pytania,37,3.297239076922566e-06,10
+boolq_gpt2-xl,attention_output,reszta pytania,38,-4.678611588754095e-05,10
+boolq_gpt2-xl,attention_output,reszta pytania,39,-7.465208424356783e-05,10
+boolq_gpt2-xl,attention_output,reszta pytania,40,-0.0001294035373617659,10
+boolq_gpt2-xl,attention_output,reszta pytania,41,-0.00013071361339165677,10
+boolq_gpt2-xl,attention_output,reszta pytania,42,-9.780818665733428e-05,10
+boolq_gpt2-xl,attention_output,reszta pytania,43,-5.887939609910178e-05,10
+boolq_gpt2-xl,attention_output,reszta pytania,44,-1.1907420352942786e-05,10
+boolq_gpt2-xl,attention_output,reszta pytania,45,9.095670417107713e-07,10
+boolq_gpt2-xl,attention_output,reszta pytania,46,-1.0182690803051913e-05,10
+boolq_gpt2-xl,attention_output,reszta pytania,47,-2.491323204189491e-05,10
+boolq_gpt2-xl,block_output,ostatni token,0,0.0001758061922575438,10
+boolq_gpt2-xl,block_output,ostatni token,1,0.0010370052143189035,10
+boolq_gpt2-xl,block_output,ostatni token,2,0.0011303308225481367,10
+boolq_gpt2-xl,block_output,ostatni token,3,0.004858923123183939,10
+boolq_gpt2-xl,block_output,ostatni token,4,0.0032318031445539353,10
+boolq_gpt2-xl,block_output,ostatni token,5,0.0022040918487955695,10
+boolq_gpt2-xl,block_output,ostatni token,6,0.0025628625081808355,10
+boolq_gpt2-xl,block_output,ostatni token,7,-0.0008738559640278975,10
+boolq_gpt2-xl,block_output,ostatni token,8,-0.0003795377966667901,10
+boolq_gpt2-xl,block_output,ostatni token,9,-0.004166730661090345,10
+boolq_gpt2-xl,block_output,ostatni token,10,-0.006029415377741992,10
+boolq_gpt2-xl,block_output,ostatni token,11,-0.007662198096531997,10
+boolq_gpt2-xl,block_output,ostatni token,12,-0.01358360238182435,10
+boolq_gpt2-xl,block_output,ostatni token,13,-0.02837228139513185,10
+boolq_gpt2-xl,block_output,ostatni token,14,-0.02174935485889548,10
+boolq_gpt2-xl,block_output,ostatni token,15,-0.01640444747508334,10
+boolq_gpt2-xl,block_output,ostatni token,16,-0.02145314863840342,10
+boolq_gpt2-xl,block_output,ostatni token,17,-0.017120472474870342,10
+boolq_gpt2-xl,block_output,ostatni token,18,-0.0015514581382287452,10
+boolq_gpt2-xl,block_output,ostatni token,19,0.08138902793010938,10
+boolq_gpt2-xl,block_output,ostatni token,20,0.1333697637349378,10
+boolq_gpt2-xl,block_output,ostatni token,21,0.20875209660555352,10
+boolq_gpt2-xl,block_output,ostatni token,22,0.28041943441704154,10
+boolq_gpt2-xl,block_output,ostatni token,23,0.3092686306530016,10
+boolq_gpt2-xl,block_output,ostatni token,24,0.38074172167899206,10
+boolq_gpt2-xl,block_output,ostatni token,25,0.4152356683577845,10
+boolq_gpt2-xl,block_output,ostatni token,26,0.4381711646089849,10
+boolq_gpt2-xl,block_output,ostatni token,27,0.4550778206462258,10
+boolq_gpt2-xl,block_output,ostatni token,28,0.470012301500984,10
+boolq_gpt2-xl,block_output,ostatni token,29,0.48294702676002615,10
+boolq_gpt2-xl,block_output,ostatni token,30,0.48034331128463154,10
+boolq_gpt2-xl,block_output,ostatni token,31,0.4846453114086014,10
+boolq_gpt2-xl,block_output,ostatni token,32,0.4862684542796972,10
+boolq_gpt2-xl,block_output,ostatni token,33,0.4900296238904751,10
+boolq_gpt2-xl,block_output,ostatni token,34,0.4961399033489351,10
+boolq_gpt2-xl,block_output,ostatni token,35,0.496193093374373,10
+boolq_gpt2-xl,block_output,ostatni token,36,0.49807400695172765,10
+boolq_gpt2-xl,block_output,ostatni token,37,0.5023084169326355,10
+boolq_gpt2-xl,block_output,ostatni token,38,0.503939328884837,10
+boolq_gpt2-xl,block_output,ostatni token,39,0.5047500506622786,10
+boolq_gpt2-xl,block_output,ostatni token,40,0.5050984605827465,10
+boolq_gpt2-xl,block_output,ostatni token,41,0.5060269684232317,10
+boolq_gpt2-xl,block_output,ostatni token,42,0.5042488341360192,10
+boolq_gpt2-xl,block_output,ostatni token,43,0.505040382482832,10
+boolq_gpt2-xl,block_output,ostatni token,44,0.5068716454579839,10
+boolq_gpt2-xl,block_output,ostatni token,45,0.5089338028531027,10
+boolq_gpt2-xl,block_output,ostatni token,46,0.5096330835975116,10
+boolq_gpt2-xl,block_output,ostatni token,47,0.5105066922019564,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,0,0.01513330118880012,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,1,0.016202948224739076,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,2,0.008549508734616948,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,3,0.01271163049031791,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,4,0.015559902094655718,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,5,0.01662702514141452,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,6,0.016371387905036523,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,7,0.023166421893298143,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,8,0.024417945942035005,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,9,0.03025734988205665,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,10,0.03466865930354698,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,11,0.03181897362269741,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,12,0.03479145108607336,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,13,0.03541870136619281,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,14,0.03430387089845653,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,15,0.02707369504131782,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,16,0.03905280872901834,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,17,0.0912796131737734,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,18,0.08729869201415862,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,19,0.08558026543612815,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,20,0.0899554963372984,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,21,0.07118642435787002,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,22,0.049487977975079825,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,23,0.015614270229095584,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,24,0.009131901605223473,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,25,0.005301684493720831,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,26,0.0057020428088707786,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,27,0.005622805987510899,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,28,0.0065836072554092216,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,29,0.005413965424993304,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,30,0.0038991058264848076,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,31,0.0017119680675235064,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,32,0.0014261217089794188,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,33,0.0009217207438894761,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,34,0.0008035320593610349,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,35,-0.0001749259212813088,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,36,9.529204873980689e-05,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,37,-0.0005965735790699829,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,38,0.0005909667557982459,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,39,0.0006512767412980191,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,40,0.0002308280433966246,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,41,0.0003210004885585838,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,42,-8.215393716310099e-06,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,43,-0.00020255815834895697,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,44,0.000746365963144198,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,45,0.0001907058340240177,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,46,0.00011507322328263725,10
+boolq_gpt2-xl,block_output,podmiot w pasażu,47,-1.6653345369377347e-17,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,0,0.013296629431356982,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,1,0.017331858209917506,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,2,0.03969732919903752,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,3,0.05010633460936977,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,4,0.049835636996509246,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,5,0.06031550617038314,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,6,0.06261825663665091,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,7,0.07257745964565329,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,8,0.06574265924955795,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,9,0.061953539981692,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,10,0.06100937504869873,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,11,0.05232777132318858,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,12,0.049624616485424704,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,13,0.047788170792394766,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,14,0.06252008847933697,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,15,0.07451352120737981,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,16,0.04885876537499006,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,17,0.017155404976219875,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,18,0.0009329912098349738,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,19,0.006542022026235704,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,20,0.008059091423417918,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,21,-0.005351685373167627,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,22,-0.0017015853949337023,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,23,-0.003853487124285657,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,24,-0.002093778435838763,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,25,-0.0013675517525379,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,26,-0.003169523823848133,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,27,-0.002072404483638484,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,28,-0.0050316418550224356,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,29,-0.005390162184548852,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,30,-0.007781014266703005,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,31,-0.005798606972537053,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,32,-0.005439430954589843,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,33,-0.005576002720267154,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,34,-0.0029188016329266143,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,35,-0.0025658396955758767,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,36,-0.0017337600753952248,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,37,-0.0023823845393127516,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,38,-0.0012692770589048446,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,39,-0.0007020755729138455,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,40,0.0002600719761550062,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,41,-0.001002717299642174,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,42,-0.001284963630085635,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,43,-0.0020882938598245204,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,44,-0.00044853004038773275,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,45,-0.0005043912544409798,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,46,-0.0001584930516749794,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: ostatni token,47,-1.850371707708594e-17,9
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,0,0.01777668252853925,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,1,0.03830677917011772,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,2,0.041713598142132845,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,3,0.00648526830584624,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,4,0.00048204786340565116,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,5,-0.003092567090081634,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,6,-0.004536567685787913,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,7,-0.0002817521370438371,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,8,0.010324975910720957,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,9,0.014147608489487106,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,10,0.01746001058526813,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,11,0.013582542087332613,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,12,0.004901525195368102,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,13,-0.00038068571697787016,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,14,0.01182282596022501,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,15,0.007559639990473842,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,16,0.0011906009357938465,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,17,0.0019703825016982182,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,18,0.004622694214522062,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,19,0.000964371299314672,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,20,-0.002361917892859415,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,21,-0.00190243209852043,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,22,-0.0011102483033487906,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,23,-0.0012320467103470872,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,24,-0.0005931804723861427,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,25,-0.001183951750506299,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,26,-0.0024651248707585156,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,27,-0.003197826659824529,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,28,-0.004461779710059135,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,29,-0.003957502017589752,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,30,-0.00404053561389915,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,31,-0.003232678704127899,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,32,-0.0018632690059095219,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,33,-0.0029854843910389665,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,34,-0.0006402888938149801,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,35,1.6264440019742836e-05,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,36,0.0006541282999185121,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,37,0.0036680482350527977,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,38,0.0034501906928614927,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,39,0.0009595992847873144,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,40,0.002917338606462623,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,41,0.002611884832619061,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,42,0.0020429565606220742,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,43,0.0016790603191426385,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,44,0.000794452320977352,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,45,0.00010416018639545219,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,46,-0.00014598806808428728,10
+boolq_gpt2-xl,block_output,podmiot w pytaniu: wcześniejsze,47,-1.6653345369377347e-17,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),0,0.0021966492062255863,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),1,0.0037020016569986507,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),2,0.008747943112792488,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),3,0.00955808022405808,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),4,0.010818356190403167,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),5,0.012650505731736978,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),6,0.016919030014342484,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),7,0.018763090903597044,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),8,0.01901485308819361,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),9,0.022917736271315364,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),10,0.0234616433992465,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),11,0.026961521601749784,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),12,0.0298258429280213,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),13,0.02884809693935505,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),14,0.03138125487190305,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),15,0.03452350895513916,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),16,0.041323904730149554,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),17,0.057792881544333444,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),18,0.07886429696892788,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),19,0.06805651072573585,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),20,0.0758549544274229,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),21,0.06712854091378734,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),22,0.05782105716076198,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),23,0.05189233776574072,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),24,0.04210017782775542,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),25,0.036022738694824655,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),26,0.030143852875884686,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),27,0.0218843954513058,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),28,0.016016561142752662,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),29,0.01458659055425621,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),30,0.012858142821161989,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),31,0.011297358053311585,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),32,0.00987267376530097,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),33,0.00894897033832631,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),34,0.006791307411026365,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),35,0.006260866306687388,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),36,0.005110494701936507,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),37,0.0042637382212972474,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),38,0.003870546455636936,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),39,0.0031328656082885834,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),40,0.003077919647076709,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),41,0.0026382942309550487,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),42,0.0023473485912423623,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),43,0.0018551906442726956,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),44,0.0009427078836623717,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),45,0.0004925749268483805,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),46,0.00015455028307147445,10
+boolq_gpt2-xl,block_output,reszta pasażu (blok),47,-1.6653345369377347e-17,10
+boolq_gpt2-xl,block_output,reszta pytania,0,-0.0023322857403246626,10
+boolq_gpt2-xl,block_output,reszta pytania,1,0.0021276060107307477,10
+boolq_gpt2-xl,block_output,reszta pytania,2,0.0027836971792960462,10
+boolq_gpt2-xl,block_output,reszta pytania,3,0.006574772520655808,10
+boolq_gpt2-xl,block_output,reszta pytania,4,0.00822118495054511,10
+boolq_gpt2-xl,block_output,reszta pytania,5,0.0097790787620247,10
+boolq_gpt2-xl,block_output,reszta pytania,6,0.013854400640111886,10
+boolq_gpt2-xl,block_output,reszta pytania,7,0.015201348907704342,10
+boolq_gpt2-xl,block_output,reszta pytania,8,0.014949402799211003,10
+boolq_gpt2-xl,block_output,reszta pytania,9,0.013939711708024688,10
+boolq_gpt2-xl,block_output,reszta pytania,10,0.017071430454151913,10
+boolq_gpt2-xl,block_output,reszta pytania,11,0.01791175061095059,10
+boolq_gpt2-xl,block_output,reszta pytania,12,0.01690448065503674,10
+boolq_gpt2-xl,block_output,reszta pytania,13,0.01665920115049457,10
+boolq_gpt2-xl,block_output,reszta pytania,14,0.017846119840000813,10
+boolq_gpt2-xl,block_output,reszta pytania,15,0.016597176309154797,10
+boolq_gpt2-xl,block_output,reszta pytania,16,0.013061851873779493,10
+boolq_gpt2-xl,block_output,reszta pytania,17,0.005354775980687046,10
+boolq_gpt2-xl,block_output,reszta pytania,18,0.013939054395580732,10
+boolq_gpt2-xl,block_output,reszta pytania,19,0.01640316656681571,10
+boolq_gpt2-xl,block_output,reszta pytania,20,0.009538855703147168,10
+boolq_gpt2-xl,block_output,reszta pytania,21,0.006979011342208037,10
+boolq_gpt2-xl,block_output,reszta pytania,22,0.0073372835021119995,10
+boolq_gpt2-xl,block_output,reszta pytania,23,0.0075628772425718055,10
+boolq_gpt2-xl,block_output,reszta pytania,24,0.0048008784924193654,10
+boolq_gpt2-xl,block_output,reszta pytania,25,0.002328461494523982,10
+boolq_gpt2-xl,block_output,reszta pytania,26,0.0012116923241753026,10
+boolq_gpt2-xl,block_output,reszta pytania,27,0.0007972627585694774,10
+boolq_gpt2-xl,block_output,reszta pytania,28,0.0007721908825206035,10
+boolq_gpt2-xl,block_output,reszta pytania,29,0.00032702632788108037,10
+boolq_gpt2-xl,block_output,reszta pytania,30,0.00024136256732292528,10
+boolq_gpt2-xl,block_output,reszta pytania,31,0.00016743139462068935,10
+boolq_gpt2-xl,block_output,reszta pytania,32,0.00013095351064276338,10
+boolq_gpt2-xl,block_output,reszta pytania,33,0.000140908877752355,10
+boolq_gpt2-xl,block_output,reszta pytania,34,3.149123250842109e-05,10
+boolq_gpt2-xl,block_output,reszta pytania,35,0.000508679081013033,10
+boolq_gpt2-xl,block_output,reszta pytania,36,0.00037612784038977386,10
+boolq_gpt2-xl,block_output,reszta pytania,37,0.00036091772642224813,10
+boolq_gpt2-xl,block_output,reszta pytania,38,0.00032146623499964953,10
+boolq_gpt2-xl,block_output,reszta pytania,39,0.0003165663474798035,10
+boolq_gpt2-xl,block_output,reszta pytania,40,0.0002084132908231279,10
+boolq_gpt2-xl,block_output,reszta pytania,41,0.00015783966359642258,10
+boolq_gpt2-xl,block_output,reszta pytania,42,8.512560699814502e-05,10
+boolq_gpt2-xl,block_output,reszta pytania,43,6.450111492373886e-05,10
+boolq_gpt2-xl,block_output,reszta pytania,44,8.293702631346373e-05,10
+boolq_gpt2-xl,block_output,reszta pytania,45,-1.817845869066519e-05,10
+boolq_gpt2-xl,block_output,reszta pytania,46,-1.4773913372880901e-05,10
+boolq_gpt2-xl,block_output,reszta pytania,47,-1.6653345369377347e-17,10
+boolq_gpt2-xl,mlp_activation,ostatni token,0,0.0014621269679965132,10
+boolq_gpt2-xl,mlp_activation,ostatni token,1,9.371125135280711e-05,10
+boolq_gpt2-xl,mlp_activation,ostatni token,2,-0.0005301856557022977,10
+boolq_gpt2-xl,mlp_activation,ostatni token,3,-0.0031772326193153623,10
+boolq_gpt2-xl,mlp_activation,ostatni token,4,-0.0004946640724608042,10
+boolq_gpt2-xl,mlp_activation,ostatni token,5,-0.002248868114339775,10
+boolq_gpt2-xl,mlp_activation,ostatni token,6,-0.0011790805930835036,10
+boolq_gpt2-xl,mlp_activation,ostatni token,7,-0.008555461866290392,10
+boolq_gpt2-xl,mlp_activation,ostatni token,8,-0.005761808083143039,10
+boolq_gpt2-xl,mlp_activation,ostatni token,9,0.010588247483534013,10
+boolq_gpt2-xl,mlp_activation,ostatni token,10,0.008402957811838446,10
+boolq_gpt2-xl,mlp_activation,ostatni token,11,0.0012778382041676085,10
+boolq_gpt2-xl,mlp_activation,ostatni token,12,0.0052892162348645135,10
+boolq_gpt2-xl,mlp_activation,ostatni token,13,0.006606619745696801,10
+boolq_gpt2-xl,mlp_activation,ostatni token,14,-0.003917031875618515,10
+boolq_gpt2-xl,mlp_activation,ostatni token,15,-0.01748076245757691,10
+boolq_gpt2-xl,mlp_activation,ostatni token,16,-0.008792870561553224,10
+boolq_gpt2-xl,mlp_activation,ostatni token,17,0.027068798640278474,10
+boolq_gpt2-xl,mlp_activation,ostatni token,18,0.055515045817068266,10
+boolq_gpt2-xl,mlp_activation,ostatni token,19,0.06931959827572265,10
+boolq_gpt2-xl,mlp_activation,ostatni token,20,0.0962081532273257,10
+boolq_gpt2-xl,mlp_activation,ostatni token,21,0.13756539446072907,10
+boolq_gpt2-xl,mlp_activation,ostatni token,22,0.1604747612118289,10
+boolq_gpt2-xl,mlp_activation,ostatni token,23,0.2017815347762458,10
+boolq_gpt2-xl,mlp_activation,ostatni token,24,0.22550409185925005,10
+boolq_gpt2-xl,mlp_activation,ostatni token,25,0.2641475259688447,10
+boolq_gpt2-xl,mlp_activation,ostatni token,26,0.2805327608200473,10
+boolq_gpt2-xl,mlp_activation,ostatni token,27,0.2782035004732217,10
+boolq_gpt2-xl,mlp_activation,ostatni token,28,0.28229676558115807,10
+boolq_gpt2-xl,mlp_activation,ostatni token,29,0.29812297822357825,10
+boolq_gpt2-xl,mlp_activation,ostatni token,30,0.31175270783394093,10
+boolq_gpt2-xl,mlp_activation,ostatni token,31,0.30620100532234806,10
+boolq_gpt2-xl,mlp_activation,ostatni token,32,0.30574422129019274,10
+boolq_gpt2-xl,mlp_activation,ostatni token,33,0.29293216299755764,10
+boolq_gpt2-xl,mlp_activation,ostatni token,34,0.2807547160847693,10
+boolq_gpt2-xl,mlp_activation,ostatni token,35,0.26760436256732323,10
+boolq_gpt2-xl,mlp_activation,ostatni token,36,0.2577988374674625,10
+boolq_gpt2-xl,mlp_activation,ostatni token,37,0.2413970960637802,10
+boolq_gpt2-xl,mlp_activation,ostatni token,38,0.2313158555796936,10
+boolq_gpt2-xl,mlp_activation,ostatni token,39,0.21766276143757185,10
+boolq_gpt2-xl,mlp_activation,ostatni token,40,0.2115297126337171,10
+boolq_gpt2-xl,mlp_activation,ostatni token,41,0.20401182561455924,10
+boolq_gpt2-xl,mlp_activation,ostatni token,42,0.20196150858523482,10
+boolq_gpt2-xl,mlp_activation,ostatni token,43,0.20310623718210624,10
+boolq_gpt2-xl,mlp_activation,ostatni token,44,0.1870629443924599,10
+boolq_gpt2-xl,mlp_activation,ostatni token,45,0.16349973576804824,10
+boolq_gpt2-xl,mlp_activation,ostatni token,46,0.13784048453152004,10
+boolq_gpt2-xl,mlp_activation,ostatni token,47,0.12409341228053203,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,0,0.01831848789245059,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,1,0.019183569968269358,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,2,0.02029476223155027,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,3,0.02298995004860743,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,4,0.02683283632599363,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,5,0.030785247518000592,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,6,0.014827798494042416,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,7,0.009951167568608721,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,8,-0.01945313562961645,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,9,-0.0022204395313992946,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,10,-0.012549291310243169,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,11,-0.023004581458262285,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,12,-0.015825934057924915,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,13,-0.019311818071250483,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,14,0.00385988703630009,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,15,-0.003757317148189265,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,16,-0.016097378716771627,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,17,-0.020266006409055543,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,18,-0.0099938983886533,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,19,-0.019668749864406202,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,20,-0.003005643422021017,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,21,0.0037265257252185693,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,22,0.008263676423140059,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,23,0.0037519196433537204,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,24,-0.002531223261772848,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,25,-0.0009288749294529747,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,26,-0.001959795314454133,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,27,0.0006993817541883429,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,28,-2.908267729815981e-05,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,29,-0.00010851749406868999,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,30,-0.00011343571287040855,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,31,-0.00022994628436680473,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,32,-0.0015910806184054945,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,33,-0.002056599726168565,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,34,-0.0013594209982690805,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,35,-0.0026968703956247353,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,36,-0.001192545374359634,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,37,-0.0026311226465126313,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,38,-0.0037365767188991946,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,39,-0.004217934528431165,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,40,-0.004284444848715261,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,41,-0.0027301494972772904,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,42,-0.001317769824432118,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,43,-0.0018724090260366071,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,44,-0.0012518480003022223,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,45,-0.0012246809689627808,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,46,-0.0008384214962551465,10
+boolq_gpt2-xl,mlp_activation,podmiot w pasażu,47,-0.0006682387071076819,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,0,0.019997436446332825,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,1,0.02074946824698024,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,2,0.010380027775149951,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,3,0.010772776740181518,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,4,0.009357931354455272,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,5,0.02840837942923123,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,6,0.06304649640140972,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,7,0.04015561638665784,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,8,0.1041928103467584,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,9,0.0655348785415431,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,10,0.03920795537432658,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,11,0.03299113778149079,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,12,0.0493807876929011,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,13,0.03388761224116735,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,14,0.06632337432284204,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,15,0.09343132014813224,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,16,0.04530252485288598,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,17,0.03706102175906181,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,18,0.08582767142857017,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,19,0.11628658668760311,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,20,0.04622478333616023,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,21,0.013892272759586611,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,22,-0.007324731608700421,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,23,0.0033003098140936085,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,24,-0.006401284751982971,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,25,-0.004055038005888646,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,26,-0.010044568335077522,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,27,-0.004396996693689277,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,28,-0.00960300322040671,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,29,-0.009405790676199332,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,30,-0.0072963314245042725,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,31,-0.004821028493811608,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,32,-0.0035925381797404293,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,33,-0.004235968485363827,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,34,-0.0004969485709401687,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,35,-0.00011966906384703386,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,36,0.00038367008661140584,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,37,0.0008128735300874595,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,38,0.0018324370262507563,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,39,0.0014055509373428847,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,40,0.001413839780580449,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,41,0.001209662008362379,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,42,0.00046374594003721165,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,43,0.0003992542385779569,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,44,7.08656161010716e-05,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,45,0.00036458387474668104,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,46,0.000682418723084715,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: ostatni token,47,0.00024618926868975107,9
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,0,0.012587773473562195,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,1,0.010547749966942544,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,2,0.012764115969878212,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,3,0.01485354109804938,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,4,0.01760075217694254,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,5,0.022196991911109524,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,6,0.03830677909840065,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,7,0.015845476703085157,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,8,-0.0029490376139982275,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,9,0.031325919069206884,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,10,0.001908311182742582,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,11,0.01962247415472801,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,12,0.059995499888002825,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,13,0.06461600548752237,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,14,0.05586614265838498,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,15,0.05416980070258707,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,16,0.03596297525236748,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,17,0.02619623585776274,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,18,0.01605149586101424,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,19,0.04257249496931699,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,20,0.022369263079346016,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,21,0.005471306480879189,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,22,0.012185487344121684,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,23,0.0002715629519038858,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,24,-0.0035020369825524886,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,25,-0.0011753683285135204,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,26,-0.0009027507553951011,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,27,-0.004206808613927104,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,28,-0.003529356820895871,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,29,-0.003692577638081818,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,30,-0.0038041459806507187,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,31,-0.0023708413470888844,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,32,-0.001648959518384413,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,33,-0.000575770945749975,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,34,-0.00023755419991243094,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,35,4.3975646577970186e-05,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,36,-0.0005334987342952957,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,37,6.244418657091737e-05,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,38,1.6282768067974125e-05,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,39,0.0010720453566948056,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,40,0.0008240943372041902,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,41,0.001719460943099015,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,42,0.0015443944035741686,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,43,0.0009983572624395736,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,44,0.0003534300118218241,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,45,-0.00017647199296062397,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,46,0.0002863425983526707,10
+boolq_gpt2-xl,mlp_activation,podmiot w pytaniu: wcześniejsze,47,0.00013514723544987432,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),0,0.01116537135436612,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),1,0.012330493561992225,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),2,0.013450523131830327,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),3,0.015360303354054744,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),4,0.012647265456696246,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),5,0.014117045916252522,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),6,0.014432603298216409,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),7,0.0167677620425776,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),8,0.01300309305506793,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),9,0.012103070737051344,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),10,0.0037379896512974866,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),11,0.011289942751324101,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),12,0.014516567774099567,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),13,0.018471006914220746,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),14,0.019951397876765063,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),15,0.017875800036193167,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),16,0.01988013820771063,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),17,0.02186535064492878,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),18,0.023127912766684043,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),19,0.018267140967314962,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),20,0.010019893003192887,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),21,-0.0020128764671582685,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),22,-0.007236398616484384,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),23,-0.01199677262039086,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),24,-0.012028968647369947,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),25,-5.642941684001601e-05,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),26,-0.0030535666996356313,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),27,-0.005474624817568075,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),28,-0.001096324087002083,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),29,-0.0024068127094532556,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),30,9.414042041393346e-05,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),31,0.0008368310881913397,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),32,0.0014112527053635325,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),33,0.0016621703499911668,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),34,0.0018564761928242187,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),35,0.0017401856993149068,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),36,0.001170989889699166,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),37,0.0007455820138898793,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),38,0.0006812286216672885,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),39,0.0005956405289674327,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),40,0.00044876739984251536,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),41,0.00014273887023781538,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),42,0.00022522042297722116,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),43,5.1800399510825835e-05,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),44,-2.8687485869197873e-05,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),45,-7.739490215078059e-05,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),46,4.247047786275804e-05,10
+boolq_gpt2-xl,mlp_activation,reszta pasażu (blok),47,-5.951826410991835e-05,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,0,0.001057784272561257,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,1,0.0019577690436850927,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,2,0.0014661742044292567,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,3,0.0028820468628476563,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,4,0.003920700187051257,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,5,0.008095388729787125,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,6,0.010211938934261732,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,7,0.013912301113941612,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,8,0.011051066107015641,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,9,0.013087474721293504,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,10,0.01572412508518476,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,11,0.018249776328363658,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,12,0.017947450298877992,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,13,0.016061487373944396,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,14,0.0159516769394712,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,15,0.015916132678084557,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,16,0.0169434507502263,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,17,0.014660985283259284,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,18,0.01144224199394801,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,19,0.010820072531261327,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,20,0.010539116491887136,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,21,0.010917463090755428,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,22,0.005071272659225351,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,23,0.0019499495184402294,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,24,0.0030597930151001905,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,25,0.004540589373712405,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,26,0.004302451182065152,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,27,0.001288032242613167,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,28,0.0011700715379056683,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,29,-0.0006627819428834895,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,30,-7.426696356475619e-05,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,31,-0.0002908795007819552,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,32,-0.0002460749653337519,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,33,-0.00017743635086978014,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,34,-3.105411702043399e-05,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,35,1.7178368977085556e-05,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,36,3.054822704138238e-05,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,37,1.4154704108816111e-05,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,38,0.0001280908210687278,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,39,0.00024543023481056003,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,40,8.992638733772647e-05,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,41,6.14911222382922e-05,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,42,9.183876920684843e-05,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,43,0.00013011376406591338,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,44,4.452803955753558e-05,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,45,3.444687005694833e-05,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,46,8.04303766690871e-05,10
+boolq_gpt2-xl,mlp_activation,reszta pytania,47,7.529419052978661e-05,10

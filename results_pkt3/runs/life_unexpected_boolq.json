@@ -1,0 +1,251 @@
+{
+ "key": "life_unexpected",
+ "model": "boolq",
+ "gold": false,
+ "question": "are they making a season 3 of life unexpected",
+ "passage": "While Life Unexpected received mostly positive reviews, it struggled in the ratings and was cancelled by The CW in 2011. The show has since been released on DVD, and it is available on Netflix as well as Amazon Video streaming services.",
+ "noise": [
+  "life unexpected"
+ ],
+ "tokens": [
+  "are",
+  "they",
+  "making",
+  "a",
+  "season",
+  "3",
+  "of",
+  "life",
+  "unexpected",
+  "While",
+  "Life",
+  "U",
+  "nexpected",
+  "received",
+  "mostly",
+  "positive",
+  "reviews",
+  ",",
+  "it",
+  "struggled",
+  "in",
+  "the",
+  "ratings",
+  "and",
+  "was",
+  "cancelled",
+  "by",
+  "The",
+  "CW",
+  "in",
+  "2011",
+  ".",
+  "The",
+  "show",
+  "has",
+  "since",
+  "been",
+  "released",
+  "on",
+  "DVD",
+  ",",
+  "and",
+  "it",
+  "is",
+  "available",
+  "on",
+  "Netflix",
+  "as",
+  "well",
+  "as",
+  "Amazon",
+  "Video",
+  "streaming",
+  "services",
+  "."
+ ],
+ "noised": [
+  7,
+  8,
+  10,
+  11,
+  12
+ ],
+ "rows": [
+  {
+   "positions": [
+    0
+   ],
+   "role": "reszta pytania",
+   "label": "0 are"
+  },
+  {
+   "positions": [
+    1
+   ],
+   "role": "reszta pytania",
+   "label": "1 they"
+  },
+  {
+   "positions": [
+    2
+   ],
+   "role": "reszta pytania",
+   "label": "2 making"
+  },
+  {
+   "positions": [
+    3
+   ],
+   "role": "reszta pytania",
+   "label": "3 a"
+  },
+  {
+   "positions": [
+    4
+   ],
+   "role": "reszta pytania",
+   "label": "4 season"
+  },
+  {
+   "positions": [
+    5
+   ],
+   "role": "reszta pytania",
+   "label": "5 3"
+  },
+  {
+   "positions": [
+    6
+   ],
+   "role": "reszta pytania",
+   "label": "6 of"
+  },
+  {
+   "positions": [
+    7
+   ],
+   "role": "podmiot w pytaniu: wcześniejsze",
+   "label": "7 life*"
+  },
+  {
+   "positions": [
+    8
+   ],
+   "role": "podmiot w pytaniu: ostatni token",
+   "label": "8 unexpected*"
+  },
+  {
+   "positions": [
+    9
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[9–9] pasaż"
+  },
+  {
+   "positions": [
+    10
+   ],
+   "role": "podmiot w pasażu",
+   "label": "10 Life*"
+  },
+  {
+   "positions": [
+    11
+   ],
+   "role": "podmiot w pasażu",
+   "label": "11 U*"
+  },
+  {
+   "positions": [
+    12
+   ],
+   "role": "podmiot w pasażu",
+   "label": "12 nexpected*"
+  },
+  {
+   "positions": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[13–21] pasaż"
+  },
+  {
+   "positions": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[22–30] pasaż"
+  },
+  {
+   "positions": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[31–39] pasaż"
+  },
+  {
+   "positions": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[40–48] pasaż"
+  },
+  {
+   "positions": [
+    49,
+    50,
+    51,
+    52,
+    53
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[49–53] pasaż"
+  },
+  {
+   "positions": [
+    54
+   ],
+   "role": "ostatni token",
+   "label": "54 ."
+  }
+ ],
+ "probs": {
+  "p_no_clean": 0.964735209941864,
+  "p_yes_clean": 0.0352647602558136,
+  "p_no_corr": 0.3866976201534271,
+  "p_yes_corr": 0.6133024096488953
+ }
+}

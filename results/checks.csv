@@ -1,0 +1,8 @@
+test,opis,porównań,max |różnica|,zaliczony
+T4,szum zerowy: P_corrupted = P_clean,5,0.0,True
+T5,przywrócenie pozycji przed podmiotem nic nie zmienia,63,0.0,True
+T6,"ostatnia warstwa, ostatni token: P = P_clean",5,1.1622905731201172e-06,True
+T7,"ostatnia warstwa, inny token: P = P_corrupted",5,0.0,True
+T8,"warstwa 0, wszystkie tokeny: P = P_clean",5,1.1622905731201172e-06,True
+T9,to samo ziarno daje ten sam wynik,5,0.0,True
+T10,Space Needle: zgodność z kodem tutorialu,1008,4.172325134277344e-07,True

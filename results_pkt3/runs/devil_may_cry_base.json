@@ -1,0 +1,305 @@
+{
+ "key": "devil_may_cry",
+ "model": "base",
+ "gold": true,
+ "question": "is devil may cry 5 set after 2",
+ "passage": "Devil May Cry 5 is an upcoming action-adventure hack and slash video game developed and published by Capcom. It is a continuation of the mainline series which began with Devil May Cry in 2001, to its most recent entry Devil May Cry 4, which was released in 2008.",
+ "noise": [
+  "devil may cry 5"
+ ],
+ "tokens": [
+  "Dev",
+  "il",
+  "May",
+  "Cry",
+  "5",
+  "is",
+  "an",
+  "upcoming",
+  "action",
+  "-",
+  "ad",
+  "venture",
+  "hack",
+  "and",
+  "slash",
+  "video",
+  "game",
+  "developed",
+  "and",
+  "published",
+  "by",
+  "Capcom",
+  ".",
+  "It",
+  "is",
+  "a",
+  "continuation",
+  "of",
+  "the",
+  "mainline",
+  "series",
+  "which",
+  "began",
+  "with",
+  "Devil",
+  "May",
+  "Cry",
+  "in",
+  "2001",
+  ",",
+  "to",
+  "its",
+  "most",
+  "recent",
+  "entry",
+  "Devil",
+  "May",
+  "Cry",
+  "4",
+  ",",
+  "which",
+  "was",
+  "released",
+  "in",
+  "2008",
+  ".",
+  "·",
+  "Question",
+  ":",
+  "is",
+  "devil",
+  "may",
+  "cry",
+  "5",
+  "set",
+  "after",
+  "2",
+  "?",
+  "·",
+  "Answer",
+  ":"
+ ],
+ "noised": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  60,
+  61,
+  62,
+  63
+ ],
+ "rows": [
+  {
+   "positions": [
+    0
+   ],
+   "role": "podmiot w pasażu",
+   "label": "0 Dev*"
+  },
+  {
+   "positions": [
+    1
+   ],
+   "role": "podmiot w pasażu",
+   "label": "1 il*"
+  },
+  {
+   "positions": [
+    2
+   ],
+   "role": "podmiot w pasażu",
+   "label": "2 May*"
+  },
+  {
+   "positions": [
+    3
+   ],
+   "role": "podmiot w pasażu",
+   "label": "3 Cry*"
+  },
+  {
+   "positions": [
+    4
+   ],
+   "role": "podmiot w pasażu",
+   "label": "4 5*"
+  },
+  {
+   "positions": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[5–16] pasaż"
+  },
+  {
+   "positions": [
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[17–28] pasaż"
+  },
+  {
+   "positions": [
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[29–40] pasaż"
+  },
+  {
+   "positions": [
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[41–52] pasaż"
+  },
+  {
+   "positions": [
+    53,
+    54,
+    55
+   ],
+   "role": "reszta pasażu (blok)",
+   "label": "[53–55] pasaż"
+  },
+  {
+   "positions": [
+    56,
+    57,
+    58
+   ],
+   "role": "reszta promptu",
+   "label": "[56–58] prompt"
+  },
+  {
+   "positions": [
+    59
+   ],
+   "role": "reszta pytania",
+   "label": "59 is"
+  },
+  {
+   "positions": [
+    60
+   ],
+   "role": "podmiot w pytaniu: wcześniejsze",
+   "label": "60 devil*"
+  },
+  {
+   "positions": [
+    61
+   ],
+   "role": "podmiot w pytaniu: wcześniejsze",
+   "label": "61 may*"
+  },
+  {
+   "positions": [
+    62
+   ],
+   "role": "podmiot w pytaniu: wcześniejsze",
+   "label": "62 cry*"
+  },
+  {
+   "positions": [
+    63
+   ],
+   "role": "podmiot w pytaniu: ostatni token",
+   "label": "63 5*"
+  },
+  {
+   "positions": [
+    64
+   ],
+   "role": "reszta pytania",
+   "label": "64 set"
+  },
+  {
+   "positions": [
+    65
+   ],
+   "role": "reszta pytania",
+   "label": "65 after"
+  },
+  {
+   "positions": [
+    66
+   ],
+   "role": "reszta pytania",
+   "label": "66 2"
+  },
+  {
+   "positions": [
+    67
+   ],
+   "role": "reszta pytania",
+   "label": "67 ?"
+  },
+  {
+   "positions": [
+    68,
+    69
+   ],
+   "role": "reszta promptu",
+   "label": "[68–69] prompt"
+  },
+  {
+   "positions": [
+    70
+   ],
+   "role": "ostatni token",
+   "label": "70 :"
+  }
+ ],
+ "probs": {
+  "p_no_clean": 0.16631536185741425,
+  "p_yes_clean": 0.2419039011001587,
+  "p_no_corr": 0.261836975812912,
+  "p_yes_corr": 0.21390171349048615
+ }
+}
